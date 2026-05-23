@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+354
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Superficie di Costa approssimata = 354
+
+NOME FORMA
+----------
+Superficie di Costa approssimata
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+log(cos(v)/cos(u)) + 0.15*sin(3*u)*sin(3*v)
+
+PANEL U DOMAIN
+--------------
+-1.2 to 1.2
+
+PANEL V DOMAIN
+--------------
+-1.2 to 1.2
+
+NOTE
+----
+Solo approssimazione visuale, non Costa canonica.

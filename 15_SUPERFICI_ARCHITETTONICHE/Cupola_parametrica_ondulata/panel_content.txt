@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+311
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Cupola parametrica ondulata = 311
+
+NOME FORMA
+----------
+Cupola parametrica ondulata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Cupola/volta.

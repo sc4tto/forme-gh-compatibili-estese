@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+185
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera pulsante parametrica = 185
+
+NOME FORMA
+----------
+Sfera pulsante parametrica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.25*sin(4*u+3*v))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.25*sin(4*u+3*v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.25*sin(4*u+3*v))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

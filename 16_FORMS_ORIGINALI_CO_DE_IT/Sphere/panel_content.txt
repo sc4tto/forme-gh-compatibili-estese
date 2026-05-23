@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+330
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Sphere = 330
+
+NOME FORMA
+----------
+Sphere
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)
+
+PANEL Z
+-------
+cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+8
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cilindro circolare = 8
+
+NOME FORMA
+----------
+Cilindro circolare
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)
+
+PANEL Y
+-------
+sin(u)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Cilindro circolare.

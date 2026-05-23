@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+17
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Iperboloide a una falda = 17
+
+NOME FORMA
+----------
+Iperboloide a una falda
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cosh(v)*cos(u)
+
+PANEL Y
+-------
+cosh(v)*sin(u)
+
+PANEL Z
+-------
+sinh(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-1.5 to 1.5
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

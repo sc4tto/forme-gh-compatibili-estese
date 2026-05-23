@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+26
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toro standard = 26
+
+NOME FORMA
+----------
+Toro standard
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + cos(v))*cos(u)
+
+PANEL Y
+-------
+(3 + cos(v))*sin(u)
+
+PANEL Z
+-------
+sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

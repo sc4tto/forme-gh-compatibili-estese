@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+355
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Superficie di Riemann variante = 355
+
+NOME FORMA
+----------
+Superficie di Riemann variante
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+u*v
+
+PANEL Y
+-------
+30*u
+
+PANEL Z
+-------
+v^2 - u^2
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-25 to 25
+
+NOTE
+----
+Variante Riemann da testare.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+219
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie a ripple concentrici = 219
+
+NOME FORMA
+----------
+Superficie a ripple concentrici
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(2*sqrt(u^2+v^2))/(1+0.2*(u^2+v^2))
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

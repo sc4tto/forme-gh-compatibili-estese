@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+222
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Superficie periodica uv = 222
+
+NOME FORMA
+----------
+Superficie periodica uv
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Pattern periodico esplicito.

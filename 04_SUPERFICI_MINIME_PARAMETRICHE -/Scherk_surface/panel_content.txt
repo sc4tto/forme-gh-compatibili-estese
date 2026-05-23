@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+77
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Scherk surface = 77
+
+NOME FORMA
+----------
+Scherk surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+log(cos(v)/cos(u))
+
+PANEL U DOMAIN
+--------------
+-1.2 to 1.2
+
+PANEL V DOMAIN
+--------------
+-1.2 to 1.2
+
+NOTE
+----
+Superficie di Scherk.

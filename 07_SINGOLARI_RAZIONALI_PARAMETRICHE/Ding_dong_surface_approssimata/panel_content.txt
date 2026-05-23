@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+136
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Ding dong surface approssimata = 136
+
+NOME FORMA
+----------
+Ding dong surface approssimata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+u^2 + v^2
+
+PANEL U DOMAIN
+--------------
+-1 to 1
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Approssimazione parametrica.

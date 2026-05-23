@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+348
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Cliffordtorus = 348
+
+NOME FORMA
+----------
+Cliffordtorus
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u+v)/(sqrt(2.)+cos(v-u))
+
+PANEL Y
+-------
+sin(v-u)/(sqrt(2.)+cos(v-u))
+
+PANEL Z
+-------
+sin(u+v)/(sqrt(2.)+cos(v-u))
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

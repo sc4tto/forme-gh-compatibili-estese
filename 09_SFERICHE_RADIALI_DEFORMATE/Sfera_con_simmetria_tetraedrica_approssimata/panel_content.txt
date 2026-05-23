@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+182
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera con simmetria tetraedrica approssimata = 182
+
+NOME FORMA
+----------
+Sfera con simmetria tetraedrica approssimata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.18*(sin(3*u)*cos(3*v)))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

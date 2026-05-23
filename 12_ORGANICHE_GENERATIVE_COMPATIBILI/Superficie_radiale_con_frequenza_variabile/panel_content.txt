@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+252
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Superficie radiale con frequenza variabile = 252
+
+NOME FORMA
+----------
+Superficie radiale con frequenza variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+0.5*sin(3*u)+0.25*cos(5*v)
+
+PANEL U DOMAIN
+--------------
+0 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Forma organica parametrica approssimata.

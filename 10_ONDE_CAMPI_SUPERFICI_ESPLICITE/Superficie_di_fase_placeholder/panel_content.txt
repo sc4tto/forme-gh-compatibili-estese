@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+206
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie di fase placeholder = 206
+
+NOME FORMA
+----------
+Superficie di fase placeholder
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-2*pi to 2*pi
+
+PANEL V DOMAIN
+--------------
+-2*pi to 2*pi
+
+NOTE
+----
+Placeholder.

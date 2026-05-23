@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+140
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Tangent developable surface = 140
+
+NOME FORMA
+----------
+Tangent developable surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u) - v*sin(u)
+
+PANEL Y
+-------
+sin(u) + v*cos(u)
+
+PANEL Z
+-------
+0.3*u + 0.3*v
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Superficie tangente.

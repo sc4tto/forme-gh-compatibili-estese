@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+131
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Projective plane parametrico base = 131
+
+NOME FORMA
+----------
+Projective plane parametrico base
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(u) * sin(2 * v) / 2)
+
+PANEL Y
+-------
+(cos(2 * u) * cos(v) * cos(v))
+
+PANEL Z
+-------
+(sin(2 * u) * cos(v) * cos(v))
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+-pi/2 to pi/2
+
+NOTE
+----
+Modello projective plane tipo cross-cap.

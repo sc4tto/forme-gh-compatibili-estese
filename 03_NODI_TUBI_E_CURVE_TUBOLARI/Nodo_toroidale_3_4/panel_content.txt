@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+54
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Nodo toroidale 3 4 = 54
+
+NOME FORMA
+----------
+Nodo toroidale 3 4
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + cos(4*u) + 0.2*cos(v))*cos(3*u)
+
+PANEL Y
+-------
+(3 + cos(4*u) + 0.2*cos(v))*sin(3*u)
+
+PANEL Z
+-------
+sin(4*u)+0.2*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Nodo toroidale 3-4.

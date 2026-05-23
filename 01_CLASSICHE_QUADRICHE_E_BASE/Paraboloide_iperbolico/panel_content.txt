@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+16
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Paraboloide iperbolico = 16
+
+NOME FORMA
+----------
+Paraboloide iperbolico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.25*(u^2 - v^2)
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

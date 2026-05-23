@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+137
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Crossed trough surface = 137
+
+NOME FORMA
+----------
+Crossed trough surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+u*v
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Crossed trough.

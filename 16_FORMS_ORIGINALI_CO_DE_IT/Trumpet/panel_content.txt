@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+333
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Trumpet = 333
+
+NOME FORMA
+----------
+Trumpet
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*sin(v)
+
+PANEL Y
+-------
+(cos(v)+log(tan(1/2*v)))
+
+PANEL Z
+-------
+sin(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0.03 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

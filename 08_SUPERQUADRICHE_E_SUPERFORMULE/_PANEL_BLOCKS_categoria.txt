@@ -1,0 +1,162 @@
+﻿CATEGORIA: 08_SUPERQUADRICHE_E_SUPERFORMULE
+
+Indice 155: 08 | Superellissoide
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 156: 08 | Superellissoide squadrato
+X = 2*cos(u)^5*cos(v)^5
+Y = 2*cos(u)^5*sin(v)^5
+Z = 1.5*sin(u)^5
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 157: 08 | Superellissoide stirato
+X = 3*cos(u)^3*cos(v)^3
+Y = 1.2*cos(u)^3*sin(v)^3
+Z = 1.2*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 158: 08 | Superellissoide schiacciato
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 0.7*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 159: 08 | Superquadric surface
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 160: 08 | Superquadric ellipsoid
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 161: 08 | Superquadric cylinder
+X = cos(u)^3
+Y = sin(u)^3
+Z = v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 162: 08 | Superquadric toroid
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 163: 08 | Supertoroide
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 164: 08 | Supertoroide squadrato
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 165: 08 | Supertoroide stellato
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 166: 08 | Superficie superformula 2D estrusa
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 167: 08 | Superficie superformula sferica
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 168: 08 | Superficie superformula toroidale
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 169: 08 | Astroidal ellipsoid
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 170: 08 | Astroidal sphere
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 171: 08 | Cuboid smooth parametrico
+X = 2*cos(u)^3*cos(v)^3
+Y = 1.5*cos(u)^3*sin(v)^3
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 172: 08 | Rounded box parametrico
+X = 2*cos(u)^3*cos(v)^3
+Y = 1.5*cos(u)^3*sin(v)^3
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 173: 08 | Rounded cylinder parametrico
+X = cos(u)^3
+Y = sin(u)^3
+Z = v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 174: 08 | Forma superellittica radiale
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+

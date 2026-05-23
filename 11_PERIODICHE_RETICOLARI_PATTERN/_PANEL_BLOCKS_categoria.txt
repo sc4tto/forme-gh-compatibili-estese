@@ -1,0 +1,162 @@
+﻿CATEGORIA: 11_PERIODICHE_RETICOLARI_PATTERN
+
+Indice 220: 11 | Superficie a reticolo sinusoidale
+X = u
+Y = v
+Z = sin(u)*sin(v)
+U domain = -4*pi to 4*pi
+V domain = -4*pi to 4*pi
+Stato = OK
+
+Indice 221: 11 | Lattice toroidale
+X = (3 + (1 + 0.25*sin(8*u))*cos(v))*cos(u)
+Y = (3 + (1 + 0.25*sin(8*u))*cos(v))*sin(u)
+Z = (1 + 0.25*sin(8*u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 222: 11 | Superficie periodica uv
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 223: 11 | Superficie a doppia ondulazione
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 224: 11 | Superficie a pieghe diagonali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 225: 11 | Superficie a pieghe ortogonali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 226: 11 | Superficie a pieghe radiali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 227: 11 | Superficie a nervature radiali
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*sin(10*v)+0.1*u
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 228: 11 | Superficie a nervature circolari
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*sin(10*v)+0.1*u
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 229: 11 | Superficie a pelle ondulata
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 230: 11 | Superficie alveolare parametrica
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 231: 11 | Pattern sinusoidale radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*sin(5*u)*cos(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 232: 11 | Pattern toroidale modulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 233: 11 | Pattern a scacchiera morbida
+X = u
+Y = v
+Z = 0.2*sin(3*u)*sin(3*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 234: 11 | Pattern a celle sinusoidali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 235: 11 | Pattern a diamante parametrico
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 236: 11 | Pattern a esagoni approssimato
+X = u
+Y = v
+Z = 0.25*sin(3*u)*sin(3*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 237: 11 | Reticolo uv ondulato
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 238: 11 | Reticolo radiale ondulato
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*sin(5*u)*cos(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 239: 11 | Reticolo toroidale ondulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+

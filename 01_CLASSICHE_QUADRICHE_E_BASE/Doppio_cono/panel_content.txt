@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+14
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Doppio cono = 14
+
+NOME FORMA
+----------
+Doppio cono
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+2*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Doppio cono.

@@ -1,0 +1,202 @@
+﻿CATEGORIA: 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+Indice 195: 10 | Superficie gaussiana 3D
+X = u
+Y = v
+Z = exp(-0.2*(u^2+v^2))
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 196: 10 | Superficie sinc
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))/sqrt(u^2+v^2)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 197: 10 | Superficie sinc regolarizzata
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2)+0.001)/(sqrt(u^2+v^2)+0.001)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 198: 10 | Superfici onda
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 199: 10 | Onda radiale
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 200: 10 | Onda piana
+X = u
+Y = v
+Z = sin(u)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 201: 10 | Onda doppia
+X = u
+Y = v
+Z = sin(u)+0.5*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 202: 10 | Onda interferenza due sorgenti
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 203: 10 | Onda interferenza tre sorgenti
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2)) + sin(sqrt(u^2+(v-2)^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 204: 10 | Superficie di interferenza onde
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 205: 10 | Superficie di Bessel approssimata
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))/sqrt(u^2+v^2)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+
+Indice 206: 10 | Superficie di fase placeholder
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -2*pi to 2*pi
+V domain = -2*pi to 2*pi
+Stato = OK
+
+Indice 207: 10 | Superficie di probabilita quantistica
+X = u
+Y = v
+Z = exp(-(u^2+v^2))*cos(3*u)^2
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 208: 10 | Superficie sinusoidale esplicita
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -4*pi to 4*pi
+V domain = -4*pi to 4*pi
+Stato = OK
+
+Indice 209: 10 | Superficie noise based approssimata
+X = u
+Y = v
+Z = 0.5*sin(u) + 0.3*sin(2*v) + 0.2*sin(3*u + v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 210: 10 | Fractal terrain approssimato
+X = u
+Y = v
+Z = 0.5*sin(2*u) + 0.25*sin(5*v) + 0.15*sin(3*u+4*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 211: 10 | Griglia ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 212: 10 | Griglia sinusoidale doppia
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 213: 10 | Griglia sinusoidale radiale
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 214: 10 | Canopy sinusoidale
+X = u
+Y = v
+Z = 1.2 + 0.5*sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 215: 10 | Membrana tesa parametrica
+X = u
+Y = v
+Z = 0.15*(u^2-v^2)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 216: 10 | Superficie a doppia onda
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 217: 10 | Superficie a tripla onda
+X = u
+Y = v
+Z = sin(u)+sin(v)+0.5*sin(u+v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 218: 10 | Superficie a vortice
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2) + 3*(u/(abs(u)+abs(v)+0.001)))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+
+Indice 219: 10 | Superficie a ripple concentrici
+X = u
+Y = v
+Z = sin(2*sqrt(u^2+v^2))/(1+0.2*(u^2+v^2))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+

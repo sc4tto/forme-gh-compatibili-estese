@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+283
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata tra due curve = 283
+
+NOME FORMA
+----------
+Superficie rigata tra due curve
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1-v)*sin(u) + v*(2*cos(u))
+
+PANEL Y
+-------
+(1-v)*cos(2*u) + v*(2*sin(u))
+
+PANEL Z
+-------
+4*v + 0.3*sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Rigata tra curve.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+249
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Superficie a fiore radiale = 249
+
+NOME FORMA
+----------
+Superficie a fiore radiale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+
+PANEL Z
+-------
+(1 + 0.4*cos(6*v)*sin(u))*cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Forma radiale a petali.

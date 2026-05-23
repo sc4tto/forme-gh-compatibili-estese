@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+116
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Toupie = 116
+
+NOME FORMA
+----------
+Toupie
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(abs(u)-1)^2 * cos(v)
+
+PANEL Y
+-------
+u
+
+PANEL Z
+-------
+(abs(u)-1)^2 * sin(v)
+
+PANEL U DOMAIN
+--------------
+-1 to 1
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

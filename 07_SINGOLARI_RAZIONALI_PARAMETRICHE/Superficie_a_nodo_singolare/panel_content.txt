@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+147
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Superficie a nodo singolare = 147
+
+NOME FORMA
+----------
+Superficie a nodo singolare
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u^2-v^2
+
+PANEL Y
+-------
+2*u*v
+
+PANEL Z
+-------
+u^2+v^2
+
+PANEL U DOMAIN
+--------------
+-1.5 to 1.5
+
+PANEL V DOMAIN
+--------------
+-1.5 to 1.5
+
+NOTE
+----
+Nodo singolare parametrico.

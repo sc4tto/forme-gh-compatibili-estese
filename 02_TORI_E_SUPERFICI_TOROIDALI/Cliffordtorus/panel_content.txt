@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+44
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Cliffordtorus = 44
+
+NOME FORMA
+----------
+Cliffordtorus
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u+v)/(sqrt(2.)+cos(v-u))
+
+PANEL Y
+-------
+sin(v-u)/(sqrt(2.)+cos(v-u))
+
+PANEL Z
+-------
+sin(u+v)/(sqrt(2.)+cos(v-u))
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

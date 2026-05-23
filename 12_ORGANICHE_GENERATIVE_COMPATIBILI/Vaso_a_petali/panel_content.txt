@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+247
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Vaso a petali = 247
+
+NOME FORMA
+----------
+Vaso a petali
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*cos(v)
+
+PANEL Y
+-------
+(0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Vaso parametrico.

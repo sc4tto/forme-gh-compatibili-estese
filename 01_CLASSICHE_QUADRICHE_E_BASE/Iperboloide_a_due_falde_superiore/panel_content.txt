@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+18
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Iperboloide a due falde superiore = 18
+
+NOME FORMA
+----------
+Iperboloide a due falde superiore
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sinh(v)*cos(u)
+
+PANEL Y
+-------
+sinh(v)*sin(u)
+
+PANEL Z
+-------
+cosh(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1.5
+
+NOTE
+----
+Falda superiore.

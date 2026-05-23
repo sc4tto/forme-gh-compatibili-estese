@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+335
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Kuen = 335
+
+NOME FORMA
+----------
+Kuen
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2*(cos(u) + u*sin(u))*sin(v))/(1+ u^2*sin(v)^2)
+
+PANEL Y
+-------
+log(tan(1/2 *v)) + (2*cos(v))/(1+ u^2*sin(v)^2)
+
+PANEL Z
+-------
+(2*(sin(u) - u*cos(u))*sin(v))/(1+ u^2*sin(v)^2)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0.01 to pi-0.01
+
+NOTE
+----
+Formula estratta dal file GHX originale.

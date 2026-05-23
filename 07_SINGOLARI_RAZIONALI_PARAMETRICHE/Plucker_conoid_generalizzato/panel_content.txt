@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+143
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Plucker conoid generalizzato = 143
+
+NOME FORMA
+----------
+Plucker conoid generalizzato
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+sin(3*v)
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Plucker generalizzato.

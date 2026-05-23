@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+195
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie gaussiana 3D = 195
+
+NOME FORMA
+----------
+Superficie gaussiana 3D
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+exp(-0.2*(u^2+v^2))
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Campana gaussiana.

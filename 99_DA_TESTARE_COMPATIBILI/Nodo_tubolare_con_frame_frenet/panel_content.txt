@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+358
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Nodo tubolare con frame frenet = 358
+
+NOME FORMA
+----------
+Nodo tubolare con frame frenet
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+(sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+
+PANEL Y
+-------
+(cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+
+PANEL Z
+-------
+(-sin(3*u) + 0.2*sin(v))*1
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo con frame semplificato.

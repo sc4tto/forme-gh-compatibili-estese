@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+46
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Supertoroide = 46
+
+NOME FORMA
+----------
+Supertoroide
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + (1.2)*cos(v)^3)*cos(u)
+
+PANEL Y
+-------
+(3 + (1.2)*cos(v)^3)*sin(u)
+
+PANEL Z
+-------
+(1.2)*sin(v)^3
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Variante toroidale parametrica.

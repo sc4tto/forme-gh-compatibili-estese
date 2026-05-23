@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+36
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toro a sezione triangolare smussata = 36
+
+NOME FORMA
+----------
+Toro a sezione triangolare smussata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + ((1 + 0.25*cos(3*v)))*cos(v))*cos(u)
+
+PANEL Y
+-------
+(3 + ((1 + 0.25*cos(3*v)))*cos(v))*sin(u)
+
+PANEL Z
+-------
+((1 + 0.25*cos(3*v)))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Variante toroidale parametrica.

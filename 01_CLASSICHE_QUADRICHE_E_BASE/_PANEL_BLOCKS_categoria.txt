@@ -1,0 +1,210 @@
+﻿CATEGORIA: 01_CLASSICHE_QUADRICHE_E_BASE
+
+Indice 0: 01 | Piano parametrico
+X = u
+Y = v
+Z = 0
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 1: 01 | Griglia cartesiana
+X = u
+Y = v
+Z = 0
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 2: 01 | Griglia cartesiana deformata
+X = u
+Y = v
+Z = 0.3*sin(u)*cos(v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 3: 01 | Sfera
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 4: 01 | Sfera parametrica base
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 5: 01 | Ellissoide
+X = 3*sin(u)*cos(v)
+Y = 2*sin(u)*sin(v)
+Z = 1.5*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 6: 01 | Sferoide oblato
+X = 2*cos(u)*cos(v)
+Y = 1.2*sin(u)
+Z = 2*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 7: 01 | Sferoide prolato
+X = 1.2*cos(u)*cos(v)
+Y = 2*sin(u)
+Z = 1.2*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 8: 01 | Cilindro circolare
+X = cos(u)
+Y = sin(u)
+Z = v
+U domain = 0 to 2*pi
+V domain = -3 to 3
+Stato = OK
+
+Indice 9: 01 | Cilindro ellittico
+X = 3*cos(u)
+Y = 1.5*sin(u)
+Z = v
+U domain = 0 to 2*pi
+V domain = -3 to 3
+Stato = OK
+
+Indice 10: 01 | Cilindro parabolico
+X = u
+Y = v
+Z = 0.25*u^2
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 11: 01 | Cilindro iperbolico
+X = cosh(u)
+Y = sinh(u)
+Z = v
+U domain = -1.5 to 1.5
+V domain = -3 to 3
+Stato = OK
+
+Indice 12: 01 | Cono circolare
+X = v*cos(u)
+Y = v*sin(u)
+Z = 2*v
+U domain = 0 to 2*pi
+V domain = 0 to 2
+Stato = OK
+
+Indice 13: 01 | Cono ellittico
+X = 2*v*cos(u)
+Y = v*sin(u)
+Z = 3*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 14: 01 | Doppio cono
+X = v*cos(u)
+Y = v*sin(u)
+Z = 2*v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 15: 01 | Paraboloide ellittico
+X = u*cos(v)
+Y = 1.5*u*sin(v)
+Z = 0.25*u^2
+U domain = 0 to 4
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 16: 01 | Paraboloide iperbolico
+X = u
+Y = v
+Z = 0.25*(u^2 - v^2)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 17: 01 | Iperboloide a una falda
+X = cosh(v)*cos(u)
+Y = cosh(v)*sin(u)
+Z = sinh(v)
+U domain = 0 to 2*pi
+V domain = -1.5 to 1.5
+Stato = OK
+
+Indice 18: 01 | Iperboloide a due falde superiore
+X = sinh(v)*cos(u)
+Y = sinh(v)*sin(u)
+Z = cosh(v)
+U domain = 0 to 2*pi
+V domain = 0 to 1.5
+Stato = OK
+
+Indice 19: 01 | Superficie conica ellittica
+X = 2*v*cos(u)
+Y = 1*v*sin(u)
+Z = 3*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 20: 01 | Regolo iperbolico
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 21: 01 | Disco parametrico
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 22: 01 | Annulus parametrico
+X = (1+u)*cos(v)
+Y = (1+u)*sin(v)
+Z = 0
+U domain = 0 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 23: 01 | Cupola sferica
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = 0 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 24: 01 | Calotta ellissoidale
+X = 2*cos(u)*cos(v)
+Y = 1.2*sin(u)
+Z = 2*cos(u)*sin(v)
+U domain = 0 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 25: 01 | Hexaedron
+X = cos(v)^3*cos(u)^3
+Y = sin(u)^3
+Z = sin(v)^3*cos(u)^3
+U domain = -1.3 to 1.3
+V domain = 0 to 2*pi
+Stato = OK
+

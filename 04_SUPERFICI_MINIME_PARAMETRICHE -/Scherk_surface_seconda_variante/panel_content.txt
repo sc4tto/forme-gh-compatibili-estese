@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+78
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Scherk surface seconda variante = 78
+
+NOME FORMA
+----------
+Scherk surface seconda variante
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+log(cos(u)/cos(v))
+
+PANEL U DOMAIN
+--------------
+-1.2 to 1.2
+
+PANEL V DOMAIN
+--------------
+-1.2 to 1.2
+
+NOTE
+----
+Seconda variante Scherk.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+148
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Superficie con auto intersezione = 148
+
+NOME FORMA
+----------
+Superficie con auto intersezione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sin(u)*cos(v)
+
+PANEL Y
+-------
+sin(2*u)*sin(v)
+
+PANEL Z
+-------
+cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Auto-intersezione parametrica.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+21
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Disco parametrico = 21
+
+NOME FORMA
+----------
+Disco parametrico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+0
+
+PANEL U DOMAIN
+--------------
+0 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Disco.

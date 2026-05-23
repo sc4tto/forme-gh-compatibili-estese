@@ -1,0 +1,4026 @@
+﻿Indice 0: 01 | Piano parametrico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Piano_parametrico
+X = u
+Y = v
+Z = 0
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Piano parametrico.
+
+Indice 1: 01 | Griglia cartesiana
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Griglia_cartesiana
+X = u
+Y = v
+Z = 0
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Griglia piana.
+
+Indice 2: 01 | Griglia cartesiana deformata
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Griglia_cartesiana_deformata
+X = u
+Y = v
+Z = 0.3*sin(u)*cos(v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Griglia deformata.
+
+Indice 3: 01 | Sfera
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Sfera
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sfera standard.
+
+Indice 4: 01 | Sfera parametrica base
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Sfera_parametrica_base
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sfera base.
+
+Indice 5: 01 | Ellissoide
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Ellissoide
+X = 3*sin(u)*cos(v)
+Y = 2*sin(u)*sin(v)
+Z = 1.5*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 6: 01 | Sferoide oblato
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Sferoide_oblato
+X = 2*cos(u)*cos(v)
+Y = 1.2*sin(u)
+Z = 2*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sferoide oblato.
+
+Indice 7: 01 | Sferoide prolato
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Sferoide_prolato
+X = 1.2*cos(u)*cos(v)
+Y = 2*sin(u)
+Z = 1.2*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sferoide prolato.
+
+Indice 8: 01 | Cilindro circolare
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cilindro_circolare
+X = cos(u)
+Y = sin(u)
+Z = v
+U domain = 0 to 2*pi
+V domain = -3 to 3
+Stato = OK
+Note = Cilindro circolare.
+
+Indice 9: 01 | Cilindro ellittico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cilindro_ellittico
+X = 3*cos(u)
+Y = 1.5*sin(u)
+Z = v
+U domain = 0 to 2*pi
+V domain = -3 to 3
+Stato = OK
+Note = Formula gia testata in Grasshopper.
+
+Indice 10: 01 | Cilindro parabolico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cilindro_parabolico
+X = u
+Y = v
+Z = 0.25*u^2
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Cilindro parabolico.
+
+Indice 11: 01 | Cilindro iperbolico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cilindro_iperbolico
+X = cosh(u)
+Y = sinh(u)
+Z = v
+U domain = -1.5 to 1.5
+V domain = -3 to 3
+Stato = OK
+Note = Cilindro iperbolico.
+
+Indice 12: 01 | Cono circolare
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cono_circolare
+X = v*cos(u)
+Y = v*sin(u)
+Z = 2*v
+U domain = 0 to 2*pi
+V domain = 0 to 2
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 13: 01 | Cono ellittico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cono_ellittico
+X = 2*v*cos(u)
+Y = v*sin(u)
+Z = 3*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+Note = Cono ellittico.
+
+Indice 14: 01 | Doppio cono
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Doppio_cono
+X = v*cos(u)
+Y = v*sin(u)
+Z = 2*v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+Note = Doppio cono.
+
+Indice 15: 01 | Paraboloide ellittico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Paraboloide_ellittico
+X = u*cos(v)
+Y = 1.5*u*sin(v)
+Z = 0.25*u^2
+U domain = 0 to 4
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 16: 01 | Paraboloide iperbolico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Paraboloide_iperbolico
+X = u
+Y = v
+Z = 0.25*(u^2 - v^2)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 17: 01 | Iperboloide a una falda
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Iperboloide_a_una_falda
+X = cosh(v)*cos(u)
+Y = cosh(v)*sin(u)
+Z = sinh(v)
+U domain = 0 to 2*pi
+V domain = -1.5 to 1.5
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 18: 01 | Iperboloide a due falde superiore
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Iperboloide_a_due_falde_superiore
+X = sinh(v)*cos(u)
+Y = sinh(v)*sin(u)
+Z = cosh(v)
+U domain = 0 to 2*pi
+V domain = 0 to 1.5
+Stato = OK
+Note = Falda superiore.
+
+Indice 19: 01 | Superficie conica ellittica
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Superficie_conica_ellittica
+X = 2*v*cos(u)
+Y = 1*v*sin(u)
+Z = 3*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 20: 01 | Regolo iperbolico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Regolo_iperbolico
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Regolo iperbolico.
+
+Indice 21: 01 | Disco parametrico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Disco_parametrico
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Disco.
+
+Indice 22: 01 | Annulus parametrico
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Annulus_parametrico
+X = (1+u)*cos(v)
+Y = (1+u)*sin(v)
+Z = 0
+U domain = 0 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Anello piano.
+
+Indice 23: 01 | Cupola sferica
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Cupola_sferica
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = 0 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Cupola sferica.
+
+Indice 24: 01 | Calotta ellissoidale
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Calotta_ellissoidale
+X = 2*cos(u)*cos(v)
+Y = 1.2*sin(u)
+Z = 2*cos(u)*sin(v)
+U domain = 0 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Calotta ellissoidale.
+
+Indice 25: 01 | Hexaedron
+Categoria = 01_CLASSICHE_QUADRICHE_E_BASE
+Cartella = Hexaedron
+X = cos(v)^3*cos(u)^3
+Y = sin(u)^3
+Z = sin(v)^3*cos(u)^3
+U domain = -1.3 to 1.3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 26: 02 | Toro standard
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_standard
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula gia usata nella lista 31-80.
+
+Indice 27: 02 | Toro ellittico
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_ellittico
+X = (3 + 1.2*cos(v))*cos(u)
+Y = (3 + 1.2*cos(v))*sin(u)
+Z = 0.6*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sezione ellittica.
+
+Indice 28: 02 | Toro horn
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_horn
+X = (1 + 1*cos(v))*cos(u)
+Y = (1 + 1*cos(v))*sin(u)
+Z = 1*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Horn torus.
+
+Indice 29: 02 | Toro spindle
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_spindle
+X = (0.7 + 1.2*cos(v))*cos(u)
+Y = (0.7 + 1.2*cos(v))*sin(u)
+Z = 1.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Spindle torus.
+
+Indice 30: 02 | Toro self intersecting
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_self_intersecting
+X = (0.5 + 1.3*cos(v))*cos(u)
+Y = (0.5 + 1.3*cos(v))*sin(u)
+Z = 1.3*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Toro auto-intersecante.
+
+Indice 31: 02 | Toro ondulato
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_ondulato
+X = (3 + ((1 + 0.25*sin(6*u)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(6*u)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(6*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 32: 02 | Toro a raggio modulato
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_a_raggio_modulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 33: 02 | Toro a sezione stellata
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_a_sezione_stellata
+X = (3 + ((1 + 0.25*cos(5*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*cos(5*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*cos(5*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 34: 02 | Toro a sezione ellittica
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_a_sezione_ellittica
+X = (3 + 1.2*cos(v))*cos(u)
+Y = (3 + 1.2*cos(v))*sin(u)
+Z = 0.6*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Toro a sezione ellittica.
+
+Indice 35: 02 | Toro a sezione quadrata arrotondata
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_a_sezione_quadrata_arrotondata
+X = (3 + (1.2)*cos(v)^3)*cos(u)
+Y = (3 + (1.2)*cos(v)^3)*sin(u)
+Z = (1.2)*sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 36: 02 | Toro a sezione triangolare smussata
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_a_sezione_triangolare_smussata
+X = (3 + ((1 + 0.25*cos(3*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*cos(3*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*cos(3*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 37: 02 | Toro sinusoidale
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_sinusoidale
+X = (3 + ((1 + 0.25*sin(8*u+3*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(8*u+3*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(8*u+3*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 38: 02 | Toro elicoidale
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_elicoidale
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v) + 0.25*u
+U domain = 0 to 4*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Toroide elicoidale aperto.
+
+Indice 39: 02 | Toro doppia onda
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_doppia_onda
+X = (3 + ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*cos(v))*sin(u)
+Z = ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 40: 02 | Toro con pieghe radiali
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_con_pieghe_radiali
+X = (3 + ((1 + 0.25*sin(10*u)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(10*u)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(10*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 41: 02 | Toro con pieghe longitudinali
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_con_pieghe_longitudinali
+X = (3 + ((1 + 0.25*sin(10*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(10*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(10*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 42: 02 | Toro trefoil deformato
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toro_trefoil_deformato
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Toroide deformato tipo trefoil.
+
+Indice 43: 02 | Twisted torus
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Twisted_torus
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v + 2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Toro torsionato.
+
+Indice 44: 02 | Cliffordtorus
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Cliffordtorus
+X = cos(u+v)/(sqrt(2.)+cos(v-u))
+Y = sin(v-u)/(sqrt(2.)+cos(v-u))
+Z = sin(u+v)/(sqrt(2.)+cos(v-u))
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 45: 02 | Lattice toroidale
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Lattice_toroidale
+X = (3 + (1 + 0.25*sin(8*u))*cos(v))*cos(u)
+Y = (3 + (1 + 0.25*sin(8*u))*cos(v))*sin(u)
+Z = (1 + 0.25*sin(8*u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Lattice toroidale.
+
+Indice 46: 02 | Supertoroide
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Supertoroide
+X = (3 + (1.2)*cos(v)^3)*cos(u)
+Y = (3 + (1.2)*cos(v)^3)*sin(u)
+Z = (1.2)*sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 47: 02 | Torus knot base
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Torus_knot_base
+X = (3 + (1)*cos(v))*cos(u)
+Y = (3 + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 48: 02 | Toroidale a petali
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toroidale_a_petali
+X = (3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*sin(u)
+Z = ((1 + 0.35*cos(6*u)*cos(v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 49: 02 | Toroidale con raggi variabili
+Categoria = 02_TORI_E_SUPERFICI_TOROIDALI
+Cartella = Toroidale_con_raggi_variabili
+X = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+Y = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+Z = ((0.8 + 0.25*cos(5*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 50: 03 | Trefoil knot surface
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Trefoil_knot_surface
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo trifoglio approssimato.
+
+Indice 51: 03 | Torus knot surface
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Torus_knot_surface
+X = (3 + cos(3*u) + 0.2*cos(v))*cos(2*u)
+Y = (3 + cos(3*u) + 0.2*cos(v))*sin(2*u)
+Z = sin(3*u) + 0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo toroidale approssimato.
+
+Indice 52: 03 | Cinquefoil knot surface
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Cinquefoil_knot_surface
+X = (3 + cos(5*u) + 0.15*cos(v))*cos(2*u)
+Y = (3 + cos(5*u) + 0.15*cos(v))*sin(2*u)
+Z = sin(5*u) + 0.15*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo cinquefoil approssimato.
+
+Indice 53: 03 | Nodo toroidale 2 3
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Nodo_toroidale_2_3
+X = (3 + cos(3*u) + 0.2*cos(v))*cos(2*u)
+Y = (3 + cos(3*u) + 0.2*cos(v))*sin(2*u)
+Z = sin(3*u) + 0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo toroidale 2-3.
+
+Indice 54: 03 | Nodo toroidale 3 4
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Nodo_toroidale_3_4
+X = (3 + cos(4*u) + 0.2*cos(v))*cos(3*u)
+Y = (3 + cos(4*u) + 0.2*cos(v))*sin(3*u)
+Z = sin(4*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo toroidale 3-4.
+
+Indice 55: 03 | Nodo toroidale 3 5
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Nodo_toroidale_3_5
+X = (3 + cos(5*u) + 0.2*cos(v))*cos(3*u)
+Y = (3 + cos(5*u) + 0.2*cos(v))*sin(3*u)
+Z = sin(5*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo toroidale 3-5.
+
+Indice 56: 03 | Nodo toroidale 4 5
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Nodo_toroidale_4_5
+X = (3 + cos(5*u) + 0.2*cos(v))*cos(4*u)
+Y = (3 + cos(5*u) + 0.2*cos(v))*sin(4*u)
+Z = sin(5*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nodo toroidale 4-5.
+
+Indice 57: 03 | Lemniscate tube
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Lemniscate_tube
+X = (sin(u)/(1 + cos(u)^2)) + 0.15*cos(v)
+Y = (sin(u)*cos(u)/(1 + cos(u)^2)) + 0.15*sin(v)
+Z = 0.3*sin(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo approssimato.
+
+Indice 58: 03 | Tubo lungo curva di Lissajous
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_di_Lissajous
+X = 2*sin(3*u) + 0.15*cos(v)
+Y = 2*sin(4*u + pi/2) + 0.15*sin(v)
+Z = 2*sin(5*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo Lissajous approssimato.
+
+Indice 59: 03 | Tubo lungo Lissajous 3D
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_Lissajous_3D
+X = u
+Y = v
+Z = 0
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = DA_COMPILARE
+Note = Formula generica temporanea.
+
+Indice 60: 03 | Tubo lungo elica circolare
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_elica_circolare
+X = (1 + 0.15*cos(v))*cos(u)
+Y = (1 + 0.15*cos(v))*sin(u)
+Z = 0.25*u + 0.15*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo elicoidale.
+
+Indice 61: 03 | Tubo lungo elica ellittica
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_elica_ellittica
+X = (2 + 0.15*cos(v))*cos(u)
+Y = (1 + 0.15*cos(v))*sin(u)
+Z = 0.25*u + 0.15*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo elica ellittica.
+
+Indice 62: 03 | Tubo lungo spirale logaritmica 3D
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_spirale_logaritmica_3D
+X = (exp(0.06*u)+0.12*cos(v))*cos(u)
+Y = (exp(0.06*u)+0.12*cos(v))*sin(u)
+Z = 0.08*u + 0.12*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo spirale logaritmica.
+
+Indice 63: 03 | Tubo lungo spirale archimedea
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_spirale_archimedea
+X = (0.15*u + 0.2*cos(v))*cos(u)
+Y = (0.15*u + 0.2*cos(v))*sin(u)
+Z = 0.2*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo spirale archimedea.
+
+Indice 64: 03 | Tubo lungo curva sinusoidale spaziale
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_sinusoidale_spaziale
+X = 2*sin(u)+0.15*cos(v)
+Y = 2*sin(2*u)+0.15*sin(v)
+Z = 2*sin(3*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo curva sinusoidale.
+
+Indice 65: 03 | Tubo lungo curva epitrocoide
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_epitrocoide
+X = (2*cos(u)+0.7*cos(3*u))+0.15*cos(v)
+Y = (2*sin(u)-0.7*sin(3*u))+0.15*sin(v)
+Z = 0.2*sin(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo epitrocoide.
+
+Indice 66: 03 | Tubo lungo curva ipotrocoide
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_ipotrocoide
+X = (2*cos(u)+0.7*cos(4*u))+0.15*cos(v)
+Y = (2*sin(u)-0.7*sin(4*u))+0.15*sin(v)
+Z = 0.2*sin(3*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo ipotrocoide.
+
+Indice 67: 03 | Tubo lungo curva a rosetta
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_a_rosetta
+X = (1+0.4*cos(5*u))*cos(u)+0.12*cos(v)
+Y = (1+0.4*cos(5*u))*sin(u)+0.12*sin(v)
+Z = 0.2*sin(5*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo rosetta.
+
+Indice 68: 03 | Tubo lungo curva toroidale modulata
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_toroidale_modulata
+X = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+Y = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+Z = ((0.8 + 0.25*cos(5*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Curva toroidale modulata.
+
+Indice 69: 03 | Tubo lungo spirale sferica
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_spirale_sferica
+X = sin(0.2*u)*cos(u)+0.12*cos(v)
+Y = sin(0.2*u)*sin(u)+0.12*sin(v)
+Z = cos(0.2*u)
+U domain = 0 to 10*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo spirale sferica.
+
+Indice 70: 03 | Tubo lungo curva a otto
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_a_otto
+X = sin(u)+0.15*cos(v)
+Y = sin(u)*cos(u)+0.15*sin(v)
+Z = 0.3*cos(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo curva a otto.
+
+Indice 71: 03 | Tubo lungo curva elicoidale doppia
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Tubo_lungo_curva_elicoidale_doppia
+X = cos(u)+0.2*cos(v)
+Y = sin(u)+0.2*sin(v)
+Z = 0.2*u + 0.3*sin(2*u)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo curva elicoidale doppia.
+
+Indice 72: 03 | Snake
+Categoria = 03_NODI_TUBI_E_CURVE_TUBOLARI
+Cartella = Snake
+X = 1.2*(1 -v/(2*pi))*cos(3*v)*(1 + cos(u)) + 3*cos(3*v)
+Y = 9*v/(2*pi) + 1.2*(1 - v/(2*pi))*sin(u)
+Z = 1.2*(1 -v/(2*pi))*sin(3*v)*(1 + cos(u)) + 3*sin(3*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 73: 04 | Catenoid
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Catenoid
+X = 2*cosh(v/2)*cos(u)
+Y = v
+Z = 2*cosh(v/2)*sin(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 74: 04 | Enneper
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Enneper
+X = u -u^3/3  + u*v^2
+Y = u^2 - v^2
+Z = v -v^3/3  + v*u^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 75: 04 | Enneper 2
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Enneper_2
+X = u*cos(v)-u^3/3*cos(3*v)
+Y = u^2*cos(2*v)
+Z = -u*sin(v)-u^(3)/3*sin(3*v)
+U domain = 0 to 1.2
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 76: 04 | Henneberg
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Henneberg
+X = 2*sinh(u)*cos(v) -(2/3)*sinh(3*u)*cos(3*v)
+Y = 2*cosh(2*u)*cos(2*v)
+Z = 2*sinh(u)*sin(v) +(2/3)*sinh(3*u)*sin(3*v)
+U domain = -1 to 1
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 77: 04 | Scherk surface
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Scherk_surface
+X = u
+Y = v
+Z = log(cos(v)/cos(u))
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = OK
+Note = Superficie di Scherk.
+
+Indice 78: 04 | Scherk surface seconda variante
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Scherk_surface_seconda_variante
+X = u
+Y = v
+Z = log(cos(u)/cos(v))
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = OK
+Note = Seconda variante Scherk.
+
+Indice 79: 04 | Saddle tower approssimata corretta
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Saddle_tower_approssimata_corretta
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.35*u^2*sin(4*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Correzione della duplicazione Scherk/Saddle.
+
+Indice 80: 04 | Elicoide classico
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Elicoide_classico
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide classico.
+
+Indice 81: 04 | Elicoide minimale
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Elicoide_minimale
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide come superficie minima.
+
+Indice 82: 04 | Catalan
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Catalan
+X = u-sin(u)*cosh(v)
+Y = 4*sin(1/2*u)*sinh(v/2)
+Z = 1-cos(u)*cosh(v)
+U domain = -pi to 3*pi
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 83: 04 | Kuen
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Kuen
+X = (2*(cos(u) + u*sin(u))*sin(v))/(1+ u^2*sin(v)^2)
+Y = log(tan(1/2 *v)) + (2*cos(v))/(1+ u^2*sin(v)^2)
+Z = (2*(sin(u) - u*cos(u))*sin(v))/(1+ u^2*sin(v)^2)
+U domain = 0 to 2*pi
+V domain = 0.01 to pi-0.01
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 84: 04 | Riemann
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Riemann
+X = u*v
+Y = 30*u
+Z = v^2 - u^2
+U domain = -6 to 6
+V domain = -25 to 25
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 85: 04 | Superficie minima sinusoidale approssimata
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_minima_sinusoidale_approssimata
+X = u
+Y = v
+Z = 0.4*sin(u)*sinh(v)
+U domain = -2 to 2
+V domain = -1.5 to 1.5
+Stato = OK
+Note = Approssimazione minimale sinusoidale.
+
+Indice 86: 04 | Superficie sella radiale
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_sella_radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*cos(2*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sella radiale.
+
+Indice 87: 04 | Superficie sella multipla 3 lobi
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_sella_multipla_3_lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(3*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sella multipla a 3 lobi.
+
+Indice 88: 04 | Superficie sella multipla 4 lobi
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_sella_multipla_4_lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(4*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sella multipla a 4 lobi.
+
+Indice 89: 04 | Superficie sella multipla 5 lobi
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_sella_multipla_5_lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sella multipla a 5 lobi.
+
+Indice 90: 04 | Superficie sella multipla 6 lobi
+Categoria = 04_SUPERFICI_MINIME_PARAMETRICHE
+Cartella = Superficie_sella_multipla_6_lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Sella multipla a 6 lobi.
+
+Indice 91: 05 | Helix
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Helix
+X = (1-0.1*cos(v))*cos(u)
+Y = 0.1*(sin(v) + u/1.7 -10)
+Z = (1-0.1*cos(v))*sin(u)
+U domain = 0 to 4*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 92: 05 | Helicoidal
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Helicoidal
+X = sinh(v)*sin(u)
+Y = 3*u
+Z = -sinh(v)*cos(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 93: 05 | Hyperhelicoidal
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Hyperhelicoidal
+X = (sinh(v)*cos(3*u))/(1+cosh(u)*cosh(v))
+Y = (cosh(v)*sinh(u))/(1+cosh(u)*cosh(v))
+Z = (sinh(v)*sin(3*u))/(1+cosh(u)*cosh(v))
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 94: 05 | Elicoide classico
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_classico
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide classico.
+
+Indice 95: 05 | Elicoide con raggio variabile
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_con_raggio_variabile
+X = (v + 0.2*u)*cos(u)
+Y = (v + 0.2*u)*sin(u)
+Z = 0.3*u
+U domain = 0 to 6*pi
+V domain = 0 to 2
+Stato = OK
+Note = Raggio variabile.
+
+Indice 96: 05 | Elicoide doppio
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_doppio
+X = v*cos(u)
+Y = v*sin(u)
+Z = sin(2*u) + 0.2*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide ondulato.
+
+Indice 97: 05 | Elicoide triplo
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_triplo
+X = v*cos(u)
+Y = v*sin(u)
+Z = sin(3*u)+0.2*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide triplo.
+
+Indice 98: 05 | Elicoide con sezione ellittica
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_con_sezione_ellittica
+X = 2*v*cos(u)
+Y = v*sin(u)
+Z = 0.4*u
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Sezione ellittica.
+
+Indice 99: 05 | Elicoide sinusoidale
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_sinusoidale
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.3*u + 0.4*sin(4*u)
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+Note = Elicoide sinusoidale.
+
+Indice 100: 05 | Elicoide a passo variabile
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Elicoide_a_passo_variabile
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.15*u + 0.02*u^2
+U domain = 0 to 8*pi
+V domain = -2 to 2
+Stato = OK
+Note = Passo variabile.
+
+Indice 101: 05 | Spirale logaritmica estrusa
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Spirale_logaritmica_estrusa
+X = exp(0.08*u)*cos(u)
+Y = exp(0.08*u)*sin(u)
+Z = v
+U domain = 0 to 8*pi
+V domain = -1 to 1
+Stato = OK
+Note = Spirale estrusa.
+
+Indice 102: 05 | Spirale archimedea tubolare
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Spirale_archimedea_tubolare
+X = (0.15*u + 0.2*cos(v))*cos(u)
+Y = (0.15*u + 0.2*cos(v))*sin(u)
+Z = 0.2*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Tubo spirale.
+
+Indice 103: 05 | Spirale sferica
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Spirale_sferica
+X = sin(v)*cos(u)
+Y = sin(v)*sin(u)
+Z = cos(v)+0.05*u
+U domain = 0 to 8*pi
+V domain = 0.1 to pi-0.1
+Stato = OK
+Note = Spirale sferica.
+
+Indice 104: 05 | Spirale conica
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Spirale_conica
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*u
+U domain = 0 to 4
+V domain = 0 to 6*pi
+Stato = OK
+Note = Spirale conica.
+
+Indice 105: 05 | Superficie a vite con profilo sinusoidale
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Superficie_a_vite_con_profilo_sinusoidale
+X = (1 + 0.3*sin(4*v))*v*cos(u)
+Y = (1 + 0.3*sin(4*v))*v*sin(u)
+Z = 0.4*u
+U domain = 0 to 6*pi
+V domain = 0.2 to 2
+Stato = OK
+Note = Profilo sinusoidale.
+
+Indice 106: 05 | Superficie di Dini
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Superficie_di_Dini
+X = cos(u)*sin(v)
+Y = sin(u)*sin(v)
+Z = cos(v) + log(tan(v/2)) + 0.2*u
+U domain = 0 to 6*pi
+V domain = 0.2 to 2.8
+Stato = OK
+Note = Superficie di Dini.
+
+Indice 107: 05 | Conoide di Plucker
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conoide_di_Plucker
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Conoide di Plucker.
+
+Indice 108: 05 | Conoide retto
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conoide_retto
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Conoide retto.
+
+Indice 109: 05 | Conoide sinusoidale
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conoide_sinusoidale
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(5*v)+0.2*u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Conoide sinusoidale.
+
+Indice 110: 05 | Shell
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Shell
+X = 1.2^v*(sin(u)^2 *sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2 *cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 111: 05 | Conchiglia parametrica
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conchiglia_parametrica
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+Note = Conchiglia parametrica.
+
+Indice 112: 05 | Conchiglia logaritmica
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conchiglia_logaritmica
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+Note = Conchiglia parametrica.
+
+Indice 113: 05 | Conchiglia alternativa
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Conchiglia_alternativa
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+Note = Conchiglia parametrica.
+
+Indice 114: 05 | Trumpet
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Trumpet
+X = cos(u)*sin(v)
+Y = (cos(v)+log(tan(1/2*v)))
+Z = sin(u)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0.03 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 115: 05 | Horn
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Horn
+X = (2 + u*cos(v))*sin(2*pi*u)
+Y = u *sin(v)
+Z = (2 + u*cos(v))*cos(2*pi*u) + 2*u
+U domain = 0 to 1
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 116: 05 | Toupie
+Categoria = 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+Cartella = Toupie
+X = (abs(u)-1)^2 * cos(v)
+Y = u
+Z = (abs(u)-1)^2 * sin(v)
+U domain = -1 to 1
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 117: 06 | Moebius
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Moebius
+X = cos(v)+u*cos(v/2)*cos(v)
+Y = u*sin(v/2)
+Z = sin(v)+u*cos(v/2)*sin(v)
+U domain = -0.4 to 0.4
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 118: 06 | Nastro di Mobius base
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Nastro_di_Mobius_base
+X = cos(v)+u*cos(v/2)*cos(v)
+Y = u*sin(v/2)
+Z = sin(v)+u*cos(v/2)*sin(v)
+U domain = -0.4 to 0.4
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nastro di Mobius base.
+
+Indice 119: 06 | Nastro di Mobius a piu torsioni
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Nastro_di_Mobius_a_piu_torsioni
+X = (2 + v*cos(3*u/2))*cos(u)
+Y = (2 + v*cos(3*u/2))*sin(u)
+Z = v*sin(3*u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Nastro con torsioni multiple.
+
+Indice 120: 06 | Nastro di Mobius doppia torsione
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Nastro_di_Mobius_doppia_torsione
+X = (2 + v*cos(2*u/2))*cos(u)
+Y = (2 + v*cos(2*u/2))*sin(u)
+Z = v*sin(2*u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Mobius doppia torsione.
+
+Indice 121: 06 | Nastro di Mobius tripla torsione
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Nastro_di_Mobius_tripla_torsione
+X = (2 + v*cos(3*u/2))*cos(u)
+Y = (2 + v*cos(3*u/2))*sin(u)
+Z = v*sin(3*u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Mobius tripla torsione.
+
+Indice 122: 06 | Klein
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Klein
+X = (3*(1+sin(v))+2*(1-cos(v)/2)*cos(u))*cos(v)
+Y = -2*(1-cos(v)/2) * sin(u)
+Z = (4+2*(1-cos(v)/2)*cos(u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 123: 06 | Klein 2
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Klein_2
+X = (2 + cos(v/2)* sin(u) - sin(v/2)* sin(2 *u))* cos(v)
+Y = sin(v/2)* sin(u) + cos(v/2) *sin(2* u)
+Z = (2 + cos(v/2)* sin(u) - sin(v/2)* sin(2 *u))* sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 124: 06 | Klein bottle simmetria diversa
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Klein_bottle_simmetria_diversa
+X = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+Y = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+Z = sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante bottiglia di Klein.
+
+Indice 125: 06 | Klein bottle a collo largo
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Klein_bottle_a_collo_largo
+X = (3 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+Y = (3 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+Z = sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante larga.
+
+Indice 126: 06 | Klein bottle variante larga
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Klein_bottle_variante_larga
+X = (3 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+Y = (3 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+Z = sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Klein larga.
+
+Indice 127: 06 | Cross cap
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Cross_cap
+X = (sin(u) * sin(2 * v) / 2)
+Y = (cos(2 * u) * cos(v) * cos(v))
+Z = (sin(2 * u) * cos(v) * cos(v))
+U domain = -pi/2 to pi/2
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 128: 06 | Roman
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Roman
+X = 1/2*sin(2*u)*sin(v)^2
+Y = 1/2*cos(u)*sin(2*v)
+Z = 1/2*sin(u)*cos(2*v)
+U domain = 0 to pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 129: 06 | Steiner
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Steiner
+X = (sin(2 * u) * cos(v) * cos(v))
+Y = (cos(u) * sin(2 * v))
+Z = (sin(u) * sin(2 * v))
+U domain = -pi/2 to pi/2
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 130: 06 | Sudanese Mobius band approssimata
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Sudanese_Mobius_band_approssimata
+X = sin(u)*cos(v)
+Y = sin(u)*sin(v)
+Z = cos(u)*sin(v/2)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Approssimazione.
+
+Indice 131: 06 | Projective plane parametrico base
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Projective_plane_parametrico_base
+X = (sin(u) * sin(2 * v) / 2)
+Y = (cos(2 * u) * cos(v) * cos(v))
+Z = (sin(2 * u) * cos(v) * cos(v))
+U domain = -pi/2 to pi/2
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Modello projective plane tipo cross-cap.
+
+Indice 132: 06 | Twisted band
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Twisted_band
+X = (2 + v*cos(u/2))*cos(u)
+Y = (2 + v*cos(u/2))*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Nastro torsionato.
+
+Indice 133: 06 | Twisted strip chiusa
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Twisted_strip_chiusa
+X = (2 + v*cos(u/2))*cos(u)
+Y = (2 + v*cos(u/2))*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Nastro torsionato.
+
+Indice 134: 06 | Nastro toroidale non orientabile
+Categoria = 06_TOPOLOGICHE_NON_ORIENTABILI
+Cartella = Nastro_toroidale_non_orientabile
+X = (3 + v*cos(u/2))*cos(u)
+Y = (3 + v*cos(u/2))*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Nastro toroidale non orientabile.
+
+Indice 135: 07 | Whitney umbrella
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Whitney_umbrella
+X = u
+Y = u*v
+Z = v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Whitney umbrella.
+
+Indice 136: 07 | Ding dong surface approssimata
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Ding_dong_surface_approssimata
+X = u
+Y = v
+Z = u^2 + v^2
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = OK
+Note = Approssimazione parametrica.
+
+Indice 137: 07 | Crossed trough surface
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Crossed_trough_surface
+X = u
+Y = v
+Z = u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Crossed trough.
+
+Indice 138: 07 | Cuspidal edge surface
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Cuspidal_edge_surface
+X = u
+Y = v^2
+Z = v^3
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Cuspide.
+
+Indice 139: 07 | Swallowtail surface parametrica
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Swallowtail_surface_parametrica
+X = 3*u^4 + u^2*v
+Y = 4*u^3 + 2*u*v
+Z = v
+U domain = -1.5 to 1.5
+V domain = -1.5 to 1.5
+Stato = OK
+Note = Swallowtail parametrica.
+
+Indice 140: 07 | Tangent developable surface
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Tangent_developable_surface
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Superficie tangente.
+
+Indice 141: 07 | Tangential surface of helix
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Tangential_surface_of_helix
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Superficie tangente.
+
+Indice 142: 07 | Umbilic torus parametrico
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Umbilic_torus_parametrico
+X = sin(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+Y = cos(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+Z = sin(u/3-2*v)+2*sin(u/3+v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Umbilic torus parametrico.
+
+Indice 143: 07 | Plucker conoid generalizzato
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Plucker_conoid_generalizzato
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Plucker generalizzato.
+
+Indice 144: 07 | Conoide di Plucker
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Conoide_di_Plucker
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Conoide di Plucker.
+
+Indice 145: 07 | Superficie cuspidale
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Superficie_cuspidale
+X = u
+Y = v^2
+Z = v^3
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Cuspide.
+
+Indice 146: 07 | Superficie a piega
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Superficie_a_piega
+X = u
+Y = v
+Z = u^3+u*v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Superficie a piega.
+
+Indice 147: 07 | Superficie a nodo singolare
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Superficie_a_nodo_singolare
+X = u^2-v^2
+Y = 2*u*v
+Z = u^2+v^2
+U domain = -1.5 to 1.5
+V domain = -1.5 to 1.5
+Stato = OK
+Note = Nodo singolare parametrico.
+
+Indice 148: 07 | Superficie con auto intersezione
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Superficie_con_auto_intersezione
+X = sin(u)*cos(v)
+Y = sin(2*u)*sin(v)
+Z = cos(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Auto-intersezione parametrica.
+
+Indice 149: 07 | Superficie razionale base
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Superficie_razionale_base
+X = 2*u/(u^2+v^2+1)
+Y = 2*v/(u^2+v^2+1)
+Z = (u^2+v^2-1)/(u^2+v^2+1)
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Parametrizzazione razionale.
+
+Indice 150: 07 | Bonbon
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Bonbon
+X = u
+Y = cos (u)*sin (v)
+Z = cos (u)*cos (v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 151: 07 | Fresnel 1
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Fresnel_1
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 152: 07 | Fresnel 2
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Fresnel_2
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 153: 07 | Cresent
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Cresent
+X = (2 + sin(2* pi* u) *sin(2 *pi* v)) *sin(3* pi *v)
+Y = cos(2* pi *u) *sin(2* pi* v) + 4 *v - 2
+Z = (2 + sin(2* pi *u) *sin(2 *pi *v)) *cos(3* pi *v)
+U domain = 0 to 1
+V domain = 0 to 1
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 154: 07 | Shoe
+Categoria = 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+Cartella = Shoe
+X = u
+Y = 1/3*u^3  - 1/2*v^2
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 155: 08 | Superellissoide
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superellissoide
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 156: 08 | Superellissoide squadrato
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superellissoide_squadrato
+X = 2*cos(u)^5*cos(v)^5
+Y = 2*cos(u)^5*sin(v)^5
+Z = 1.5*sin(u)^5
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 157: 08 | Superellissoide stirato
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superellissoide_stirato
+X = 3*cos(u)^3*cos(v)^3
+Y = 1.2*cos(u)^3*sin(v)^3
+Z = 1.2*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superellissoide stirato.
+
+Indice 158: 08 | Superellissoide schiacciato
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superellissoide_schiacciato
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 0.7*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superellissoide schiacciato.
+
+Indice 159: 08 | Superquadric surface
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superquadric_surface
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 160: 08 | Superquadric ellipsoid
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superquadric_ellipsoid
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 161: 08 | Superquadric cylinder
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superquadric_cylinder
+X = cos(u)^3
+Y = sin(u)^3
+Z = v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+Note = Supercilindro parametrico.
+
+Indice 162: 08 | Superquadric toroid
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superquadric_toroid
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Supertoroide approssimato.
+
+Indice 163: 08 | Supertoroide
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Supertoroide
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Supertoroide approssimato.
+
+Indice 164: 08 | Supertoroide squadrato
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Supertoroide_squadrato
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Supertoroide approssimato.
+
+Indice 165: 08 | Supertoroide stellato
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Supertoroide_stellato
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Supertoroide approssimato.
+
+Indice 166: 08 | Superficie superformula 2D estrusa
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superficie_superformula_2D_estrusa
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 167: 08 | Superficie superformula sferica
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superficie_superformula_sferica
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 168: 08 | Superficie superformula toroidale
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Superficie_superformula_toroidale
+X = (3 + cos(v)^3)*cos(u)^3
+Y = (3 + cos(v)^3)*sin(u)^3
+Z = sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Supertoroide approssimato.
+
+Indice 169: 08 | Astroidal ellipsoid
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Astroidal_ellipsoid
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 170: 08 | Astroidal sphere
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Astroidal_sphere
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 171: 08 | Cuboid smooth parametrico
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Cuboid_smooth_parametrico
+X = 2*cos(u)^3*cos(v)^3
+Y = 1.5*cos(u)^3*sin(v)^3
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Box arrotondato parametrico.
+
+Indice 172: 08 | Rounded box parametrico
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Rounded_box_parametrico
+X = 2*cos(u)^3*cos(v)^3
+Y = 1.5*cos(u)^3*sin(v)^3
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Box arrotondato parametrico.
+
+Indice 173: 08 | Rounded cylinder parametrico
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Rounded_cylinder_parametrico
+X = cos(u)^3
+Y = sin(u)^3
+Z = v
+U domain = 0 to 2*pi
+V domain = -2 to 2
+Stato = OK
+Note = Supercilindro parametrico.
+
+Indice 174: 08 | Forma superellittica radiale
+Categoria = 08_SUPERQUADRICHE_E_SUPERFORMULE
+Cartella = Forma_superellittica_radiale
+X = 2*cos(u)^3*cos(v)^3
+Y = 2*cos(u)^3*sin(v)^3
+Z = 1.5*sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superquadrica/superellissoide approssimata.
+
+Indice 175: 09 | Sfera ondulata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_ondulata
+X = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*cos(v)
+Y = (1 + 0.2*sin(6*u)*cos(4*v))*sin(u)
+Z = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 176: 09 | Sfera stellata parametrica
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_stellata_parametrica
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 177: 09 | Sfera con petali radiali
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_petali_radiali
+X = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.35*sin(6*v)*sin(u))*sin(u)
+Z = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 178: 09 | Sfera con onde longitudinali
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_onde_longitudinali
+X = (1 + 0.25*sin(8*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(8*v))*sin(u)
+Z = (1 + 0.25*sin(8*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 179: 09 | Sfera con onde latitudinali
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_onde_latitudinali
+X = (1 + 0.25*sin(6*u))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(6*u))*sin(u)
+Z = (1 + 0.25*sin(6*u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 180: 09 | Sfera armonica deformata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_armonica_deformata
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 181: 09 | Superficie armonica sferica approssimata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Superficie_armonica_sferica_approssimata
+X = (1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*cos(v)
+Y = (1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*sin(v)
+Z = (1 + 0.3*sin(3*u)*cos(2*v))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Armonica sferica approssimata.
+
+Indice 182: 09 | Sfera con simmetria tetraedrica approssimata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_simmetria_tetraedrica_approssimata
+X = (1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*cos(v)
+Y = (1 + 0.18*(sin(3*u)*cos(3*v)))*sin(u)
+Z = (1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 183: 09 | Sfera con simmetria cubica approssimata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_simmetria_cubica_approssimata
+X = (1 + 0.18*(cos(4*u)+cos(4*v)))*cos(u)*cos(v)
+Y = (1 + 0.18*(cos(4*u)+cos(4*v)))*sin(u)
+Z = (1 + 0.18*(cos(4*u)+cos(4*v)))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 184: 09 | Sfera con simmetria icosaedrica approssimata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_con_simmetria_icosaedrica_approssimata
+X = (1 + 0.16*sin(5*u)*cos(5*v))*cos(u)*cos(v)
+Y = (1 + 0.16*sin(5*u)*cos(5*v))*sin(u)
+Z = (1 + 0.16*sin(5*u)*cos(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 185: 09 | Sfera pulsante parametrica
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_pulsante_parametrica
+X = (1 + 0.25*sin(4*u+3*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(4*u+3*v))*sin(u)
+Z = (1 + 0.25*sin(4*u+3*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 186: 09 | Sfera frastagliata sinusoidale
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_frastagliata_sinusoidale
+X = (1 + 0.15*sin(12*u)*sin(7*v))*cos(u)*cos(v)
+Y = (1 + 0.15*sin(12*u)*sin(7*v))*sin(u)
+Z = (1 + 0.15*sin(12*u)*sin(7*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 187: 09 | Sfera a rosetta
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_a_rosetta
+X = (1 + 0.25*cos(8*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.25*cos(8*v)*sin(u))*sin(u)
+Z = (1 + 0.25*cos(8*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 188: 09 | Sfera a spine morbide
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_a_spine_morbide
+X = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*cos(v)
+Y = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*sin(u)
+Z = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 189: 09 | Sfera a griglia deformata
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Sfera_a_griglia_deformata
+X = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*cos(v)
+Y = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*sin(u)
+Z = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 190: 09 | Cupola sinusoidale
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Cupola_sinusoidale
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 191: 09 | Cupola a petali
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Cupola_a_petali
+X = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.35*sin(6*v)*sin(u))*sin(u)
+Z = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 192: 09 | Cupola radiale
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Cupola_radiale
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 193: 09 | Stereosphere
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Stereosphere
+X = 2.*u/(u*u+v*v+1.)
+Y = (u*u+v*v-1.)/(u*u+v*v+1.)
+Z = 2.*v/(u*u+v*v+1.)
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 194: 09 | Cosinus
+Categoria = 09_SFERICHE_RADIALI_DEFORMATE
+Cartella = Cosinus
+X = u
+Y = sin(pi*((u)^2+(v)^2))/2
+Z = v
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 195: 10 | Superficie gaussiana 3D
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_gaussiana_3D
+X = u
+Y = v
+Z = exp(-0.2*(u^2+v^2))
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Campana gaussiana.
+
+Indice 196: 10 | Superficie sinc
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_sinc
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))/sqrt(u^2+v^2)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Sinc radiale. Attenzione al centro.
+
+Indice 197: 10 | Superficie sinc regolarizzata
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_sinc_regolarizzata
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2)+0.001)/(sqrt(u^2+v^2)+0.001)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 198: 10 | Superfici onda
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superfici_onda
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Onda radiale.
+
+Indice 199: 10 | Onda radiale
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Onda_radiale
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 200: 10 | Onda piana
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Onda_piana
+X = u
+Y = v
+Z = sin(u)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 201: 10 | Onda doppia
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Onda_doppia
+X = u
+Y = v
+Z = sin(u)+0.5*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 202: 10 | Onda interferenza due sorgenti
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Onda_interferenza_due_sorgenti
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 203: 10 | Onda interferenza tre sorgenti
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Onda_interferenza_tre_sorgenti
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2)) + sin(sqrt(u^2+(v-2)^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 204: 10 | Superficie di interferenza onde
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_di_interferenza_onde
+X = u
+Y = v
+Z = sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2))
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Interferenza onde.
+
+Indice 205: 10 | Superficie di Bessel approssimata
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_di_Bessel_approssimata
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))/sqrt(u^2+v^2)
+U domain = -10 to 10
+V domain = -10 to 10
+Stato = OK
+Note = Approssimazione tipo Bessel.
+
+Indice 206: 10 | Superficie di fase placeholder
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_di_fase_placeholder
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -2*pi to 2*pi
+V domain = -2*pi to 2*pi
+Stato = OK
+Note = Placeholder.
+
+Indice 207: 10 | Superficie di probabilita quantistica
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_di_probabilita_quantistica
+X = u
+Y = v
+Z = exp(-(u^2+v^2))*cos(3*u)^2
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Densita visuale.
+
+Indice 208: 10 | Superficie sinusoidale esplicita
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_sinusoidale_esplicita
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -4*pi to 4*pi
+V domain = -4*pi to 4*pi
+Stato = OK
+Note = Superficie esplicita.
+
+Indice 209: 10 | Superficie noise based approssimata
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_noise_based_approssimata
+X = u
+Y = v
+Z = 0.5*sin(u) + 0.3*sin(2*v) + 0.2*sin(3*u + v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Noise deterministico.
+
+Indice 210: 10 | Fractal terrain approssimato
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Fractal_terrain_approssimato
+X = u
+Y = v
+Z = 0.5*sin(2*u) + 0.25*sin(5*v) + 0.15*sin(3*u+4*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Terrain sinusoidale approssimato.
+
+Indice 211: 10 | Griglia ondulata
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Griglia_ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 212: 10 | Griglia sinusoidale doppia
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Griglia_sinusoidale_doppia
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 213: 10 | Griglia sinusoidale radiale
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Griglia_sinusoidale_radiale
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 214: 10 | Canopy sinusoidale
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Canopy_sinusoidale
+X = u
+Y = v
+Z = 1.2 + 0.5*sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 215: 10 | Membrana tesa parametrica
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Membrana_tesa_parametrica
+X = u
+Y = v
+Z = 0.15*(u^2-v^2)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 216: 10 | Superficie a doppia onda
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_a_doppia_onda
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 217: 10 | Superficie a tripla onda
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_a_tripla_onda
+X = u
+Y = v
+Z = sin(u)+sin(v)+0.5*sin(u+v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 218: 10 | Superficie a vortice
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_a_vortice
+X = u
+Y = v
+Z = sin(sqrt(u^2+v^2) + 3*(u/(abs(u)+abs(v)+0.001)))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 219: 10 | Superficie a ripple concentrici
+Categoria = 10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+Cartella = Superficie_a_ripple_concentrici
+X = u
+Y = v
+Z = sin(2*sqrt(u^2+v^2))/(1+0.2*(u^2+v^2))
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Superficie esplicita z=f(u,v).
+
+Indice 220: 11 | Superficie a reticolo sinusoidale
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_reticolo_sinusoidale
+X = u
+Y = v
+Z = sin(u)*sin(v)
+U domain = -4*pi to 4*pi
+V domain = -4*pi to 4*pi
+Stato = OK
+Note = Reticolo sinusoidale.
+
+Indice 221: 11 | Lattice toroidale
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Lattice_toroidale
+X = (3 + (1 + 0.25*sin(8*u))*cos(v))*cos(u)
+Y = (3 + (1 + 0.25*sin(8*u))*cos(v))*sin(u)
+Z = (1 + 0.25*sin(8*u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Lattice toroidale.
+
+Indice 222: 11 | Superficie periodica uv
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_periodica_uv
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 223: 11 | Superficie a doppia ondulazione
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_doppia_ondulazione
+X = u
+Y = v
+Z = sin(u)+sin(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 224: 11 | Superficie a pieghe diagonali
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_pieghe_diagonali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 225: 11 | Superficie a pieghe ortogonali
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_pieghe_ortogonali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 226: 11 | Superficie a pieghe radiali
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_pieghe_radiali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 227: 11 | Superficie a nervature radiali
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_nervature_radiali
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*sin(10*v)+0.1*u
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nervature.
+
+Indice 228: 11 | Superficie a nervature circolari
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_nervature_circolari
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*sin(10*v)+0.1*u
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Nervature.
+
+Indice 229: 11 | Superficie a pelle ondulata
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_a_pelle_ondulata
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 230: 11 | Superficie alveolare parametrica
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Superficie_alveolare_parametrica
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 231: 11 | Pattern sinusoidale radiale
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_sinusoidale_radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*sin(5*u)*cos(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Pattern radiale.
+
+Indice 232: 11 | Pattern toroidale modulato
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_toroidale_modulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 233: 11 | Pattern a scacchiera morbida
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_a_scacchiera_morbida
+X = u
+Y = v
+Z = 0.2*sin(3*u)*sin(3*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Scacchiera morbida.
+
+Indice 234: 11 | Pattern a celle sinusoidali
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_a_celle_sinusoidali
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 235: 11 | Pattern a diamante parametrico
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_a_diamante_parametrico
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 236: 11 | Pattern a esagoni approssimato
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Pattern_a_esagoni_approssimato
+X = u
+Y = v
+Z = 0.25*sin(3*u)*sin(3*v)
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Pattern esagoni approssimato.
+
+Indice 237: 11 | Reticolo uv ondulato
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Reticolo_uv_ondulato
+X = u
+Y = v
+Z = sin(u)*cos(v)
+U domain = -6 to 6
+V domain = -6 to 6
+Stato = OK
+Note = Pattern periodico esplicito.
+
+Indice 238: 11 | Reticolo radiale ondulato
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Reticolo_radiale_ondulato
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*sin(5*u)*cos(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Pattern radiale.
+
+Indice 239: 11 | Reticolo toroidale ondulato
+Categoria = 11_PERIODICHE_RETICOLARI_PATTERN
+Cartella = Reticolo_toroidale_ondulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 240: 12 | Organic blob parametrico
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Organic_blob_parametrico
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 241: 12 | Superficie biomorfa radiale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_biomorfa_radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 242: 12 | Superficie corallina semplificata
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_corallina_semplificata
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 243: 12 | Superficie a branchie sinusoidali
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_branchie_sinusoidali
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 244: 12 | Superficie a increspature concentriche
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_increspature_concentriche
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 245: 12 | Vaso parametrico sinusoidale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Vaso_parametrico_sinusoidale
+X = (0.8 + 0.25*sin(3*u))*cos(v)
+Y = (0.8 + 0.25*sin(3*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Vaso parametrico.
+
+Indice 246: 12 | Vaso elicoidale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Vaso_elicoidale
+X = (0.8 + 0.25*sin(3*u + 4*v))*cos(v)
+Y = (0.8 + 0.25*sin(3*u + 4*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Vaso parametrico.
+
+Indice 247: 12 | Vaso a petali
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Vaso_a_petali
+X = (0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*cos(v)
+Y = (0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Vaso parametrico.
+
+Indice 248: 12 | Vaso a sezione variabile
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Vaso_a_sezione_variabile
+X = (0.8 + 0.2*sin(4*u)*cos(5*v))*cos(v)
+Y = (0.8 + 0.2*sin(4*u)*cos(5*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Vaso parametrico.
+
+Indice 249: 12 | Superficie a fiore radiale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_fiore_radiale
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma radiale a petali.
+
+Indice 250: 12 | Superficie a petali sinusoidali
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_petali_sinusoidali
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma radiale a petali.
+
+Indice 251: 12 | Superficie a rosetta 3D
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_rosetta_3D
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma radiale a petali.
+
+Indice 252: 12 | Superficie radiale con frequenza variabile
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_radiale_con_frequenza_variabile
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 253: 12 | Superficie polare estrusa
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_polare_estrusa
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 254: 12 | Superficie organica a nervature
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_organica_a_nervature
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 255: 12 | Superficie organica toroidale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_organica_toroidale
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Variante toroidale parametrica.
+
+Indice 256: 12 | Superficie organica sferica
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_organica_sferica
+X = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*cos(v)
+Y = (1 + 0.2*sin(6*u)*cos(4*v))*sin(u)
+Z = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Deformazione sferica parametrica.
+
+Indice 257: 12 | Superficie a crescita radiale
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_crescita_radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 258: 12 | Superficie a piega morbida
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_piega_morbida
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 259: 12 | Superficie a pelle organica
+Categoria = 12_ORGANICHE_GENERATIVE_COMPATIBILI
+Cartella = Superficie_a_pelle_organica
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Forma organica parametrica approssimata.
+
+Indice 260: 13 | Cardioide di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Cardioide_di_rivoluzione
+X = (1 + cos(u))*cos(v)
+Y = (1 + cos(u))*sin(v)
+Z = sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 261: 13 | Nefroide di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Nefroide_di_rivoluzione
+X = (1 + 2*cos(u))*cos(v)
+Y = (1 + 2*cos(u))*sin(v)
+Z = 2*sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 262: 13 | Asteroide di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Asteroide_di_rivoluzione
+X = (cos(u)^3)*cos(v)
+Y = (cos(u)^3)*sin(v)
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 263: 13 | Lemniscata di Bernoulli di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Lemniscata_di_Bernoulli_di_rivoluzione
+X = (sin(2*u))*cos(v)
+Y = (sin(2*u))*sin(v)
+Z = 0.3*cos(2*u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 264: 13 | Rosa polare di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Rosa_polare_di_rivoluzione
+X = (1 + 0.4*cos(5*u))*cos(v)
+Y = (1 + 0.4*cos(5*u))*sin(v)
+Z = sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 265: 13 | Spirale di Fermat di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Spirale_di_Fermat_di_rivoluzione
+X = (0.35*sqrt(u))*cos(v)
+Y = (0.35*sqrt(u))*sin(v)
+Z = 0.2*u
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 266: 13 | Spirale iperbolica di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Spirale_iperbolica_di_rivoluzione
+X = (1/(0.2+u))*cos(v)
+Y = (1/(0.2+u))*sin(v)
+Z = 0.2*u
+U domain = 0.2 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 267: 13 | Folium di Descartes di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Folium_di_Descartes_di_rivoluzione
+X = (1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*cos(v)
+Y = (1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*sin(v)
+Z = 0.3*u
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 268: 13 | Profilo sinusoidale di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_sinusoidale_di_rivoluzione
+X = (1 + 0.25*sin(4*u))*cos(v)
+Y = (1 + 0.25*sin(4*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 269: 13 | Profilo gaussiano di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_gaussiano_di_rivoluzione
+X = (exp(-u^2) + 0.2)*cos(v)
+Y = (exp(-u^2) + 0.2)*sin(v)
+Z = u
+U domain = -2.5 to 2.5
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 270: 13 | Profilo esponenziale di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_esponenziale_di_rivoluzione
+X = (exp(0.25*u))*cos(v)
+Y = (exp(0.25*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 271: 13 | Profilo logaritmico di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_logaritmico_di_rivoluzione
+X = (log(u+1.2)+1)*cos(v)
+Y = (log(u+1.2)+1)*sin(v)
+Z = u
+U domain = 0.01 to 4
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 272: 13 | Profilo a campana di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_campana_di_rivoluzione
+X = (exp(-u^2) + 0.2)*cos(v)
+Y = (exp(-u^2) + 0.2)*sin(v)
+Z = u
+U domain = -2.5 to 2.5
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 273: 13 | Profilo a goccia di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_goccia_di_rivoluzione
+X = (0.5 + sin(u))*cos(v)
+Y = (0.5 + sin(u))*sin(v)
+Z = cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 274: 13 | Profilo a vaso di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_vaso_di_rivoluzione
+X = (0.8 + 0.25*sin(3*u) + 0.15*u^2)*cos(v)
+Y = (0.8 + 0.25*sin(3*u) + 0.15*u^2)*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 275: 13 | Profilo a clessidra di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_clessidra_di_rivoluzione
+X = (0.4 + 0.4*u^2)*cos(v)
+Y = (0.4 + 0.4*u^2)*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 276: 13 | Profilo a tromba di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_tromba_di_rivoluzione
+X = (0.3 + exp(0.4*u))*cos(v)
+Y = (0.3 + exp(0.4*u))*sin(v)
+Z = u
+U domain = -3 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 277: 13 | Profilo a colonna di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_colonna_di_rivoluzione
+X = (1 + 0.1*sin(8*u))*cos(v)
+Y = (1 + 0.1*sin(8*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 278: 13 | Profilo a petaliforme di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_petaliforme_di_rivoluzione
+X = (1 + 0.25*sin(6*u))*cos(v)
+Y = (1 + 0.25*sin(6*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 279: 13 | Profilo a onda di rivoluzione
+Categoria = 13_SUPERFICI_DI_RIVOLUZIONE
+Cartella = Profilo_a_onda_di_rivoluzione
+X = (1 + 0.2*sin(5*u))*cos(v)
+Y = (1 + 0.2*sin(5*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Superficie di rivoluzione parametrica.
+
+Indice 280: 14 | Regolo iperbolico
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Regolo_iperbolico
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Regolo/conoide parametrico.
+
+Indice 281: 14 | Superficie rigata base
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_base
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Superficie rigata base.
+
+Indice 282: 14 | Superficie rigata sinusoidale
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_sinusoidale
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Superficie rigata base.
+
+Indice 283: 14 | Superficie rigata tra due curve
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_tra_due_curve
+X = (1-v)*sin(u) + v*(2*cos(u))
+Y = (1-v)*cos(2*u) + v*(2*sin(u))
+Z = 4*v + 0.3*sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+Note = Rigata tra curve.
+
+Indice 284: 14 | Superficie rigata tra due cerchi
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_tra_due_cerchi
+X = (1-v)*2*cos(u) + v*3*cos(u+pi/4)
+Y = (1-v)*2*sin(u) + v*3*sin(u+pi/4)
+Z = 4*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+Note = Rigata tra due cerchi.
+
+Indice 285: 14 | Superficie rigata tra due ellissi
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_tra_due_ellissi
+X = (1-v)*2*cos(u) + v*3*cos(u+pi/5)
+Y = (1-v)*sin(u) + v*1.5*sin(u+pi/5)
+Z = 4*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+Note = Rigata tra due ellissi.
+
+Indice 286: 14 | Superficie rigata elicoidale
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_elicoidale
+X = (1-v)*cos(u) + v*2*cos(u+pi/2)
+Y = (1-v)*sin(u) + v*2*sin(u+pi/2)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = 0 to 1
+Stato = OK
+Note = Rigata elicoidale.
+
+Indice 287: 14 | Superficie rigata toroidale
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_toroidale
+X = (3 + v*cos(6*u))*cos(u)
+Y = (3 + v*cos(6*u))*sin(u)
+Z = v*sin(6*u)
+U domain = 0 to 2*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Nastro rigato toroidale.
+
+Indice 288: 14 | Superficie rigata a torsione variabile
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Superficie_rigata_a_torsione_variabile
+X = u*cos(v+0.5*u)
+Y = u*sin(v+0.5*u)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Rigata a torsione variabile.
+
+Indice 289: 14 | Conoide retto
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Conoide_retto
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Conoide retto.
+
+Indice 290: 14 | Conoide sinusoidale
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Conoide_sinusoidale
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Superficie rigata base.
+
+Indice 291: 14 | Conoide cilindrico
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Conoide_cilindrico
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Superficie rigata base.
+
+Indice 292: 14 | Tangent developable surface
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Tangent_developable_surface
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Developable tangente approssimata.
+
+Indice 293: 14 | Tangential surface of helix
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Tangential_surface_of_helix
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Developable tangente approssimata.
+
+Indice 294: 14 | Tangential surface of spiral
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Tangential_surface_of_spiral
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+Note = Developable tangente approssimata.
+
+Indice 295: 14 | Binormal developable surface
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Binormal_developable_surface
+X = cos(u) + v*cos(2*u)
+Y = sin(u) + v*sin(2*u)
+Z = 0.4*u + 0.2*v
+U domain = 0 to 6*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Superficie normale/binormale approssimata.
+
+Indice 296: 14 | Normal surface of curve
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Normal_surface_of_curve
+X = cos(u) + v*cos(2*u)
+Y = sin(u) + v*sin(2*u)
+Z = 0.4*u + 0.2*v
+U domain = 0 to 6*pi
+V domain = -0.5 to 0.5
+Stato = OK
+Note = Superficie normale/binormale approssimata.
+
+Indice 297: 14 | Developable strip
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Developable_strip
+X = cos(u) + v*cos(u/2)*cos(u)
+Y = sin(u) + v*cos(u/2)*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Nastro sviluppabile.
+
+Indice 298: 14 | Ruled toroidal strip
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Ruled_toroidal_strip
+X = cos(u) + v*cos(u/2)*cos(u)
+Y = sin(u) + v*cos(u/2)*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Nastro sviluppabile.
+
+Indice 299: 14 | Ruled twisted strip
+Categoria = 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+Cartella = Ruled_twisted_strip
+X = u*cos(v+0.5*u)
+Y = u*sin(v+0.5*u)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Rigata a torsione variabile.
+
+Indice 300: 15 | Canopy sinusoidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Canopy_sinusoidale
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 301: 15 | Shell parametrica a doppia curvatura
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Shell_parametrica_a_doppia_curvatura
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 302: 15 | Griglia spaziale ondulata
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Griglia_spaziale_ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 303: 15 | Membrana tesa parametrica
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Membrana_tesa_parametrica
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 304: 15 | Superficie a torsione progressiva
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_torsione_progressiva
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 305: 15 | Superficie loft matematica tra due profili
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_loft_matematica_tra_due_profili
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 306: 15 | Superficie a pieghe diagonali
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_pieghe_diagonali
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 307: 15 | Superficie a pieghe radiali
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_pieghe_radiali
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 308: 15 | Superficie a ventaglio elicoidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_ventaglio_elicoidale
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 309: 15 | Superficie a nastro sinusoidale chiuso
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_nastro_sinusoidale_chiuso
+X = (2 + v*cos(u))*cos(u)
+Y = (2 + v*cos(u))*sin(u)
+Z = v*sin(u)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Nastro architettonico.
+
+Indice 310: 15 | Superficie a nastro toroidale deformato
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Superficie_a_nastro_toroidale_deformato
+X = (2 + v*cos(u))*cos(u)
+Y = (2 + v*cos(u))*sin(u)
+Z = v*sin(u)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+Note = Nastro architettonico.
+
+Indice 311: 15 | Cupola parametrica ondulata
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Cupola_parametrica_ondulata
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Cupola/volta.
+
+Indice 312: 15 | Volta sinusoidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Volta_sinusoidale
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Cupola/volta.
+
+Indice 313: 15 | Volta a sella
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Volta_a_sella
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Cupola/volta.
+
+Indice 314: 15 | Volta a pieghe
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Volta_a_pieghe
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+Note = Cupola/volta.
+
+Indice 315: 15 | Pilastro toroidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Pilastro_toroidale
+X = (1+0.15*sin(8*u))*cos(v)
+Y = (1+0.15*sin(8*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Colonna parametrica.
+
+Indice 316: 15 | Colonna sinusoidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Colonna_sinusoidale
+X = (1+0.15*sin(8*u))*cos(v)
+Y = (1+0.15*sin(8*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Colonna parametrica.
+
+Indice 317: 15 | Torre elicoidale
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Torre_elicoidale
+X = (1+0.2*sin(6*u))*cos(u)
+Y = (1+0.2*sin(6*u))*sin(u)
+Z = 0.25*u
+U domain = 0 to 10*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Torre elicoidale.
+
+Indice 318: 15 | Torre a sezione variabile
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Torre_a_sezione_variabile
+X = (1+0.3*sin(3*u))*cos(v)
+Y = (1+0.3*sin(3*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Torre a sezione variabile.
+
+Indice 319: 15 | Facciata parametrica ondulata
+Categoria = 15_SUPERFICI_ARCHITETTONICHE
+Cartella = Facciata_parametrica_ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+Note = Superficie architettonica parametrica.
+
+Indice 320: 16 | Klein
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Klein
+X = (3*(1+sin(v))+2*(1-cos(v)/2)*cos(u))*cos(v)
+Y = -2*(1-cos(v)/2) * sin(u)
+Z = (4+2*(1-cos(v)/2)*cos(u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 321: 16 | Shell
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Shell
+X = 1.2^v*(sin(u)^2 *sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2 *cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 322: 16 | Cosinus
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Cosinus
+X = u
+Y = sin(pi*((u)^2+(v)^2))/2
+Z = v
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 323: 16 | Moebius
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Moebius
+X = cos(v)+u*cos(v/2)*cos(v)
+Y = u*sin(v/2)
+Z = sin(v)+u*cos(v/2)*sin(v)
+U domain = -0.4 to 0.4
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 324: 16 | Riemann
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Riemann
+X = u*v
+Y = 30*u
+Z = v^2 - u^2
+U domain = -6 to 6
+V domain = -25 to 25
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 325: 16 | Klein 2
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Klein_2
+X = (2 + cos(v/2)* sin(u) - sin(v/2)* sin(2 *u))* cos(v)
+Y = sin(v/2)* sin(u) + cos(v/2) *sin(2* u)
+Z = (2 + cos(v/2)* sin(u) - sin(v/2)* sin(2 *u))* sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 326: 16 | Henneberg
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Henneberg
+X = 2*sinh(u)*cos(v) -(2/3)*sinh(3*u)*cos(3*v)
+Y = 2*cosh(2*u)*cos(2*v)
+Z = 2*sinh(u)*sin(v) +(2/3)*sinh(3*u)*sin(3*v)
+U domain = -1 to 1
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 327: 16 | Enneper
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Enneper
+X = u -u^3/3  + u*v^2
+Y = u^2 - v^2
+Z = v -v^3/3  + v*u^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 328: 16 | Helix
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Helix
+X = (1-0.1*cos(v))*cos(u)
+Y = 0.1*(sin(v) + u/1.7 -10)
+Z = (1-0.1*cos(v))*sin(u)
+U domain = 0 to 4*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 329: 16 | Hexaedron
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Hexaedron
+X = cos(v)^3*cos(u)^3
+Y = sin(u)^3
+Z = sin(v)^3*cos(u)^3
+U domain = -1.3 to 1.3
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 330: 16 | Sphere
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Sphere
+X = cos(u)*cos(v)
+Y = sin(u)
+Z = cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 331: 16 | Catalan
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Catalan
+X = u-sin(u)*cosh(v)
+Y = 4*sin(1/2*u)*sinh(v/2)
+Z = 1-cos(u)*cosh(v)
+U domain = -pi to 3*pi
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 332: 16 | Toupie
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Toupie
+X = (abs(u)-1)^2 * cos(v)
+Y = u
+Z = (abs(u)-1)^2 * sin(v)
+U domain = -1 to 1
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 333: 16 | Trumpet
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Trumpet
+X = cos(u)*sin(v)
+Y = (cos(v)+log(tan(1/2*v)))
+Z = sin(u)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0.03 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 334: 16 | Bonbon
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Bonbon
+X = u
+Y = cos (u)*sin (v)
+Z = cos (u)*cos (v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 335: 16 | Kuen
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Kuen
+X = (2*(cos(u) + u*sin(u))*sin(v))/(1+ u^2*sin(v)^2)
+Y = log(tan(1/2 *v)) + (2*cos(v))/(1+ u^2*sin(v)^2)
+Z = (2*(sin(u) - u*cos(u))*sin(v))/(1+ u^2*sin(v)^2)
+U domain = 0 to 2*pi
+V domain = 0.01 to pi-0.01
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 336: 16 | Catenoid
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Catenoid
+X = 2*cosh(v/2)*cos(u)
+Y = v
+Z = 2*cosh(v/2)*sin(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 337: 16 | Shoe
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Shoe
+X = u
+Y = 1/3*u^3  - 1/2*v^2
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 338: 16 | Helicoidal
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Helicoidal
+X = sinh(v)*sin(u)
+Y = 3*u
+Z = -sinh(v)*cos(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 339: 16 | Cresent
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Cresent
+X = (2 + sin(2* pi* u) *sin(2 *pi* v)) *sin(3* pi *v)
+Y = cos(2* pi *u) *sin(2* pi* v) + 4 *v - 2
+Z = (2 + sin(2* pi *u) *sin(2 *pi *v)) *cos(3* pi *v)
+U domain = 0 to 1
+V domain = 0 to 1
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 340: 16 | Hyperhelicoidal
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Hyperhelicoidal
+X = (sinh(v)*cos(3*u))/(1+cosh(u)*cosh(v))
+Y = (cosh(v)*sinh(u))/(1+cosh(u)*cosh(v))
+Z = (sinh(v)*sin(3*u))/(1+cosh(u)*cosh(v))
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 341: 16 | Roman
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Roman
+X = 1/2*sin(2*u)*sin(v)^2
+Y = 1/2*cos(u)*sin(2*v)
+Z = 1/2*sin(u)*cos(2*v)
+U domain = 0 to pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 342: 16 | Snake
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Snake
+X = 1.2*(1 -v/(2*pi))*cos(3*v)*(1 + cos(u)) + 3*cos(3*v)
+Y = 9*v/(2*pi) + 1.2*(1 - v/(2*pi))*sin(u)
+Z = 1.2*(1 -v/(2*pi))*sin(3*v)*(1 + cos(u)) + 3*sin(3*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 343: 16 | Horn
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Horn
+X = (2 + u*cos(v))*sin(2*pi*u)
+Y = u *sin(v)
+Z = (2 + u*cos(v))*cos(2*pi*u) + 2*u
+U domain = 0 to 1
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 344: 16 | Fresnel 1
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Fresnel_1
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 345: 16 | Steiner
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Steiner
+X = (sin(2 * u) * cos(v) * cos(v))
+Y = (cos(u) * sin(2 * v))
+Z = (sin(u) * sin(2 * v))
+U domain = -pi/2 to pi/2
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 346: 16 | Cross cap
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Cross_cap
+X = (sin(u) * sin(2 * v) / 2)
+Y = (cos(2 * u) * cos(v) * cos(v))
+Z = (sin(2 * u) * cos(v) * cos(v))
+U domain = -pi/2 to pi/2
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 347: 16 | Fresnel 2
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Fresnel_2
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 348: 16 | Cliffordtorus
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Cliffordtorus
+X = cos(u+v)/(sqrt(2.)+cos(v-u))
+Y = sin(v-u)/(sqrt(2.)+cos(v-u))
+Z = sin(u+v)/(sqrt(2.)+cos(v-u))
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 349: 16 | Stereosphere
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Stereosphere
+X = 2.*u/(u*u+v*v+1.)
+Y = (u*u+v*v-1.)/(u*u+v*v+1.)
+Z = 2.*v/(u*u+v*v+1.)
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 350: 16 | Enneper 2
+Categoria = 16_FORMS_ORIGINALI_CO_DE_IT
+Cartella = Enneper_2
+X = u*cos(v)-u^3/3*cos(3*v)
+Y = u^2*cos(2*v)
+Z = -u*sin(v)-u^(3)/3*sin(3*v)
+U domain = 0 to 1.2
+V domain = -pi to pi
+Stato = OK
+Note = Formula estratta dal file GHX originale.
+
+Indice 351: 99 | Boys surface
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Boys_surface
+X = sin(u)*cos(v)
+Y = sin(u)*sin(v)
+Z = sin(2*v)*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Placeholder visuale per Boy surface; non canonico.
+
+Indice 352: 99 | Boy surface variante razionale
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Boy_surface_variante_razionale
+X = sin(u)*cos(v)
+Y = sin(u)*sin(v)
+Z = sin(2*v)*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Placeholder visuale per Boy surface; non canonico.
+
+Indice 353: 99 | Klein bottle tipo Lawson
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Klein_bottle_tipo_Lawson
+X = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+Y = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+Z = sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Klein variante da testare.
+
+Indice 354: 99 | Superficie di Costa approssimata
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_di_Costa_approssimata
+X = u
+Y = v
+Z = log(cos(v)/cos(u)) + 0.15*sin(3*u)*sin(3*v)
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = DA_TESTARE
+Note = Solo approssimazione visuale, non Costa canonica.
+
+Indice 355: 99 | Superficie di Riemann variante
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_di_Riemann_variante
+X = u*v
+Y = 30*u
+Z = v^2 - u^2
+U domain = -6 to 6
+V domain = -25 to 25
+Stato = DA_TESTARE
+Note = Variante Riemann da testare.
+
+Indice 356: 99 | Superficie armonica sferica avanzata
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_armonica_sferica_avanzata
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Superformula/armonica avanzata approssimata.
+
+Indice 357: 99 | Superformula 3D avanzata
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superformula_3D_avanzata
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Superformula/armonica avanzata approssimata.
+
+Indice 358: 99 | Nodo tubolare con frame frenet
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Nodo_tubolare_con_frame_frenet
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Tubo con frame semplificato.
+
+Indice 359: 99 | Tubo lungo curva generica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Tubo_lungo_curva_generica
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+Note = Tubo con frame semplificato.
+
+Indice 360: 99 | Superficie tangente a curva generica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_tangente_a_curva_generica
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = DA_TESTARE
+Note = Da verificare.
+
+Indice 361: 99 | Superficie normale a curva generica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_normale_a_curva_generica
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = DA_TESTARE
+Note = Da verificare.
+
+Indice 362: 99 | Superficie binormale a curva generica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_binormale_a_curva_generica
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = DA_TESTARE
+Note = Da verificare.
+
+Indice 363: 99 | Superficie di Bezier parametrica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_di_Bezier_parametrica
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+Note = Placeholder polinomiale per superficie parametrica.
+
+Indice 364: 99 | Superficie B spline parametrica
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Superficie_B_spline_parametrica
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+Note = Placeholder polinomiale per superficie parametrica.
+
+Indice 365: 99 | Mesh parametrica da formula
+Categoria = 99_DA_TESTARE_COMPATIBILI
+Cartella = Mesh_parametrica_da_formula
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+Note = Placeholder polinomiale per superficie parametrica.
+

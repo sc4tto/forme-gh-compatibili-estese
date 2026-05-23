@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+193
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Stereosphere = 193
+
+NOME FORMA
+----------
+Stereosphere
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2.*u/(u*u+v*v+1.)
+
+PANEL Y
+-------
+(u*u+v*v-1.)/(u*u+v*v+1.)
+
+PANEL Z
+-------
+2.*v/(u*u+v*v+1.)
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

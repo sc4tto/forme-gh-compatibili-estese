@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+285
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata tra due ellissi = 285
+
+NOME FORMA
+----------
+Superficie rigata tra due ellissi
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1-v)*2*cos(u) + v*3*cos(u+pi/5)
+
+PANEL Y
+-------
+(1-v)*sin(u) + v*1.5*sin(u+pi/5)
+
+PANEL Z
+-------
+4*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Rigata tra due ellissi.

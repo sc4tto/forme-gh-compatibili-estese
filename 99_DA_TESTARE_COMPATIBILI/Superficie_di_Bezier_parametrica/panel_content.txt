@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+363
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Superficie di Bezier parametrica = 363
+
+NOME FORMA
+----------
+Superficie di Bezier parametrica
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.2*u^3 - 0.3*u*v + 0.2*v^2
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Placeholder polinomiale per superficie parametrica.

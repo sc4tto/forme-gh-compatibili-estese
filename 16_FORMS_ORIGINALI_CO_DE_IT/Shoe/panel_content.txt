@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+337
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Shoe = 337
+
+NOME FORMA
+----------
+Shoe
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+1/3*u^3  - 1/2*v^2
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+218
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie a vortice = 218
+
+NOME FORMA
+----------
+Superficie a vortice
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(sqrt(u^2+v^2) + 3*(u/(abs(u)+abs(v)+0.001)))
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

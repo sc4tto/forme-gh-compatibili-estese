@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+58
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo curva di Lissajous = 58
+
+NOME FORMA
+----------
+Tubo lungo curva di Lissajous
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*sin(3*u) + 0.15*cos(v)
+
+PANEL Y
+-------
+2*sin(4*u + pi/2) + 0.15*sin(v)
+
+PANEL Z
+-------
+2*sin(5*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo Lissajous approssimato.

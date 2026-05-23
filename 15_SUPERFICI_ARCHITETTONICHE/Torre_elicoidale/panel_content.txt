@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+317
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Torre elicoidale = 317
+
+NOME FORMA
+----------
+Torre elicoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1+0.2*sin(6*u))*cos(u)
+
+PANEL Y
+-------
+(1+0.2*sin(6*u))*sin(u)
+
+PANEL Z
+-------
+0.25*u
+
+PANEL U DOMAIN
+--------------
+0 to 10*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Torre elicoidale.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+208
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie sinusoidale esplicita = 208
+
+NOME FORMA
+----------
+Superficie sinusoidale esplicita
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-4*pi to 4*pi
+
+PANEL V DOMAIN
+--------------
+-4*pi to 4*pi
+
+NOTE
+----
+Superficie esplicita.

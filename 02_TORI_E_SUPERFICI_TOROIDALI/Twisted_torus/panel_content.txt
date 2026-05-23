@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+43
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Twisted torus = 43
+
+NOME FORMA
+----------
+Twisted torus
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + cos(v))*cos(u)
+
+PANEL Y
+-------
+(3 + cos(v))*sin(u)
+
+PANEL Z
+-------
+sin(v + 2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Toro torsionato.

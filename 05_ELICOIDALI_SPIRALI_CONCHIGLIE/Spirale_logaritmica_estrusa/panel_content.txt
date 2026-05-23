@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+101
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Spirale logaritmica estrusa = 101
+
+NOME FORMA
+----------
+Spirale logaritmica estrusa
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+exp(0.08*u)*cos(u)
+
+PANEL Y
+-------
+exp(0.08*u)*sin(u)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Spirale estrusa.

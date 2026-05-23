@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+19
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Superficie conica ellittica = 19
+
+NOME FORMA
+----------
+Superficie conica ellittica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*v*cos(u)
+
+PANEL Y
+-------
+1*v*sin(u)
+
+PANEL Z
+-------
+3*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

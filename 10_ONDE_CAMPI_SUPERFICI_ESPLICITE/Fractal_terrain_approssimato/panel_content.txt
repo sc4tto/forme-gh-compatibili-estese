@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+210
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Fractal terrain approssimato = 210
+
+NOME FORMA
+----------
+Fractal terrain approssimato
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.5*sin(2*u) + 0.25*sin(5*v) + 0.15*sin(3*u+4*v)
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Terrain sinusoidale approssimato.

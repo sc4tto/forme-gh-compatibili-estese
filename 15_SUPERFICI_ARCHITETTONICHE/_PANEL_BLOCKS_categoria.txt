@@ -1,0 +1,162 @@
+﻿CATEGORIA: 15_SUPERFICI_ARCHITETTONICHE
+
+Indice 300: 15 | Canopy sinusoidale
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 301: 15 | Shell parametrica a doppia curvatura
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 302: 15 | Griglia spaziale ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 303: 15 | Membrana tesa parametrica
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 304: 15 | Superficie a torsione progressiva
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 305: 15 | Superficie loft matematica tra due profili
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 306: 15 | Superficie a pieghe diagonali
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 307: 15 | Superficie a pieghe radiali
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 308: 15 | Superficie a ventaglio elicoidale
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+
+Indice 309: 15 | Superficie a nastro sinusoidale chiuso
+X = (2 + v*cos(u))*cos(u)
+Y = (2 + v*cos(u))*sin(u)
+Z = v*sin(u)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+
+Indice 310: 15 | Superficie a nastro toroidale deformato
+X = (2 + v*cos(u))*cos(u)
+Y = (2 + v*cos(u))*sin(u)
+Z = v*sin(u)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+
+Indice 311: 15 | Cupola parametrica ondulata
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 312: 15 | Volta sinusoidale
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 313: 15 | Volta a sella
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 314: 15 | Volta a pieghe
+X = u
+Y = v
+Z = 1.5 - 0.12*(u^2+v^2) + 0.2*sin(3*u)*cos(3*v)
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 315: 15 | Pilastro toroidale
+X = (1+0.15*sin(8*u))*cos(v)
+Y = (1+0.15*sin(8*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 316: 15 | Colonna sinusoidale
+X = (1+0.15*sin(8*u))*cos(v)
+Y = (1+0.15*sin(8*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 317: 15 | Torre elicoidale
+X = (1+0.2*sin(6*u))*cos(u)
+Y = (1+0.2*sin(6*u))*sin(u)
+Z = 0.25*u
+U domain = 0 to 10*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 318: 15 | Torre a sezione variabile
+X = (1+0.3*sin(3*u))*cos(v)
+Y = (1+0.3*sin(3*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 319: 15 | Facciata parametrica ondulata
+X = u
+Y = v
+Z = 0.4*sin(u)*cos(v) + 0.05*u*v
+U domain = -5 to 5
+V domain = -5 to 5
+Stato = OK
+

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+11
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cilindro iperbolico = 11
+
+NOME FORMA
+----------
+Cilindro iperbolico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cosh(u)
+
+PANEL Y
+-------
+sinh(u)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-1.5 to 1.5
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Cilindro iperbolico.

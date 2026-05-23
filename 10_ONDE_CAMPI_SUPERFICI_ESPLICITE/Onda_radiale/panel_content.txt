@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+199
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Onda radiale = 199
+
+NOME FORMA
+----------
+Onda radiale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(sqrt(u^2+v^2))
+
+PANEL U DOMAIN
+--------------
+-10 to 10
+
+PANEL V DOMAIN
+--------------
+-10 to 10
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

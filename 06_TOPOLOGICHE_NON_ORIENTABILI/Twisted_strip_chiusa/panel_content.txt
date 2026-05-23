@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+133
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Twisted strip chiusa = 133
+
+NOME FORMA
+----------
+Twisted strip chiusa
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + v*cos(u/2))*cos(u)
+
+PANEL Y
+-------
+(2 + v*cos(u/2))*sin(u)
+
+PANEL Z
+-------
+v*sin(u/2)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.5 to 0.5
+
+NOTE
+----
+Nastro torsionato.

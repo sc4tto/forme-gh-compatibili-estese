@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+59
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo Lissajous 3D = 59
+
+NOME FORMA
+----------
+Tubo lungo Lissajous 3D
+
+STATO
+-----
+DA_COMPILARE
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0
+
+PANEL U DOMAIN
+--------------
+-1 to 1
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Formula generica temporanea.

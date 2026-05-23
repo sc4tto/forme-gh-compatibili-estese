@@ -1,0 +1,162 @@
+﻿CATEGORIA: 14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+Indice 280: 14 | Regolo iperbolico
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 281: 14 | Superficie rigata base
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 282: 14 | Superficie rigata sinusoidale
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 283: 14 | Superficie rigata tra due curve
+X = (1-v)*sin(u) + v*(2*cos(u))
+Y = (1-v)*cos(2*u) + v*(2*sin(u))
+Z = 4*v + 0.3*sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 284: 14 | Superficie rigata tra due cerchi
+X = (1-v)*2*cos(u) + v*3*cos(u+pi/4)
+Y = (1-v)*2*sin(u) + v*3*sin(u+pi/4)
+Z = 4*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 285: 14 | Superficie rigata tra due ellissi
+X = (1-v)*2*cos(u) + v*3*cos(u+pi/5)
+Y = (1-v)*sin(u) + v*1.5*sin(u+pi/5)
+Z = 4*v
+U domain = 0 to 2*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 286: 14 | Superficie rigata elicoidale
+X = (1-v)*cos(u) + v*2*cos(u+pi/2)
+Y = (1-v)*sin(u) + v*2*sin(u+pi/2)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = 0 to 1
+Stato = OK
+
+Indice 287: 14 | Superficie rigata toroidale
+X = (3 + v*cos(6*u))*cos(u)
+Y = (3 + v*cos(6*u))*sin(u)
+Z = v*sin(6*u)
+U domain = 0 to 2*pi
+V domain = -0.5 to 0.5
+Stato = OK
+
+Indice 288: 14 | Superficie rigata a torsione variabile
+X = u*cos(v+0.5*u)
+Y = u*sin(v+0.5*u)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 289: 14 | Conoide retto
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 290: 14 | Conoide sinusoidale
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 291: 14 | Conoide cilindrico
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 292: 14 | Tangent developable surface
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 293: 14 | Tangential surface of helix
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 294: 14 | Tangential surface of spiral
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 295: 14 | Binormal developable surface
+X = cos(u) + v*cos(2*u)
+Y = sin(u) + v*sin(2*u)
+Z = 0.4*u + 0.2*v
+U domain = 0 to 6*pi
+V domain = -0.5 to 0.5
+Stato = OK
+
+Indice 296: 14 | Normal surface of curve
+X = cos(u) + v*cos(2*u)
+Y = sin(u) + v*sin(2*u)
+Z = 0.4*u + 0.2*v
+U domain = 0 to 6*pi
+V domain = -0.5 to 0.5
+Stato = OK
+
+Indice 297: 14 | Developable strip
+X = cos(u) + v*cos(u/2)*cos(u)
+Y = sin(u) + v*cos(u/2)*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+
+Indice 298: 14 | Ruled toroidal strip
+X = cos(u) + v*cos(u/2)*cos(u)
+Y = sin(u) + v*cos(u/2)*sin(u)
+Z = v*sin(u/2)
+U domain = 0 to 2*pi
+V domain = -0.4 to 0.4
+Stato = OK
+
+Indice 299: 14 | Ruled twisted strip
+X = u*cos(v+0.5*u)
+Y = u*sin(v+0.5*u)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+

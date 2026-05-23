@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+51
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Torus knot surface = 51
+
+NOME FORMA
+----------
+Torus knot surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + cos(3*u) + 0.2*cos(v))*cos(2*u)
+
+PANEL Y
+-------
+(3 + cos(3*u) + 0.2*cos(v))*sin(2*u)
+
+PANEL Z
+-------
+sin(3*u) + 0.2*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Nodo toroidale approssimato.

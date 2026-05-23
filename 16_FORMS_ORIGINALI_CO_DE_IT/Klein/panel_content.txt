@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+320
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Klein = 320
+
+NOME FORMA
+----------
+Klein
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3*(1+sin(v))+2*(1-cos(v)/2)*cos(u))*cos(v)
+
+PANEL Y
+-------
+-2*(1-cos(v)/2) * sin(u)
+
+PANEL Z
+-------
+(4+2*(1-cos(v)/2)*cos(u))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

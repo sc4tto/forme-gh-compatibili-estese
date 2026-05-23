@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+84
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Riemann = 84
+
+NOME FORMA
+----------
+Riemann
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*v
+
+PANEL Y
+-------
+30*u
+
+PANEL Z
+-------
+v^2 - u^2
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-25 to 25
+
+NOTE
+----
+Formula estratta dal file GHX originale.

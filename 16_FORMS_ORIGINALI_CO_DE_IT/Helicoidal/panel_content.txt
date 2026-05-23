@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+338
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Helicoidal = 338
+
+NOME FORMA
+----------
+Helicoidal
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sinh(v)*sin(u)
+
+PANEL Y
+-------
+3*u
+
+PANEL Z
+-------
+-sinh(v)*cos(u)
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

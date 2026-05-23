@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+267
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Folium di Descartes di rivoluzione = 267
+
+NOME FORMA
+----------
+Folium di Descartes di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*cos(v)
+
+PANEL Y
+-------
+(1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*sin(v)
+
+PANEL Z
+-------
+0.3*u
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

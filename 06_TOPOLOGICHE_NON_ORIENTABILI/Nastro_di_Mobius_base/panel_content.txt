@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+118
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Nastro di Mobius base = 118
+
+NOME FORMA
+----------
+Nastro di Mobius base
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(v)+u*cos(v/2)*cos(v)
+
+PANEL Y
+-------
+u*sin(v/2)
+
+PANEL Z
+-------
+sin(v)+u*cos(v/2)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-0.4 to 0.4
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Nastro di Mobius base.

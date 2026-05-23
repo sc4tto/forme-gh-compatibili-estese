@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+181
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Superficie armonica sferica approssimata = 181
+
+NOME FORMA
+----------
+Superficie armonica sferica approssimata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*sin(v)
+
+PANEL Z
+-------
+(1 + 0.3*sin(3*u)*cos(2*v))*cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Armonica sferica approssimata.

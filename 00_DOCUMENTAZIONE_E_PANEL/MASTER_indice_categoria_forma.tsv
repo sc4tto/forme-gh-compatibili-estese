@@ -1,0 +1,366 @@
+﻿0	01_CLASSICHE_QUADRICHE_E_BASE	Piano_parametrico	01 | Piano parametrico
+1	01_CLASSICHE_QUADRICHE_E_BASE	Griglia_cartesiana	01 | Griglia cartesiana
+2	01_CLASSICHE_QUADRICHE_E_BASE	Griglia_cartesiana_deformata	01 | Griglia cartesiana deformata
+3	01_CLASSICHE_QUADRICHE_E_BASE	Sfera	01 | Sfera
+4	01_CLASSICHE_QUADRICHE_E_BASE	Sfera_parametrica_base	01 | Sfera parametrica base
+5	01_CLASSICHE_QUADRICHE_E_BASE	Ellissoide	01 | Ellissoide
+6	01_CLASSICHE_QUADRICHE_E_BASE	Sferoide_oblato	01 | Sferoide oblato
+7	01_CLASSICHE_QUADRICHE_E_BASE	Sferoide_prolato	01 | Sferoide prolato
+8	01_CLASSICHE_QUADRICHE_E_BASE	Cilindro_circolare	01 | Cilindro circolare
+9	01_CLASSICHE_QUADRICHE_E_BASE	Cilindro_ellittico	01 | Cilindro ellittico
+10	01_CLASSICHE_QUADRICHE_E_BASE	Cilindro_parabolico	01 | Cilindro parabolico
+11	01_CLASSICHE_QUADRICHE_E_BASE	Cilindro_iperbolico	01 | Cilindro iperbolico
+12	01_CLASSICHE_QUADRICHE_E_BASE	Cono_circolare	01 | Cono circolare
+13	01_CLASSICHE_QUADRICHE_E_BASE	Cono_ellittico	01 | Cono ellittico
+14	01_CLASSICHE_QUADRICHE_E_BASE	Doppio_cono	01 | Doppio cono
+15	01_CLASSICHE_QUADRICHE_E_BASE	Paraboloide_ellittico	01 | Paraboloide ellittico
+16	01_CLASSICHE_QUADRICHE_E_BASE	Paraboloide_iperbolico	01 | Paraboloide iperbolico
+17	01_CLASSICHE_QUADRICHE_E_BASE	Iperboloide_a_una_falda	01 | Iperboloide a una falda
+18	01_CLASSICHE_QUADRICHE_E_BASE	Iperboloide_a_due_falde_superiore	01 | Iperboloide a due falde superiore
+19	01_CLASSICHE_QUADRICHE_E_BASE	Superficie_conica_ellittica	01 | Superficie conica ellittica
+20	01_CLASSICHE_QUADRICHE_E_BASE	Regolo_iperbolico	01 | Regolo iperbolico
+21	01_CLASSICHE_QUADRICHE_E_BASE	Disco_parametrico	01 | Disco parametrico
+22	01_CLASSICHE_QUADRICHE_E_BASE	Annulus_parametrico	01 | Annulus parametrico
+23	01_CLASSICHE_QUADRICHE_E_BASE	Cupola_sferica	01 | Cupola sferica
+24	01_CLASSICHE_QUADRICHE_E_BASE	Calotta_ellissoidale	01 | Calotta ellissoidale
+25	01_CLASSICHE_QUADRICHE_E_BASE	Hexaedron	01 | Hexaedron
+26	02_TORI_E_SUPERFICI_TOROIDALI	Toro_standard	02 | Toro standard
+27	02_TORI_E_SUPERFICI_TOROIDALI	Toro_ellittico	02 | Toro ellittico
+28	02_TORI_E_SUPERFICI_TOROIDALI	Toro_horn	02 | Toro horn
+29	02_TORI_E_SUPERFICI_TOROIDALI	Toro_spindle	02 | Toro spindle
+30	02_TORI_E_SUPERFICI_TOROIDALI	Toro_self_intersecting	02 | Toro self intersecting
+31	02_TORI_E_SUPERFICI_TOROIDALI	Toro_ondulato	02 | Toro ondulato
+32	02_TORI_E_SUPERFICI_TOROIDALI	Toro_a_raggio_modulato	02 | Toro a raggio modulato
+33	02_TORI_E_SUPERFICI_TOROIDALI	Toro_a_sezione_stellata	02 | Toro a sezione stellata
+34	02_TORI_E_SUPERFICI_TOROIDALI	Toro_a_sezione_ellittica	02 | Toro a sezione ellittica
+35	02_TORI_E_SUPERFICI_TOROIDALI	Toro_a_sezione_quadrata_arrotondata	02 | Toro a sezione quadrata arrotondata
+36	02_TORI_E_SUPERFICI_TOROIDALI	Toro_a_sezione_triangolare_smussata	02 | Toro a sezione triangolare smussata
+37	02_TORI_E_SUPERFICI_TOROIDALI	Toro_sinusoidale	02 | Toro sinusoidale
+38	02_TORI_E_SUPERFICI_TOROIDALI	Toro_elicoidale	02 | Toro elicoidale
+39	02_TORI_E_SUPERFICI_TOROIDALI	Toro_doppia_onda	02 | Toro doppia onda
+40	02_TORI_E_SUPERFICI_TOROIDALI	Toro_con_pieghe_radiali	02 | Toro con pieghe radiali
+41	02_TORI_E_SUPERFICI_TOROIDALI	Toro_con_pieghe_longitudinali	02 | Toro con pieghe longitudinali
+42	02_TORI_E_SUPERFICI_TOROIDALI	Toro_trefoil_deformato	02 | Toro trefoil deformato
+43	02_TORI_E_SUPERFICI_TOROIDALI	Twisted_torus	02 | Twisted torus
+44	02_TORI_E_SUPERFICI_TOROIDALI	Cliffordtorus	02 | Cliffordtorus
+45	02_TORI_E_SUPERFICI_TOROIDALI	Lattice_toroidale	02 | Lattice toroidale
+46	02_TORI_E_SUPERFICI_TOROIDALI	Supertoroide	02 | Supertoroide
+47	02_TORI_E_SUPERFICI_TOROIDALI	Torus_knot_base	02 | Torus knot base
+48	02_TORI_E_SUPERFICI_TOROIDALI	Toroidale_a_petali	02 | Toroidale a petali
+49	02_TORI_E_SUPERFICI_TOROIDALI	Toroidale_con_raggi_variabili	02 | Toroidale con raggi variabili
+50	03_NODI_TUBI_E_CURVE_TUBOLARI	Trefoil_knot_surface	03 | Trefoil knot surface
+51	03_NODI_TUBI_E_CURVE_TUBOLARI	Torus_knot_surface	03 | Torus knot surface
+52	03_NODI_TUBI_E_CURVE_TUBOLARI	Cinquefoil_knot_surface	03 | Cinquefoil knot surface
+53	03_NODI_TUBI_E_CURVE_TUBOLARI	Nodo_toroidale_2_3	03 | Nodo toroidale 2 3
+54	03_NODI_TUBI_E_CURVE_TUBOLARI	Nodo_toroidale_3_4	03 | Nodo toroidale 3 4
+55	03_NODI_TUBI_E_CURVE_TUBOLARI	Nodo_toroidale_3_5	03 | Nodo toroidale 3 5
+56	03_NODI_TUBI_E_CURVE_TUBOLARI	Nodo_toroidale_4_5	03 | Nodo toroidale 4 5
+57	03_NODI_TUBI_E_CURVE_TUBOLARI	Lemniscate_tube	03 | Lemniscate tube
+58	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_di_Lissajous	03 | Tubo lungo curva di Lissajous
+59	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_Lissajous_3D	03 | Tubo lungo Lissajous 3D
+60	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_elica_circolare	03 | Tubo lungo elica circolare
+61	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_elica_ellittica	03 | Tubo lungo elica ellittica
+62	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_spirale_logaritmica_3D	03 | Tubo lungo spirale logaritmica 3D
+63	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_spirale_archimedea	03 | Tubo lungo spirale archimedea
+64	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_sinusoidale_spaziale	03 | Tubo lungo curva sinusoidale spaziale
+65	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_epitrocoide	03 | Tubo lungo curva epitrocoide
+66	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_ipotrocoide	03 | Tubo lungo curva ipotrocoide
+67	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_a_rosetta	03 | Tubo lungo curva a rosetta
+68	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_toroidale_modulata	03 | Tubo lungo curva toroidale modulata
+69	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_spirale_sferica	03 | Tubo lungo spirale sferica
+70	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_a_otto	03 | Tubo lungo curva a otto
+71	03_NODI_TUBI_E_CURVE_TUBOLARI	Tubo_lungo_curva_elicoidale_doppia	03 | Tubo lungo curva elicoidale doppia
+72	03_NODI_TUBI_E_CURVE_TUBOLARI	Snake	03 | Snake
+73	04_SUPERFICI_MINIME_PARAMETRICHE	Catenoid	04 | Catenoid
+74	04_SUPERFICI_MINIME_PARAMETRICHE	Enneper	04 | Enneper
+75	04_SUPERFICI_MINIME_PARAMETRICHE	Enneper_2	04 | Enneper 2
+76	04_SUPERFICI_MINIME_PARAMETRICHE	Henneberg	04 | Henneberg
+77	04_SUPERFICI_MINIME_PARAMETRICHE	Scherk_surface	04 | Scherk surface
+78	04_SUPERFICI_MINIME_PARAMETRICHE	Scherk_surface_seconda_variante	04 | Scherk surface seconda variante
+79	04_SUPERFICI_MINIME_PARAMETRICHE	Saddle_tower_approssimata_corretta	04 | Saddle tower approssimata corretta
+80	04_SUPERFICI_MINIME_PARAMETRICHE	Elicoide_classico	04 | Elicoide classico
+81	04_SUPERFICI_MINIME_PARAMETRICHE	Elicoide_minimale	04 | Elicoide minimale
+82	04_SUPERFICI_MINIME_PARAMETRICHE	Catalan	04 | Catalan
+83	04_SUPERFICI_MINIME_PARAMETRICHE	Kuen	04 | Kuen
+84	04_SUPERFICI_MINIME_PARAMETRICHE	Riemann	04 | Riemann
+85	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_minima_sinusoidale_approssimata	04 | Superficie minima sinusoidale approssimata
+86	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_sella_radiale	04 | Superficie sella radiale
+87	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_sella_multipla_3_lobi	04 | Superficie sella multipla 3 lobi
+88	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_sella_multipla_4_lobi	04 | Superficie sella multipla 4 lobi
+89	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_sella_multipla_5_lobi	04 | Superficie sella multipla 5 lobi
+90	04_SUPERFICI_MINIME_PARAMETRICHE	Superficie_sella_multipla_6_lobi	04 | Superficie sella multipla 6 lobi
+91	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Helix	05 | Helix
+92	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Helicoidal	05 | Helicoidal
+93	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Hyperhelicoidal	05 | Hyperhelicoidal
+94	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_classico	05 | Elicoide classico
+95	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_con_raggio_variabile	05 | Elicoide con raggio variabile
+96	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_doppio	05 | Elicoide doppio
+97	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_triplo	05 | Elicoide triplo
+98	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_con_sezione_ellittica	05 | Elicoide con sezione ellittica
+99	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_sinusoidale	05 | Elicoide sinusoidale
+100	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Elicoide_a_passo_variabile	05 | Elicoide a passo variabile
+101	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Spirale_logaritmica_estrusa	05 | Spirale logaritmica estrusa
+102	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Spirale_archimedea_tubolare	05 | Spirale archimedea tubolare
+103	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Spirale_sferica	05 | Spirale sferica
+104	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Spirale_conica	05 | Spirale conica
+105	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Superficie_a_vite_con_profilo_sinusoidale	05 | Superficie a vite con profilo sinusoidale
+106	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Superficie_di_Dini	05 | Superficie di Dini
+107	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conoide_di_Plucker	05 | Conoide di Plucker
+108	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conoide_retto	05 | Conoide retto
+109	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conoide_sinusoidale	05 | Conoide sinusoidale
+110	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Shell	05 | Shell
+111	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conchiglia_parametrica	05 | Conchiglia parametrica
+112	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conchiglia_logaritmica	05 | Conchiglia logaritmica
+113	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Conchiglia_alternativa	05 | Conchiglia alternativa
+114	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Trumpet	05 | Trumpet
+115	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Horn	05 | Horn
+116	05_ELICOIDALI_SPIRALI_CONCHIGLIE	Toupie	05 | Toupie
+117	06_TOPOLOGICHE_NON_ORIENTABILI	Moebius	06 | Moebius
+118	06_TOPOLOGICHE_NON_ORIENTABILI	Nastro_di_Mobius_base	06 | Nastro di Mobius base
+119	06_TOPOLOGICHE_NON_ORIENTABILI	Nastro_di_Mobius_a_piu_torsioni	06 | Nastro di Mobius a piu torsioni
+120	06_TOPOLOGICHE_NON_ORIENTABILI	Nastro_di_Mobius_doppia_torsione	06 | Nastro di Mobius doppia torsione
+121	06_TOPOLOGICHE_NON_ORIENTABILI	Nastro_di_Mobius_tripla_torsione	06 | Nastro di Mobius tripla torsione
+122	06_TOPOLOGICHE_NON_ORIENTABILI	Klein	06 | Klein
+123	06_TOPOLOGICHE_NON_ORIENTABILI	Klein_2	06 | Klein 2
+124	06_TOPOLOGICHE_NON_ORIENTABILI	Klein_bottle_simmetria_diversa	06 | Klein bottle simmetria diversa
+125	06_TOPOLOGICHE_NON_ORIENTABILI	Klein_bottle_a_collo_largo	06 | Klein bottle a collo largo
+126	06_TOPOLOGICHE_NON_ORIENTABILI	Klein_bottle_variante_larga	06 | Klein bottle variante larga
+127	06_TOPOLOGICHE_NON_ORIENTABILI	Cross_cap	06 | Cross cap
+128	06_TOPOLOGICHE_NON_ORIENTABILI	Roman	06 | Roman
+129	06_TOPOLOGICHE_NON_ORIENTABILI	Steiner	06 | Steiner
+130	06_TOPOLOGICHE_NON_ORIENTABILI	Sudanese_Mobius_band_approssimata	06 | Sudanese Mobius band approssimata
+131	06_TOPOLOGICHE_NON_ORIENTABILI	Projective_plane_parametrico_base	06 | Projective plane parametrico base
+132	06_TOPOLOGICHE_NON_ORIENTABILI	Twisted_band	06 | Twisted band
+133	06_TOPOLOGICHE_NON_ORIENTABILI	Twisted_strip_chiusa	06 | Twisted strip chiusa
+134	06_TOPOLOGICHE_NON_ORIENTABILI	Nastro_toroidale_non_orientabile	06 | Nastro toroidale non orientabile
+135	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Whitney_umbrella	07 | Whitney umbrella
+136	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Ding_dong_surface_approssimata	07 | Ding dong surface approssimata
+137	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Crossed_trough_surface	07 | Crossed trough surface
+138	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Cuspidal_edge_surface	07 | Cuspidal edge surface
+139	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Swallowtail_surface_parametrica	07 | Swallowtail surface parametrica
+140	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Tangent_developable_surface	07 | Tangent developable surface
+141	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Tangential_surface_of_helix	07 | Tangential surface of helix
+142	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Umbilic_torus_parametrico	07 | Umbilic torus parametrico
+143	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Plucker_conoid_generalizzato	07 | Plucker conoid generalizzato
+144	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Conoide_di_Plucker	07 | Conoide di Plucker
+145	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Superficie_cuspidale	07 | Superficie cuspidale
+146	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Superficie_a_piega	07 | Superficie a piega
+147	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Superficie_a_nodo_singolare	07 | Superficie a nodo singolare
+148	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Superficie_con_auto_intersezione	07 | Superficie con auto intersezione
+149	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Superficie_razionale_base	07 | Superficie razionale base
+150	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Bonbon	07 | Bonbon
+151	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Fresnel_1	07 | Fresnel 1
+152	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Fresnel_2	07 | Fresnel 2
+153	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Cresent	07 | Cresent
+154	07_SINGOLARI_RAZIONALI_PARAMETRICHE	Shoe	07 | Shoe
+155	08_SUPERQUADRICHE_E_SUPERFORMULE	Superellissoide	08 | Superellissoide
+156	08_SUPERQUADRICHE_E_SUPERFORMULE	Superellissoide_squadrato	08 | Superellissoide squadrato
+157	08_SUPERQUADRICHE_E_SUPERFORMULE	Superellissoide_stirato	08 | Superellissoide stirato
+158	08_SUPERQUADRICHE_E_SUPERFORMULE	Superellissoide_schiacciato	08 | Superellissoide schiacciato
+159	08_SUPERQUADRICHE_E_SUPERFORMULE	Superquadric_surface	08 | Superquadric surface
+160	08_SUPERQUADRICHE_E_SUPERFORMULE	Superquadric_ellipsoid	08 | Superquadric ellipsoid
+161	08_SUPERQUADRICHE_E_SUPERFORMULE	Superquadric_cylinder	08 | Superquadric cylinder
+162	08_SUPERQUADRICHE_E_SUPERFORMULE	Superquadric_toroid	08 | Superquadric toroid
+163	08_SUPERQUADRICHE_E_SUPERFORMULE	Supertoroide	08 | Supertoroide
+164	08_SUPERQUADRICHE_E_SUPERFORMULE	Supertoroide_squadrato	08 | Supertoroide squadrato
+165	08_SUPERQUADRICHE_E_SUPERFORMULE	Supertoroide_stellato	08 | Supertoroide stellato
+166	08_SUPERQUADRICHE_E_SUPERFORMULE	Superficie_superformula_2D_estrusa	08 | Superficie superformula 2D estrusa
+167	08_SUPERQUADRICHE_E_SUPERFORMULE	Superficie_superformula_sferica	08 | Superficie superformula sferica
+168	08_SUPERQUADRICHE_E_SUPERFORMULE	Superficie_superformula_toroidale	08 | Superficie superformula toroidale
+169	08_SUPERQUADRICHE_E_SUPERFORMULE	Astroidal_ellipsoid	08 | Astroidal ellipsoid
+170	08_SUPERQUADRICHE_E_SUPERFORMULE	Astroidal_sphere	08 | Astroidal sphere
+171	08_SUPERQUADRICHE_E_SUPERFORMULE	Cuboid_smooth_parametrico	08 | Cuboid smooth parametrico
+172	08_SUPERQUADRICHE_E_SUPERFORMULE	Rounded_box_parametrico	08 | Rounded box parametrico
+173	08_SUPERQUADRICHE_E_SUPERFORMULE	Rounded_cylinder_parametrico	08 | Rounded cylinder parametrico
+174	08_SUPERQUADRICHE_E_SUPERFORMULE	Forma_superellittica_radiale	08 | Forma superellittica radiale
+175	09_SFERICHE_RADIALI_DEFORMATE	Sfera_ondulata	09 | Sfera ondulata
+176	09_SFERICHE_RADIALI_DEFORMATE	Sfera_stellata_parametrica	09 | Sfera stellata parametrica
+177	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_petali_radiali	09 | Sfera con petali radiali
+178	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_onde_longitudinali	09 | Sfera con onde longitudinali
+179	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_onde_latitudinali	09 | Sfera con onde latitudinali
+180	09_SFERICHE_RADIALI_DEFORMATE	Sfera_armonica_deformata	09 | Sfera armonica deformata
+181	09_SFERICHE_RADIALI_DEFORMATE	Superficie_armonica_sferica_approssimata	09 | Superficie armonica sferica approssimata
+182	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_simmetria_tetraedrica_approssimata	09 | Sfera con simmetria tetraedrica approssimata
+183	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_simmetria_cubica_approssimata	09 | Sfera con simmetria cubica approssimata
+184	09_SFERICHE_RADIALI_DEFORMATE	Sfera_con_simmetria_icosaedrica_approssimata	09 | Sfera con simmetria icosaedrica approssimata
+185	09_SFERICHE_RADIALI_DEFORMATE	Sfera_pulsante_parametrica	09 | Sfera pulsante parametrica
+186	09_SFERICHE_RADIALI_DEFORMATE	Sfera_frastagliata_sinusoidale	09 | Sfera frastagliata sinusoidale
+187	09_SFERICHE_RADIALI_DEFORMATE	Sfera_a_rosetta	09 | Sfera a rosetta
+188	09_SFERICHE_RADIALI_DEFORMATE	Sfera_a_spine_morbide	09 | Sfera a spine morbide
+189	09_SFERICHE_RADIALI_DEFORMATE	Sfera_a_griglia_deformata	09 | Sfera a griglia deformata
+190	09_SFERICHE_RADIALI_DEFORMATE	Cupola_sinusoidale	09 | Cupola sinusoidale
+191	09_SFERICHE_RADIALI_DEFORMATE	Cupola_a_petali	09 | Cupola a petali
+192	09_SFERICHE_RADIALI_DEFORMATE	Cupola_radiale	09 | Cupola radiale
+193	09_SFERICHE_RADIALI_DEFORMATE	Stereosphere	09 | Stereosphere
+194	09_SFERICHE_RADIALI_DEFORMATE	Cosinus	09 | Cosinus
+195	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_gaussiana_3D	10 | Superficie gaussiana 3D
+196	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_sinc	10 | Superficie sinc
+197	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_sinc_regolarizzata	10 | Superficie sinc regolarizzata
+198	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superfici_onda	10 | Superfici onda
+199	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Onda_radiale	10 | Onda radiale
+200	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Onda_piana	10 | Onda piana
+201	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Onda_doppia	10 | Onda doppia
+202	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Onda_interferenza_due_sorgenti	10 | Onda interferenza due sorgenti
+203	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Onda_interferenza_tre_sorgenti	10 | Onda interferenza tre sorgenti
+204	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_di_interferenza_onde	10 | Superficie di interferenza onde
+205	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_di_Bessel_approssimata	10 | Superficie di Bessel approssimata
+206	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_di_fase_placeholder	10 | Superficie di fase placeholder
+207	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_di_probabilita_quantistica	10 | Superficie di probabilita quantistica
+208	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_sinusoidale_esplicita	10 | Superficie sinusoidale esplicita
+209	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_noise_based_approssimata	10 | Superficie noise based approssimata
+210	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Fractal_terrain_approssimato	10 | Fractal terrain approssimato
+211	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Griglia_ondulata	10 | Griglia ondulata
+212	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Griglia_sinusoidale_doppia	10 | Griglia sinusoidale doppia
+213	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Griglia_sinusoidale_radiale	10 | Griglia sinusoidale radiale
+214	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Canopy_sinusoidale	10 | Canopy sinusoidale
+215	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Membrana_tesa_parametrica	10 | Membrana tesa parametrica
+216	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_a_doppia_onda	10 | Superficie a doppia onda
+217	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_a_tripla_onda	10 | Superficie a tripla onda
+218	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_a_vortice	10 | Superficie a vortice
+219	10_ONDE_CAMPI_SUPERFICI_ESPLICITE	Superficie_a_ripple_concentrici	10 | Superficie a ripple concentrici
+220	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_reticolo_sinusoidale	11 | Superficie a reticolo sinusoidale
+221	11_PERIODICHE_RETICOLARI_PATTERN	Lattice_toroidale	11 | Lattice toroidale
+222	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_periodica_uv	11 | Superficie periodica uv
+223	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_doppia_ondulazione	11 | Superficie a doppia ondulazione
+224	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_pieghe_diagonali	11 | Superficie a pieghe diagonali
+225	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_pieghe_ortogonali	11 | Superficie a pieghe ortogonali
+226	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_pieghe_radiali	11 | Superficie a pieghe radiali
+227	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_nervature_radiali	11 | Superficie a nervature radiali
+228	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_nervature_circolari	11 | Superficie a nervature circolari
+229	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_a_pelle_ondulata	11 | Superficie a pelle ondulata
+230	11_PERIODICHE_RETICOLARI_PATTERN	Superficie_alveolare_parametrica	11 | Superficie alveolare parametrica
+231	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_sinusoidale_radiale	11 | Pattern sinusoidale radiale
+232	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_toroidale_modulato	11 | Pattern toroidale modulato
+233	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_a_scacchiera_morbida	11 | Pattern a scacchiera morbida
+234	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_a_celle_sinusoidali	11 | Pattern a celle sinusoidali
+235	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_a_diamante_parametrico	11 | Pattern a diamante parametrico
+236	11_PERIODICHE_RETICOLARI_PATTERN	Pattern_a_esagoni_approssimato	11 | Pattern a esagoni approssimato
+237	11_PERIODICHE_RETICOLARI_PATTERN	Reticolo_uv_ondulato	11 | Reticolo uv ondulato
+238	11_PERIODICHE_RETICOLARI_PATTERN	Reticolo_radiale_ondulato	11 | Reticolo radiale ondulato
+239	11_PERIODICHE_RETICOLARI_PATTERN	Reticolo_toroidale_ondulato	11 | Reticolo toroidale ondulato
+240	12_ORGANICHE_GENERATIVE_COMPATIBILI	Organic_blob_parametrico	12 | Organic blob parametrico
+241	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_biomorfa_radiale	12 | Superficie biomorfa radiale
+242	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_corallina_semplificata	12 | Superficie corallina semplificata
+243	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_branchie_sinusoidali	12 | Superficie a branchie sinusoidali
+244	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_increspature_concentriche	12 | Superficie a increspature concentriche
+245	12_ORGANICHE_GENERATIVE_COMPATIBILI	Vaso_parametrico_sinusoidale	12 | Vaso parametrico sinusoidale
+246	12_ORGANICHE_GENERATIVE_COMPATIBILI	Vaso_elicoidale	12 | Vaso elicoidale
+247	12_ORGANICHE_GENERATIVE_COMPATIBILI	Vaso_a_petali	12 | Vaso a petali
+248	12_ORGANICHE_GENERATIVE_COMPATIBILI	Vaso_a_sezione_variabile	12 | Vaso a sezione variabile
+249	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_fiore_radiale	12 | Superficie a fiore radiale
+250	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_petali_sinusoidali	12 | Superficie a petali sinusoidali
+251	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_rosetta_3D	12 | Superficie a rosetta 3D
+252	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_radiale_con_frequenza_variabile	12 | Superficie radiale con frequenza variabile
+253	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_polare_estrusa	12 | Superficie polare estrusa
+254	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_organica_a_nervature	12 | Superficie organica a nervature
+255	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_organica_toroidale	12 | Superficie organica toroidale
+256	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_organica_sferica	12 | Superficie organica sferica
+257	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_crescita_radiale	12 | Superficie a crescita radiale
+258	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_piega_morbida	12 | Superficie a piega morbida
+259	12_ORGANICHE_GENERATIVE_COMPATIBILI	Superficie_a_pelle_organica	12 | Superficie a pelle organica
+260	13_SUPERFICI_DI_RIVOLUZIONE	Cardioide_di_rivoluzione	13 | Cardioide di rivoluzione
+261	13_SUPERFICI_DI_RIVOLUZIONE	Nefroide_di_rivoluzione	13 | Nefroide di rivoluzione
+262	13_SUPERFICI_DI_RIVOLUZIONE	Asteroide_di_rivoluzione	13 | Asteroide di rivoluzione
+263	13_SUPERFICI_DI_RIVOLUZIONE	Lemniscata_di_Bernoulli_di_rivoluzione	13 | Lemniscata di Bernoulli di rivoluzione
+264	13_SUPERFICI_DI_RIVOLUZIONE	Rosa_polare_di_rivoluzione	13 | Rosa polare di rivoluzione
+265	13_SUPERFICI_DI_RIVOLUZIONE	Spirale_di_Fermat_di_rivoluzione	13 | Spirale di Fermat di rivoluzione
+266	13_SUPERFICI_DI_RIVOLUZIONE	Spirale_iperbolica_di_rivoluzione	13 | Spirale iperbolica di rivoluzione
+267	13_SUPERFICI_DI_RIVOLUZIONE	Folium_di_Descartes_di_rivoluzione	13 | Folium di Descartes di rivoluzione
+268	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_sinusoidale_di_rivoluzione	13 | Profilo sinusoidale di rivoluzione
+269	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_gaussiano_di_rivoluzione	13 | Profilo gaussiano di rivoluzione
+270	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_esponenziale_di_rivoluzione	13 | Profilo esponenziale di rivoluzione
+271	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_logaritmico_di_rivoluzione	13 | Profilo logaritmico di rivoluzione
+272	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_campana_di_rivoluzione	13 | Profilo a campana di rivoluzione
+273	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_goccia_di_rivoluzione	13 | Profilo a goccia di rivoluzione
+274	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_vaso_di_rivoluzione	13 | Profilo a vaso di rivoluzione
+275	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_clessidra_di_rivoluzione	13 | Profilo a clessidra di rivoluzione
+276	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_tromba_di_rivoluzione	13 | Profilo a tromba di rivoluzione
+277	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_colonna_di_rivoluzione	13 | Profilo a colonna di rivoluzione
+278	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_petaliforme_di_rivoluzione	13 | Profilo a petaliforme di rivoluzione
+279	13_SUPERFICI_DI_RIVOLUZIONE	Profilo_a_onda_di_rivoluzione	13 | Profilo a onda di rivoluzione
+280	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Regolo_iperbolico	14 | Regolo iperbolico
+281	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_base	14 | Superficie rigata base
+282	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_sinusoidale	14 | Superficie rigata sinusoidale
+283	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_tra_due_curve	14 | Superficie rigata tra due curve
+284	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_tra_due_cerchi	14 | Superficie rigata tra due cerchi
+285	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_tra_due_ellissi	14 | Superficie rigata tra due ellissi
+286	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_elicoidale	14 | Superficie rigata elicoidale
+287	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_toroidale	14 | Superficie rigata toroidale
+288	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Superficie_rigata_a_torsione_variabile	14 | Superficie rigata a torsione variabile
+289	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Conoide_retto	14 | Conoide retto
+290	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Conoide_sinusoidale	14 | Conoide sinusoidale
+291	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Conoide_cilindrico	14 | Conoide cilindrico
+292	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Tangent_developable_surface	14 | Tangent developable surface
+293	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Tangential_surface_of_helix	14 | Tangential surface of helix
+294	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Tangential_surface_of_spiral	14 | Tangential surface of spiral
+295	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Binormal_developable_surface	14 | Binormal developable surface
+296	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Normal_surface_of_curve	14 | Normal surface of curve
+297	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Developable_strip	14 | Developable strip
+298	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Ruled_toroidal_strip	14 | Ruled toroidal strip
+299	14_SUPERFICI_RIGATE_E_SVILUPPABILI	Ruled_twisted_strip	14 | Ruled twisted strip
+300	15_SUPERFICI_ARCHITETTONICHE	Canopy_sinusoidale	15 | Canopy sinusoidale
+301	15_SUPERFICI_ARCHITETTONICHE	Shell_parametrica_a_doppia_curvatura	15 | Shell parametrica a doppia curvatura
+302	15_SUPERFICI_ARCHITETTONICHE	Griglia_spaziale_ondulata	15 | Griglia spaziale ondulata
+303	15_SUPERFICI_ARCHITETTONICHE	Membrana_tesa_parametrica	15 | Membrana tesa parametrica
+304	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_torsione_progressiva	15 | Superficie a torsione progressiva
+305	15_SUPERFICI_ARCHITETTONICHE	Superficie_loft_matematica_tra_due_profili	15 | Superficie loft matematica tra due profili
+306	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_pieghe_diagonali	15 | Superficie a pieghe diagonali
+307	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_pieghe_radiali	15 | Superficie a pieghe radiali
+308	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_ventaglio_elicoidale	15 | Superficie a ventaglio elicoidale
+309	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_nastro_sinusoidale_chiuso	15 | Superficie a nastro sinusoidale chiuso
+310	15_SUPERFICI_ARCHITETTONICHE	Superficie_a_nastro_toroidale_deformato	15 | Superficie a nastro toroidale deformato
+311	15_SUPERFICI_ARCHITETTONICHE	Cupola_parametrica_ondulata	15 | Cupola parametrica ondulata
+312	15_SUPERFICI_ARCHITETTONICHE	Volta_sinusoidale	15 | Volta sinusoidale
+313	15_SUPERFICI_ARCHITETTONICHE	Volta_a_sella	15 | Volta a sella
+314	15_SUPERFICI_ARCHITETTONICHE	Volta_a_pieghe	15 | Volta a pieghe
+315	15_SUPERFICI_ARCHITETTONICHE	Pilastro_toroidale	15 | Pilastro toroidale
+316	15_SUPERFICI_ARCHITETTONICHE	Colonna_sinusoidale	15 | Colonna sinusoidale
+317	15_SUPERFICI_ARCHITETTONICHE	Torre_elicoidale	15 | Torre elicoidale
+318	15_SUPERFICI_ARCHITETTONICHE	Torre_a_sezione_variabile	15 | Torre a sezione variabile
+319	15_SUPERFICI_ARCHITETTONICHE	Facciata_parametrica_ondulata	15 | Facciata parametrica ondulata
+320	16_FORMS_ORIGINALI_CO_DE_IT	Klein	16 | Klein
+321	16_FORMS_ORIGINALI_CO_DE_IT	Shell	16 | Shell
+322	16_FORMS_ORIGINALI_CO_DE_IT	Cosinus	16 | Cosinus
+323	16_FORMS_ORIGINALI_CO_DE_IT	Moebius	16 | Moebius
+324	16_FORMS_ORIGINALI_CO_DE_IT	Riemann	16 | Riemann
+325	16_FORMS_ORIGINALI_CO_DE_IT	Klein_2	16 | Klein 2
+326	16_FORMS_ORIGINALI_CO_DE_IT	Henneberg	16 | Henneberg
+327	16_FORMS_ORIGINALI_CO_DE_IT	Enneper	16 | Enneper
+328	16_FORMS_ORIGINALI_CO_DE_IT	Helix	16 | Helix
+329	16_FORMS_ORIGINALI_CO_DE_IT	Hexaedron	16 | Hexaedron
+330	16_FORMS_ORIGINALI_CO_DE_IT	Sphere	16 | Sphere
+331	16_FORMS_ORIGINALI_CO_DE_IT	Catalan	16 | Catalan
+332	16_FORMS_ORIGINALI_CO_DE_IT	Toupie	16 | Toupie
+333	16_FORMS_ORIGINALI_CO_DE_IT	Trumpet	16 | Trumpet
+334	16_FORMS_ORIGINALI_CO_DE_IT	Bonbon	16 | Bonbon
+335	16_FORMS_ORIGINALI_CO_DE_IT	Kuen	16 | Kuen
+336	16_FORMS_ORIGINALI_CO_DE_IT	Catenoid	16 | Catenoid
+337	16_FORMS_ORIGINALI_CO_DE_IT	Shoe	16 | Shoe
+338	16_FORMS_ORIGINALI_CO_DE_IT	Helicoidal	16 | Helicoidal
+339	16_FORMS_ORIGINALI_CO_DE_IT	Cresent	16 | Cresent
+340	16_FORMS_ORIGINALI_CO_DE_IT	Hyperhelicoidal	16 | Hyperhelicoidal
+341	16_FORMS_ORIGINALI_CO_DE_IT	Roman	16 | Roman
+342	16_FORMS_ORIGINALI_CO_DE_IT	Snake	16 | Snake
+343	16_FORMS_ORIGINALI_CO_DE_IT	Horn	16 | Horn
+344	16_FORMS_ORIGINALI_CO_DE_IT	Fresnel_1	16 | Fresnel 1
+345	16_FORMS_ORIGINALI_CO_DE_IT	Steiner	16 | Steiner
+346	16_FORMS_ORIGINALI_CO_DE_IT	Cross_cap	16 | Cross cap
+347	16_FORMS_ORIGINALI_CO_DE_IT	Fresnel_2	16 | Fresnel 2
+348	16_FORMS_ORIGINALI_CO_DE_IT	Cliffordtorus	16 | Cliffordtorus
+349	16_FORMS_ORIGINALI_CO_DE_IT	Stereosphere	16 | Stereosphere
+350	16_FORMS_ORIGINALI_CO_DE_IT	Enneper_2	16 | Enneper 2
+351	99_DA_TESTARE_COMPATIBILI	Boys_surface	99 | Boys surface
+352	99_DA_TESTARE_COMPATIBILI	Boy_surface_variante_razionale	99 | Boy surface variante razionale
+353	99_DA_TESTARE_COMPATIBILI	Klein_bottle_tipo_Lawson	99 | Klein bottle tipo Lawson
+354	99_DA_TESTARE_COMPATIBILI	Superficie_di_Costa_approssimata	99 | Superficie di Costa approssimata
+355	99_DA_TESTARE_COMPATIBILI	Superficie_di_Riemann_variante	99 | Superficie di Riemann variante
+356	99_DA_TESTARE_COMPATIBILI	Superficie_armonica_sferica_avanzata	99 | Superficie armonica sferica avanzata
+357	99_DA_TESTARE_COMPATIBILI	Superformula_3D_avanzata	99 | Superformula 3D avanzata
+358	99_DA_TESTARE_COMPATIBILI	Nodo_tubolare_con_frame_frenet	99 | Nodo tubolare con frame frenet
+359	99_DA_TESTARE_COMPATIBILI	Tubo_lungo_curva_generica	99 | Tubo lungo curva generica
+360	99_DA_TESTARE_COMPATIBILI	Superficie_tangente_a_curva_generica	99 | Superficie tangente a curva generica
+361	99_DA_TESTARE_COMPATIBILI	Superficie_normale_a_curva_generica	99 | Superficie normale a curva generica
+362	99_DA_TESTARE_COMPATIBILI	Superficie_binormale_a_curva_generica	99 | Superficie binormale a curva generica
+363	99_DA_TESTARE_COMPATIBILI	Superficie_di_Bezier_parametrica	99 | Superficie di Bezier parametrica
+364	99_DA_TESTARE_COMPATIBILI	Superficie_B_spline_parametrica	99 | Superficie B spline parametrica
+365	99_DA_TESTARE_COMPATIBILI	Mesh_parametrica_da_formula	99 | Mesh parametrica da formula

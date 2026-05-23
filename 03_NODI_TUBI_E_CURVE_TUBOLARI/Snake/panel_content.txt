@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+72
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Snake = 72
+
+NOME FORMA
+----------
+Snake
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+1.2*(1 -v/(2*pi))*cos(3*v)*(1 + cos(u)) + 3*cos(3*v)
+
+PANEL Y
+-------
+9*v/(2*pi) + 1.2*(1 - v/(2*pi))*sin(u)
+
+PANEL Z
+-------
+1.2*(1 -v/(2*pi))*sin(3*v)*(1 + cos(u)) + 3*sin(3*v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

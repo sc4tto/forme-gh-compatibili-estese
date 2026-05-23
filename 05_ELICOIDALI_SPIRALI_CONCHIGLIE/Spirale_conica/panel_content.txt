@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+104
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Spirale conica = 104
+
+NOME FORMA
+----------
+Spirale conica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+0.4*u
+
+PANEL U DOMAIN
+--------------
+0 to 4
+
+PANEL V DOMAIN
+--------------
+0 to 6*pi
+
+NOTE
+----
+Spirale conica.

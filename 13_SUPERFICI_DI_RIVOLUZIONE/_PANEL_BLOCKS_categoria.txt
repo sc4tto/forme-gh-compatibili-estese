@@ -1,0 +1,162 @@
+﻿CATEGORIA: 13_SUPERFICI_DI_RIVOLUZIONE
+
+Indice 260: 13 | Cardioide di rivoluzione
+X = (1 + cos(u))*cos(v)
+Y = (1 + cos(u))*sin(v)
+Z = sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 261: 13 | Nefroide di rivoluzione
+X = (1 + 2*cos(u))*cos(v)
+Y = (1 + 2*cos(u))*sin(v)
+Z = 2*sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 262: 13 | Asteroide di rivoluzione
+X = (cos(u)^3)*cos(v)
+Y = (cos(u)^3)*sin(v)
+Z = sin(u)^3
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 263: 13 | Lemniscata di Bernoulli di rivoluzione
+X = (sin(2*u))*cos(v)
+Y = (sin(2*u))*sin(v)
+Z = 0.3*cos(2*u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 264: 13 | Rosa polare di rivoluzione
+X = (1 + 0.4*cos(5*u))*cos(v)
+Y = (1 + 0.4*cos(5*u))*sin(v)
+Z = sin(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 265: 13 | Spirale di Fermat di rivoluzione
+X = (0.35*sqrt(u))*cos(v)
+Y = (0.35*sqrt(u))*sin(v)
+Z = 0.2*u
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 266: 13 | Spirale iperbolica di rivoluzione
+X = (1/(0.2+u))*cos(v)
+Y = (1/(0.2+u))*sin(v)
+Z = 0.2*u
+U domain = 0.2 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 267: 13 | Folium di Descartes di rivoluzione
+X = (1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*cos(v)
+Y = (1.5*sin(u)*cos(u)/(sin(u)^3+cos(u)^3+0.2))*sin(v)
+Z = 0.3*u
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 268: 13 | Profilo sinusoidale di rivoluzione
+X = (1 + 0.25*sin(4*u))*cos(v)
+Y = (1 + 0.25*sin(4*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 269: 13 | Profilo gaussiano di rivoluzione
+X = (exp(-u^2) + 0.2)*cos(v)
+Y = (exp(-u^2) + 0.2)*sin(v)
+Z = u
+U domain = -2.5 to 2.5
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 270: 13 | Profilo esponenziale di rivoluzione
+X = (exp(0.25*u))*cos(v)
+Y = (exp(0.25*u))*sin(v)
+Z = u
+U domain = -3 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 271: 13 | Profilo logaritmico di rivoluzione
+X = (log(u+1.2)+1)*cos(v)
+Y = (log(u+1.2)+1)*sin(v)
+Z = u
+U domain = 0.01 to 4
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 272: 13 | Profilo a campana di rivoluzione
+X = (exp(-u^2) + 0.2)*cos(v)
+Y = (exp(-u^2) + 0.2)*sin(v)
+Z = u
+U domain = -2.5 to 2.5
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 273: 13 | Profilo a goccia di rivoluzione
+X = (0.5 + sin(u))*cos(v)
+Y = (0.5 + sin(u))*sin(v)
+Z = cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 274: 13 | Profilo a vaso di rivoluzione
+X = (0.8 + 0.25*sin(3*u) + 0.15*u^2)*cos(v)
+Y = (0.8 + 0.25*sin(3*u) + 0.15*u^2)*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 275: 13 | Profilo a clessidra di rivoluzione
+X = (0.4 + 0.4*u^2)*cos(v)
+Y = (0.4 + 0.4*u^2)*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 276: 13 | Profilo a tromba di rivoluzione
+X = (0.3 + exp(0.4*u))*cos(v)
+Y = (0.3 + exp(0.4*u))*sin(v)
+Z = u
+U domain = -3 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 277: 13 | Profilo a colonna di rivoluzione
+X = (1 + 0.1*sin(8*u))*cos(v)
+Y = (1 + 0.1*sin(8*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 278: 13 | Profilo a petaliforme di rivoluzione
+X = (1 + 0.25*sin(6*u))*cos(v)
+Y = (1 + 0.25*sin(6*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 279: 13 | Profilo a onda di rivoluzione
+X = (1 + 0.2*sin(5*u))*cos(v)
+Y = (1 + 0.2*sin(5*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+

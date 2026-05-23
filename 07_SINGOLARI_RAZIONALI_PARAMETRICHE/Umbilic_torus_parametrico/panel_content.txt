@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+142
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Umbilic torus parametrico = 142
+
+NOME FORMA
+----------
+Umbilic torus parametrico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sin(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+
+PANEL Y
+-------
+cos(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+
+PANEL Z
+-------
+sin(u/3-2*v)+2*sin(u/3+v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Umbilic torus parametrico.

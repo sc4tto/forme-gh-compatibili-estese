@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+92
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Helicoidal = 92
+
+NOME FORMA
+----------
+Helicoidal
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sinh(v)*sin(u)
+
+PANEL Y
+-------
+3*u
+
+PANEL Z
+-------
+-sinh(v)*cos(u)
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

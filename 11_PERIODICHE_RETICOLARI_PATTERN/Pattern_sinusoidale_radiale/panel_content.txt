@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+231
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Pattern sinusoidale radiale = 231
+
+NOME FORMA
+----------
+Pattern sinusoidale radiale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+0.4*sin(5*u)*cos(6*v)
+
+PANEL U DOMAIN
+--------------
+0 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Pattern radiale.

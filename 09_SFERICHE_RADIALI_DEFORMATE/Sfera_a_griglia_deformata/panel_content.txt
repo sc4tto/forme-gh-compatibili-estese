@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+189
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera a griglia deformata = 189
+
+NOME FORMA
+----------
+Sfera a griglia deformata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.12*sin(12*u) + 0.12*sin(12*v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

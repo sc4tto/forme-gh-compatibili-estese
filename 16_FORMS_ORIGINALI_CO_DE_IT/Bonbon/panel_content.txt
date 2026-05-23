@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+334
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Bonbon = 334
+
+NOME FORMA
+----------
+Bonbon
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+cos (u)*sin (v)
+
+PANEL Z
+-------
+cos (u)*cos (v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

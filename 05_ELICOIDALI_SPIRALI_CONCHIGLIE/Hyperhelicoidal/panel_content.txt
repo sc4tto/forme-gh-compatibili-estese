@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+93
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Hyperhelicoidal = 93
+
+NOME FORMA
+----------
+Hyperhelicoidal
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sinh(v)*cos(3*u))/(1+cosh(u)*cosh(v))
+
+PANEL Y
+-------
+(cosh(v)*sinh(u))/(1+cosh(u)*cosh(v))
+
+PANEL Z
+-------
+(sinh(v)*sin(3*u))/(1+cosh(u)*cosh(v))
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

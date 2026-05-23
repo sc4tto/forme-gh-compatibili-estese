@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+322
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Cosinus = 322
+
+NOME FORMA
+----------
+Cosinus
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+sin(pi*((u)^2+(v)^2))/2
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-1 to 1
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Formula estratta dal file GHX originale.

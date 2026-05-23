@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+273
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Profilo a goccia di rivoluzione = 273
+
+NOME FORMA
+----------
+Profilo a goccia di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.5 + sin(u))*cos(v)
+
+PANEL Y
+-------
+(0.5 + sin(u))*sin(v)
+
+PANEL Z
+-------
+cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

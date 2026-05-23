@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+310
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Superficie a nastro toroidale deformato = 310
+
+NOME FORMA
+----------
+Superficie a nastro toroidale deformato
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + v*cos(u))*cos(u)
+
+PANEL Y
+-------
+(2 + v*cos(u))*sin(u)
+
+PANEL Z
+-------
+v*sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.4 to 0.4
+
+NOTE
+----
+Nastro architettonico.

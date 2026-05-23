@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+81
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Elicoide minimale = 81
+
+NOME FORMA
+----------
+Elicoide minimale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+0.5*u
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Elicoide come superficie minima.

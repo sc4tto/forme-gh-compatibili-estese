@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+170
+
+CATEGORIA
+---------
+08_SUPERQUADRICHE_E_SUPERFORMULE
+
+NOME VALUE LIST
+---------------
+08 | Astroidal sphere = 170
+
+NOME FORMA
+----------
+Astroidal sphere
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*cos(u)^3*cos(v)^3
+
+PANEL Y
+-------
+2*cos(u)^3*sin(v)^3
+
+PANEL Z
+-------
+1.5*sin(u)^3
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superquadrica/superellissoide approssimata.

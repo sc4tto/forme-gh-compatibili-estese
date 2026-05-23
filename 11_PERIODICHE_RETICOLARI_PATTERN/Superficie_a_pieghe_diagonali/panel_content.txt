@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+224
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Superficie a pieghe diagonali = 224
+
+NOME FORMA
+----------
+Superficie a pieghe diagonali
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Pattern periodico esplicito.

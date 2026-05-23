@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+23
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cupola sferica = 23
+
+NOME FORMA
+----------
+Cupola sferica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)
+
+PANEL Z
+-------
+cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Cupola sferica.

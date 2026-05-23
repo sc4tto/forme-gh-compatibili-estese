@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+351
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Boys surface = 351
+
+NOME FORMA
+----------
+Boys surface
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+sin(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)*sin(v)
+
+PANEL Z
+-------
+sin(2*v)*cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Placeholder visuale per Boy surface; non canonico.

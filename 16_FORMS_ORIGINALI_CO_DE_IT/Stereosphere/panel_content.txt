@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+349
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Stereosphere = 349
+
+NOME FORMA
+----------
+Stereosphere
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2.*u/(u*u+v*v+1.)
+
+PANEL Y
+-------
+(u*u+v*v-1.)/(u*u+v*v+1.)
+
+PANEL Z
+-------
+2.*v/(u*u+v*v+1.)
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

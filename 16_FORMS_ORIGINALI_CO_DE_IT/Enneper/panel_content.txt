@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+327
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Enneper = 327
+
+NOME FORMA
+----------
+Enneper
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u -u^3/3  + u*v^2
+
+PANEL Y
+-------
+u^2 - v^2
+
+PANEL Z
+-------
+v -v^3/3  + v*u^2
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

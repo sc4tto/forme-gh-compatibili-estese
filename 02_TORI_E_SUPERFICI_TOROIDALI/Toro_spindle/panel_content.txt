@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+29
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toro spindle = 29
+
+NOME FORMA
+----------
+Toro spindle
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.7 + 1.2*cos(v))*cos(u)
+
+PANEL Y
+-------
+(0.7 + 1.2*cos(v))*sin(u)
+
+PANEL Z
+-------
+1.2*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Spindle torus.

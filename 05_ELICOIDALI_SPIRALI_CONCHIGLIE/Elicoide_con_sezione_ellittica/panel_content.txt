@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+98
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Elicoide con sezione ellittica = 98
+
+NOME FORMA
+----------
+Elicoide con sezione ellittica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+0.4*u
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Sezione ellittica.

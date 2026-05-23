@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+340
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Hyperhelicoidal = 340
+
+NOME FORMA
+----------
+Hyperhelicoidal
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sinh(v)*cos(3*u))/(1+cosh(u)*cosh(v))
+
+PANEL Y
+-------
+(cosh(v)*sinh(u))/(1+cosh(u)*cosh(v))
+
+PANEL Z
+-------
+(sinh(v)*sin(3*u))/(1+cosh(u)*cosh(v))
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

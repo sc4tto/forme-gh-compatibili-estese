@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+309
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Superficie a nastro sinusoidale chiuso = 309
+
+NOME FORMA
+----------
+Superficie a nastro sinusoidale chiuso
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + v*cos(u))*cos(u)
+
+PANEL Y
+-------
+(2 + v*cos(u))*sin(u)
+
+PANEL Z
+-------
+v*sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.4 to 0.4
+
+NOTE
+----
+Nastro architettonico.

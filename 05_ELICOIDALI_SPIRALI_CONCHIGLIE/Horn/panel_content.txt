@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+115
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Horn = 115
+
+NOME FORMA
+----------
+Horn
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + u*cos(v))*sin(2*pi*u)
+
+PANEL Y
+-------
+u *sin(v)
+
+PANEL Z
+-------
+(2 + u*cos(v))*cos(2*pi*u) + 2*u
+
+PANEL U DOMAIN
+--------------
+0 to 1
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

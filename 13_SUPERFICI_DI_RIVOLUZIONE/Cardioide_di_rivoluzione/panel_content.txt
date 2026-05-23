@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+260
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Cardioide di rivoluzione = 260
+
+NOME FORMA
+----------
+Cardioide di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + cos(u))*cos(v)
+
+PANEL Y
+-------
+(1 + cos(u))*sin(v)
+
+PANEL Z
+-------
+sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

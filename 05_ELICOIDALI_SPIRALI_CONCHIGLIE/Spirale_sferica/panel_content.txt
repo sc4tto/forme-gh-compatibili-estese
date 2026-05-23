@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+103
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Spirale sferica = 103
+
+NOME FORMA
+----------
+Spirale sferica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sin(v)*cos(u)
+
+PANEL Y
+-------
+sin(v)*sin(u)
+
+PANEL Z
+-------
+cos(v)+0.05*u
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0.1 to pi-0.1
+
+NOTE
+----
+Spirale sferica.

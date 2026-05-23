@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+326
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Henneberg = 326
+
+NOME FORMA
+----------
+Henneberg
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*sinh(u)*cos(v) -(2/3)*sinh(3*u)*cos(3*v)
+
+PANEL Y
+-------
+2*cosh(2*u)*cos(2*v)
+
+PANEL Z
+-------
+2*sinh(u)*sin(v) +(2/3)*sinh(3*u)*sin(3*v)
+
+PANEL U DOMAIN
+--------------
+-1 to 1
+
+PANEL V DOMAIN
+--------------
+-pi/2 to pi/2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

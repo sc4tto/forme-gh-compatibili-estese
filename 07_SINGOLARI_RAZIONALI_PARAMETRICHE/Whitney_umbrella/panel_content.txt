@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+135
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Whitney umbrella = 135
+
+NOME FORMA
+----------
+Whitney umbrella
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+u*v
+
+PANEL Z
+-------
+v^2
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Whitney umbrella.

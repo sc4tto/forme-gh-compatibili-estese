@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+248
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Vaso a sezione variabile = 248
+
+NOME FORMA
+----------
+Vaso a sezione variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.8 + 0.2*sin(4*u)*cos(5*v))*cos(v)
+
+PANEL Y
+-------
+(0.8 + 0.2*sin(4*u)*cos(5*v))*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Vaso parametrico.

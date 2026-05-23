@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+91
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Helix = 91
+
+NOME FORMA
+----------
+Helix
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1-0.1*cos(v))*cos(u)
+
+PANEL Y
+-------
+0.1*(sin(v) + u/1.7 -10)
+
+PANEL Z
+-------
+(1-0.1*cos(v))*sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 4*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

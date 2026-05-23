@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+204
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie di interferenza onde = 204
+
+NOME FORMA
+----------
+Superficie di interferenza onde
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(sqrt((u-2)^2+v^2)) + sin(sqrt((u+2)^2+v^2))
+
+PANEL U DOMAIN
+--------------
+-10 to 10
+
+PANEL V DOMAIN
+--------------
+-10 to 10
+
+NOTE
+----
+Interferenza onde.

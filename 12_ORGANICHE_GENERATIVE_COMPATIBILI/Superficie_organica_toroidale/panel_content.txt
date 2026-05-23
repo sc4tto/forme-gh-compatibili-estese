@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+255
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Superficie organica toroidale = 255
+
+NOME FORMA
+----------
+Superficie organica toroidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+
+PANEL Y
+-------
+((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+
+PANEL Z
+-------
+(1)*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Variante toroidale parametrica.

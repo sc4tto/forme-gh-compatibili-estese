@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+263
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Lemniscata di Bernoulli di rivoluzione = 263
+
+NOME FORMA
+----------
+Lemniscata di Bernoulli di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(2*u))*cos(v)
+
+PANEL Y
+-------
+(sin(2*u))*sin(v)
+
+PANEL Z
+-------
+0.3*cos(2*u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

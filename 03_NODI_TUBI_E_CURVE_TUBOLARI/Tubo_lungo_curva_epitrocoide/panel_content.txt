@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+65
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo curva epitrocoide = 65
+
+NOME FORMA
+----------
+Tubo lungo curva epitrocoide
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2*cos(u)+0.7*cos(3*u))+0.15*cos(v)
+
+PANEL Y
+-------
+(2*sin(u)-0.7*sin(3*u))+0.15*sin(v)
+
+PANEL Z
+-------
+0.2*sin(2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo epitrocoide.

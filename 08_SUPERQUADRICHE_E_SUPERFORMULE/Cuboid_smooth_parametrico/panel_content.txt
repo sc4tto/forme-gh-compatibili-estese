@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+171
+
+CATEGORIA
+---------
+08_SUPERQUADRICHE_E_SUPERFORMULE
+
+NOME VALUE LIST
+---------------
+08 | Cuboid smooth parametrico = 171
+
+NOME FORMA
+----------
+Cuboid smooth parametrico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*cos(u)^3*cos(v)^3
+
+PANEL Y
+-------
+1.5*cos(u)^3*sin(v)^3
+
+PANEL Z
+-------
+sin(u)^3
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Box arrotondato parametrico.

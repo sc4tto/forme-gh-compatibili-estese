@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+341
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Roman = 341
+
+NOME FORMA
+----------
+Roman
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+1/2*sin(2*u)*sin(v)^2
+
+PANEL Y
+-------
+1/2*cos(u)*sin(2*v)
+
+PANEL Z
+-------
+1/2*sin(u)*cos(2*v)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+-pi/2 to pi/2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

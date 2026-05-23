@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+346
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Cross cap = 346
+
+NOME FORMA
+----------
+Cross cap
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(u) * sin(2 * v) / 2)
+
+PANEL Y
+-------
+(cos(2 * u) * cos(v) * cos(v))
+
+PANEL Z
+-------
+(sin(2 * u) * cos(v) * cos(v))
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+-pi/2 to pi/2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

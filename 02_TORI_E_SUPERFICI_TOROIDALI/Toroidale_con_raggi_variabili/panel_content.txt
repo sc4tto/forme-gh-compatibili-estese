@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+49
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toroidale con raggi variabili = 49
+
+NOME FORMA
+----------
+Toroidale con raggi variabili
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+
+PANEL Y
+-------
+((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+
+PANEL Z
+-------
+((0.8 + 0.25*cos(5*u)))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Variante toroidale parametrica.

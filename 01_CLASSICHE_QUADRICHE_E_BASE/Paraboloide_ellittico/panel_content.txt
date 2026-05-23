@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+15
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Paraboloide ellittico = 15
+
+NOME FORMA
+----------
+Paraboloide ellittico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+1.5*u*sin(v)
+
+PANEL Z
+-------
+0.25*u^2
+
+PANEL U DOMAIN
+--------------
+0 to 4
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

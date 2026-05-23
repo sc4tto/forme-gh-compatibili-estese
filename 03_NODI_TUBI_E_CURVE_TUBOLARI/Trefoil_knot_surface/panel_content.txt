@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+50
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Trefoil knot surface = 50
+
+NOME FORMA
+----------
+Trefoil knot surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+
+PANEL Y
+-------
+(cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+
+PANEL Z
+-------
+(-sin(3*u) + 0.2*sin(v))*1
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Nodo trifoglio approssimato.
