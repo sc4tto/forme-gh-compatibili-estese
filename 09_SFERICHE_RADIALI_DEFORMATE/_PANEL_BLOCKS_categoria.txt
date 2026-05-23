@@ -1,0 +1,162 @@
+﻿CATEGORIA: 09_SFERICHE_RADIALI_DEFORMATE
+
+Indice 175: 09 | Sfera ondulata
+X = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*cos(v)
+Y = (1 + 0.2*sin(6*u)*cos(4*v))*sin(u)
+Z = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 176: 09 | Sfera stellata parametrica
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 177: 09 | Sfera con petali radiali
+X = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.35*sin(6*v)*sin(u))*sin(u)
+Z = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 178: 09 | Sfera con onde longitudinali
+X = (1 + 0.25*sin(8*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(8*v))*sin(u)
+Z = (1 + 0.25*sin(8*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 179: 09 | Sfera con onde latitudinali
+X = (1 + 0.25*sin(6*u))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(6*u))*sin(u)
+Z = (1 + 0.25*sin(6*u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 180: 09 | Sfera armonica deformata
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 181: 09 | Superficie armonica sferica approssimata
+X = (1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*cos(v)
+Y = (1 + 0.3*sin(3*u)*cos(2*v))*sin(u)*sin(v)
+Z = (1 + 0.3*sin(3*u)*cos(2*v))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 182: 09 | Sfera con simmetria tetraedrica approssimata
+X = (1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*cos(v)
+Y = (1 + 0.18*(sin(3*u)*cos(3*v)))*sin(u)
+Z = (1 + 0.18*(sin(3*u)*cos(3*v)))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 183: 09 | Sfera con simmetria cubica approssimata
+X = (1 + 0.18*(cos(4*u)+cos(4*v)))*cos(u)*cos(v)
+Y = (1 + 0.18*(cos(4*u)+cos(4*v)))*sin(u)
+Z = (1 + 0.18*(cos(4*u)+cos(4*v)))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 184: 09 | Sfera con simmetria icosaedrica approssimata
+X = (1 + 0.16*sin(5*u)*cos(5*v))*cos(u)*cos(v)
+Y = (1 + 0.16*sin(5*u)*cos(5*v))*sin(u)
+Z = (1 + 0.16*sin(5*u)*cos(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 185: 09 | Sfera pulsante parametrica
+X = (1 + 0.25*sin(4*u+3*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(4*u+3*v))*sin(u)
+Z = (1 + 0.25*sin(4*u+3*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 186: 09 | Sfera frastagliata sinusoidale
+X = (1 + 0.15*sin(12*u)*sin(7*v))*cos(u)*cos(v)
+Y = (1 + 0.15*sin(12*u)*sin(7*v))*sin(u)
+Z = (1 + 0.15*sin(12*u)*sin(7*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 187: 09 | Sfera a rosetta
+X = (1 + 0.25*cos(8*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.25*cos(8*v)*sin(u))*sin(u)
+Z = (1 + 0.25*cos(8*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 188: 09 | Sfera a spine morbide
+X = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*cos(v)
+Y = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*sin(u)
+Z = (1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 189: 09 | Sfera a griglia deformata
+X = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*cos(v)
+Y = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*sin(u)
+Z = (1 + 0.12*sin(12*u) + 0.12*sin(12*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 190: 09 | Cupola sinusoidale
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 191: 09 | Cupola a petali
+X = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*cos(v)
+Y = (1 + 0.35*sin(6*v)*sin(u))*sin(u)
+Z = (1 + 0.35*sin(6*v)*sin(u))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 192: 09 | Cupola radiale
+X = (1)*cos(u)*cos(v)
+Y = (1)*sin(u)
+Z = (1)*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 193: 09 | Stereosphere
+X = 2.*u/(u*u+v*v+1.)
+Y = (u*u+v*v-1.)/(u*u+v*v+1.)
+Z = 2.*v/(u*u+v*v+1.)
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 194: 09 | Cosinus
+X = u
+Y = sin(pi*((u)^2+(v)^2))/2
+Z = v
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = OK
+

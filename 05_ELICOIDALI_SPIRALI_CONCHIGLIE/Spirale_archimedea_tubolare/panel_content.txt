@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+102
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Spirale archimedea tubolare = 102
+
+NOME FORMA
+----------
+Spirale archimedea tubolare
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.15*u + 0.2*cos(v))*cos(u)
+
+PANEL Y
+-------
+(0.15*u + 0.2*cos(v))*sin(u)
+
+PANEL Z
+-------
+0.2*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo spirale.

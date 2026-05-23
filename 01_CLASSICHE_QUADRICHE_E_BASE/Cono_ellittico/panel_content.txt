@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+13
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cono ellittico = 13
+
+NOME FORMA
+----------
+Cono ellittico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+3*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Cono ellittico.

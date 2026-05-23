@@ -1,0 +1,162 @@
+﻿CATEGORIA: 07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+Indice 135: 07 | Whitney umbrella
+X = u
+Y = u*v
+Z = v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 136: 07 | Ding dong surface approssimata
+X = u
+Y = v
+Z = u^2 + v^2
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = OK
+
+Indice 137: 07 | Crossed trough surface
+X = u
+Y = v
+Z = u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = OK
+
+Indice 138: 07 | Cuspidal edge surface
+X = u
+Y = v^2
+Z = v^3
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 139: 07 | Swallowtail surface parametrica
+X = 3*u^4 + u^2*v
+Y = 4*u^3 + 2*u*v
+Z = v
+U domain = -1.5 to 1.5
+V domain = -1.5 to 1.5
+Stato = OK
+
+Indice 140: 07 | Tangent developable surface
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 141: 07 | Tangential surface of helix
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 142: 07 | Umbilic torus parametrico
+X = sin(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+Y = cos(u)*(7+cos(u/3-2*v)+2*cos(u/3+v))
+Z = sin(u/3-2*v)+2*sin(u/3+v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 143: 07 | Plucker conoid generalizzato
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 144: 07 | Conoide di Plucker
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 145: 07 | Superficie cuspidale
+X = u
+Y = v^2
+Z = v^3
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 146: 07 | Superficie a piega
+X = u
+Y = v
+Z = u^3+u*v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 147: 07 | Superficie a nodo singolare
+X = u^2-v^2
+Y = 2*u*v
+Z = u^2+v^2
+U domain = -1.5 to 1.5
+V domain = -1.5 to 1.5
+Stato = OK
+
+Indice 148: 07 | Superficie con auto intersezione
+X = sin(u)*cos(v)
+Y = sin(2*u)*sin(v)
+Z = cos(u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 149: 07 | Superficie razionale base
+X = 2*u/(u^2+v^2+1)
+Y = 2*v/(u^2+v^2+1)
+Z = (u^2+v^2-1)/(u^2+v^2+1)
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 150: 07 | Bonbon
+X = u
+Y = cos (u)*sin (v)
+Z = cos (u)*cos (v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 151: 07 | Fresnel 1
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)+pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+
+Indice 152: 07 | Fresnel 2
+X = cos(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Y = sin(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+Z = sin(u)*cos(v)/(-2.*sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))*cos((acos(-(-0.941/6.+0.374*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4)-1.309/6.*((cos(u)^6+sin(u)^6)*cos(v)^6+sin(v)^6)-1.221*cos(u)^2*cos(v)^4*sin(u)^2*sin(v)^2)/sqrt(0.965/3.-0.935/3.*((cos(u)^4+sin(u)^4)*cos(v)^4+sin(v)^4))^3)-pi)/3.)+0.8)
+U domain = 0 to 2*pi
+V domain = -pi/2 to pi/2
+Stato = OK
+
+Indice 153: 07 | Cresent
+X = (2 + sin(2* pi* u) *sin(2 *pi* v)) *sin(3* pi *v)
+Y = cos(2* pi *u) *sin(2* pi* v) + 4 *v - 2
+Z = (2 + sin(2* pi *u) *sin(2 *pi *v)) *cos(3* pi *v)
+U domain = 0 to 1
+V domain = 0 to 1
+Stato = OK
+
+Indice 154: 07 | Shoe
+X = u
+Y = 1/3*u^3  - 1/2*v^2
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+

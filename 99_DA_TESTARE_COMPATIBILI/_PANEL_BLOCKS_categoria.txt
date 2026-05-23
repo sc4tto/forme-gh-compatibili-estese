@@ -1,0 +1,122 @@
+﻿CATEGORIA: 99_DA_TESTARE_COMPATIBILI
+
+Indice 351: 99 | Boys surface
+X = sin(u)*cos(v)
+Y = sin(u)*sin(v)
+Z = sin(2*v)*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 352: 99 | Boy surface variante razionale
+X = sin(u)*cos(v)
+Y = sin(u)*sin(v)
+Z = sin(2*v)*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 353: 99 | Klein bottle tipo Lawson
+X = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+Y = (2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+Z = sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 354: 99 | Superficie di Costa approssimata
+X = u
+Y = v
+Z = log(cos(v)/cos(u)) + 0.15*sin(3*u)*sin(3*v)
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = DA_TESTARE
+
+Indice 355: 99 | Superficie di Riemann variante
+X = u*v
+Y = 30*u
+Z = v^2 - u^2
+U domain = -6 to 6
+V domain = -25 to 25
+Stato = DA_TESTARE
+
+Indice 356: 99 | Superficie armonica sferica avanzata
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 357: 99 | Superformula 3D avanzata
+X = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+Y = (1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+Z = (1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 358: 99 | Nodo tubolare con frame frenet
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 359: 99 | Tubo lungo curva generica
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = DA_TESTARE
+
+Indice 360: 99 | Superficie tangente a curva generica
+X = cos(u) - v*sin(u)
+Y = sin(u) + v*cos(u)
+Z = 0.3*u + 0.3*v
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = DA_TESTARE
+
+Indice 361: 99 | Superficie normale a curva generica
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = DA_TESTARE
+
+Indice 362: 99 | Superficie binormale a curva generica
+X = u
+Y = v
+Z = 0.3*u*v
+U domain = -3 to 3
+V domain = -3 to 3
+Stato = DA_TESTARE
+
+Indice 363: 99 | Superficie di Bezier parametrica
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+
+Indice 364: 99 | Superficie B spline parametrica
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+
+Indice 365: 99 | Mesh parametrica da formula
+X = u
+Y = v
+Z = 0.2*u^3 - 0.3*u*v + 0.2*v^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = DA_TESTARE
+

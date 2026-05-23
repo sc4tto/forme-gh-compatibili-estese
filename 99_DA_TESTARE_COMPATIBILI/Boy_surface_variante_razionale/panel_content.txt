@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+352
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Boy surface variante razionale = 352
+
+NOME FORMA
+----------
+Boy surface variante razionale
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+sin(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)*sin(v)
+
+PANEL Z
+-------
+sin(2*v)*cos(u)
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Placeholder visuale per Boy surface; non canonico.

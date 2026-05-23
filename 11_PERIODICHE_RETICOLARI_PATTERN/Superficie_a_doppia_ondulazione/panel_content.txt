@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+223
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Superficie a doppia ondulazione = 223
+
+NOME FORMA
+----------
+Superficie a doppia ondulazione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)+sin(v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Pattern periodico esplicito.

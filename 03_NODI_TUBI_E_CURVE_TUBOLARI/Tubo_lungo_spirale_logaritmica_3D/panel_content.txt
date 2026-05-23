@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+62
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo spirale logaritmica 3D = 62
+
+NOME FORMA
+----------
+Tubo lungo spirale logaritmica 3D
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(exp(0.06*u)+0.12*cos(v))*cos(u)
+
+PANEL Y
+-------
+(exp(0.06*u)+0.12*cos(v))*sin(u)
+
+PANEL Z
+-------
+0.08*u + 0.12*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo spirale logaritmica.

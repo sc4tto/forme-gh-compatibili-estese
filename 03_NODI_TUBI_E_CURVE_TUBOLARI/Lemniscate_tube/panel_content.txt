@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+57
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Lemniscate tube = 57
+
+NOME FORMA
+----------
+Lemniscate tube
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(u)/(1 + cos(u)^2)) + 0.15*cos(v)
+
+PANEL Y
+-------
+(sin(u)*cos(u)/(1 + cos(u)^2)) + 0.15*sin(v)
+
+PANEL Z
+-------
+0.3*sin(2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo approssimato.

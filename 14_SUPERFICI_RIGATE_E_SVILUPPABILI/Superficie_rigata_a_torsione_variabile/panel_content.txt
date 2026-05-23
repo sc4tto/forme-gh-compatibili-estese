@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+288
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata a torsione variabile = 288
+
+NOME FORMA
+----------
+Superficie rigata a torsione variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v+0.5*u)
+
+PANEL Y
+-------
+u*sin(v+0.5*u)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Rigata a torsione variabile.

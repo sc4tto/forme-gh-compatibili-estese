@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+121
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Nastro di Mobius tripla torsione = 121
+
+NOME FORMA
+----------
+Nastro di Mobius tripla torsione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + v*cos(3*u/2))*cos(u)
+
+PANEL Y
+-------
+(2 + v*cos(3*u/2))*sin(u)
+
+PANEL Z
+-------
+v*sin(3*u/2)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.4 to 0.4
+
+NOTE
+----
+Mobius tripla torsione.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+230
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Superficie alveolare parametrica = 230
+
+NOME FORMA
+----------
+Superficie alveolare parametrica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Pattern periodico esplicito.

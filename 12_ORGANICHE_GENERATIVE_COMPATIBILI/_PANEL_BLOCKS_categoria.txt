@@ -1,0 +1,162 @@
+﻿CATEGORIA: 12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+Indice 240: 12 | Organic blob parametrico
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 241: 12 | Superficie biomorfa radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 242: 12 | Superficie corallina semplificata
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 243: 12 | Superficie a branchie sinusoidali
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 244: 12 | Superficie a increspature concentriche
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 245: 12 | Vaso parametrico sinusoidale
+X = (0.8 + 0.25*sin(3*u))*cos(v)
+Y = (0.8 + 0.25*sin(3*u))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 246: 12 | Vaso elicoidale
+X = (0.8 + 0.25*sin(3*u + 4*v))*cos(v)
+Y = (0.8 + 0.25*sin(3*u + 4*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 247: 12 | Vaso a petali
+X = (0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*cos(v)
+Y = (0.8 + 0.25*sin(3*u) + 0.15*cos(6*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 248: 12 | Vaso a sezione variabile
+X = (0.8 + 0.2*sin(4*u)*cos(5*v))*cos(v)
+Y = (0.8 + 0.2*sin(4*u)*cos(5*v))*sin(v)
+Z = u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 249: 12 | Superficie a fiore radiale
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 250: 12 | Superficie a petali sinusoidali
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 251: 12 | Superficie a rosetta 3D
+X = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*cos(v)
+Y = (1 + 0.4*cos(6*v)*sin(u))*sin(u)*sin(v)
+Z = (1 + 0.4*cos(6*v)*sin(u))*cos(u)
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 252: 12 | Superficie radiale con frequenza variabile
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 253: 12 | Superficie polare estrusa
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 254: 12 | Superficie organica a nervature
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 255: 12 | Superficie organica toroidale
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 256: 12 | Superficie organica sferica
+X = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*cos(v)
+Y = (1 + 0.2*sin(6*u)*cos(4*v))*sin(u)
+Z = (1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*sin(v)
+U domain = -pi/2 to pi/2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 257: 12 | Superficie a crescita radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 258: 12 | Superficie a piega morbida
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 259: 12 | Superficie a pelle organica
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.5*sin(3*u)+0.25*cos(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+

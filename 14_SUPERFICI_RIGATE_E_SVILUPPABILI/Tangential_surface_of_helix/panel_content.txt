@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+293
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Tangential surface of helix = 293
+
+NOME FORMA
+----------
+Tangential surface of helix
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u) - v*sin(u)
+
+PANEL Y
+-------
+sin(u) + v*cos(u)
+
+PANEL Z
+-------
+0.3*u + 0.3*v
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Developable tangente approssimata.

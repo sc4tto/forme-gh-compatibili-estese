@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+356
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Superficie armonica sferica avanzata = 356
+
+NOME FORMA
+----------
+Superficie armonica sferica avanzata
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superformula/armonica avanzata approssimata.

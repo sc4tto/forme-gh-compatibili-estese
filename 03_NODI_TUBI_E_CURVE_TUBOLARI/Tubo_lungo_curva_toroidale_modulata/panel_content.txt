@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+68
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo curva toroidale modulata = 68
+
+NOME FORMA
+----------
+Tubo lungo curva toroidale modulata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+
+PANEL Y
+-------
+((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+
+PANEL Z
+-------
+((0.8 + 0.25*cos(5*u)))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Curva toroidale modulata.

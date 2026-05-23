@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+110
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Shell = 110
+
+NOME FORMA
+----------
+Shell
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+1.2^v*(sin(u)^2 *sin(v))
+
+PANEL Y
+-------
+1.2^v*(sin(u)*cos(u))
+
+PANEL Z
+-------
+1.2^v*(sin(u)^2 *cos(v))
+
+PANEL U DOMAIN
+--------------
+0 to pi
+
+PANEL V DOMAIN
+--------------
+-pi/4 to 5*pi/2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

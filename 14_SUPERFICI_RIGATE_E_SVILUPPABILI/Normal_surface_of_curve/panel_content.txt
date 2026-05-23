@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+296
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Normal surface of curve = 296
+
+NOME FORMA
+----------
+Normal surface of curve
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u) + v*cos(2*u)
+
+PANEL Y
+-------
+sin(u) + v*sin(2*u)
+
+PANEL Z
+-------
+0.4*u + 0.2*v
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-0.5 to 0.5
+
+NOTE
+----
+Superficie normale/binormale approssimata.

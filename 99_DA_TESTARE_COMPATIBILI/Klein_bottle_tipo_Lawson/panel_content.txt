@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+353
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Klein bottle tipo Lawson = 353
+
+NOME FORMA
+----------
+Klein bottle tipo Lawson
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+(2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*cos(u)
+
+PANEL Y
+-------
+(2 + cos(u/2)*sin(v) - sin(u/2)*sin(2*v))*sin(u)
+
+PANEL Z
+-------
+sin(u/2)*sin(v) + cos(u/2)*sin(2*v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Klein variante da testare.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+3
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Sfera = 3
+
+NOME FORMA
+----------
+Sfera
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)
+
+PANEL Z
+-------
+cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Sfera standard.

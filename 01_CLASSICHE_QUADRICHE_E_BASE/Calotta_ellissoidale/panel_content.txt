@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+24
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Calotta ellissoidale = 24
+
+NOME FORMA
+----------
+Calotta ellissoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*cos(u)*cos(v)
+
+PANEL Y
+-------
+1.2*sin(u)
+
+PANEL Z
+-------
+2*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Calotta ellissoidale.

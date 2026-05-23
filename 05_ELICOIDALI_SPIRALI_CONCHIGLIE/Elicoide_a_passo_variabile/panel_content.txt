@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+100
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Elicoide a passo variabile = 100
+
+NOME FORMA
+----------
+Elicoide a passo variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+0.15*u + 0.02*u^2
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Passo variabile.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+71
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo curva elicoidale doppia = 71
+
+NOME FORMA
+----------
+Tubo lungo curva elicoidale doppia
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)+0.2*cos(v)
+
+PANEL Y
+-------
+sin(u)+0.2*sin(v)
+
+PANEL Z
+-------
+0.2*u + 0.3*sin(2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo curva elicoidale doppia.

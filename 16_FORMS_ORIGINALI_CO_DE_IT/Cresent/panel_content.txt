@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+339
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Cresent = 339
+
+NOME FORMA
+----------
+Cresent
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + sin(2* pi* u) *sin(2 *pi* v)) *sin(3* pi *v)
+
+PANEL Y
+-------
+cos(2* pi *u) *sin(2* pi* v) + 4 *v - 2
+
+PANEL Z
+-------
+(2 + sin(2* pi *u) *sin(2 *pi *v)) *cos(3* pi *v)
+
+PANEL U DOMAIN
+--------------
+0 to 1
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Formula estratta dal file GHX originale.

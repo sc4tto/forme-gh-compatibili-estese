@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+256
+
+CATEGORIA
+---------
+12_ORGANICHE_GENERATIVE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+12 | Superficie organica sferica = 256
+
+NOME FORMA
+----------
+Superficie organica sferica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.2*sin(6*u)*cos(4*v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.2*sin(6*u)*cos(4*v))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

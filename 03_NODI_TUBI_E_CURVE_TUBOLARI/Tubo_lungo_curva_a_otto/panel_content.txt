@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+70
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo curva a otto = 70
+
+NOME FORMA
+----------
+Tubo lungo curva a otto
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sin(u)+0.15*cos(v)
+
+PANEL Y
+-------
+sin(u)*cos(u)+0.15*sin(v)
+
+PANEL Z
+-------
+0.3*cos(2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo curva a otto.

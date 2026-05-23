@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+262
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Asteroide di rivoluzione = 262
+
+NOME FORMA
+----------
+Asteroide di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(cos(u)^3)*cos(v)
+
+PANEL Y
+-------
+(cos(u)^3)*sin(v)
+
+PANEL Z
+-------
+sin(u)^3
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

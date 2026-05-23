@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+188
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera a spine morbide = 188
+
+NOME FORMA
+----------
+Sfera a spine morbide
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.35*(sin(6*u)*sin(6*v))^2)*sin(u)
+
+PANEL Z
+-------
+(1 + 0.35*(sin(6*u)*sin(6*v))^2)*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

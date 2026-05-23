@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+336
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Catenoid = 336
+
+NOME FORMA
+----------
+Catenoid
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*cosh(v/2)*cos(u)
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+2*cosh(v/2)*sin(u)
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

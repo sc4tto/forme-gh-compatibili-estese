@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+12
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cono circolare = 12
+
+NOME FORMA
+----------
+Cono circolare
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+2*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2
+
+NOTE
+----
+Formula gia usata nella lista 31-80.

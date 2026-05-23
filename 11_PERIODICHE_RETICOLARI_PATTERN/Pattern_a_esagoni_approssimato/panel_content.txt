@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+236
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Pattern a esagoni approssimato = 236
+
+NOME FORMA
+----------
+Pattern a esagoni approssimato
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.25*sin(3*u)*sin(3*v)
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Pattern esagoni approssimato.

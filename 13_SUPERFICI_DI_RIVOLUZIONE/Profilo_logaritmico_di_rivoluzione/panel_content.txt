@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+271
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Profilo logaritmico di rivoluzione = 271
+
+NOME FORMA
+----------
+Profilo logaritmico di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(log(u+1.2)+1)*cos(v)
+
+PANEL Y
+-------
+(log(u+1.2)+1)*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+0.01 to 4
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

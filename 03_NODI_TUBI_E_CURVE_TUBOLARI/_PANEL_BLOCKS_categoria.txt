@@ -1,0 +1,186 @@
+﻿CATEGORIA: 03_NODI_TUBI_E_CURVE_TUBOLARI
+
+Indice 50: 03 | Trefoil knot surface
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 51: 03 | Torus knot surface
+X = (3 + cos(3*u) + 0.2*cos(v))*cos(2*u)
+Y = (3 + cos(3*u) + 0.2*cos(v))*sin(2*u)
+Z = sin(3*u) + 0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 52: 03 | Cinquefoil knot surface
+X = (3 + cos(5*u) + 0.15*cos(v))*cos(2*u)
+Y = (3 + cos(5*u) + 0.15*cos(v))*sin(2*u)
+Z = sin(5*u) + 0.15*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 53: 03 | Nodo toroidale 2 3
+X = (3 + cos(3*u) + 0.2*cos(v))*cos(2*u)
+Y = (3 + cos(3*u) + 0.2*cos(v))*sin(2*u)
+Z = sin(3*u) + 0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 54: 03 | Nodo toroidale 3 4
+X = (3 + cos(4*u) + 0.2*cos(v))*cos(3*u)
+Y = (3 + cos(4*u) + 0.2*cos(v))*sin(3*u)
+Z = sin(4*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 55: 03 | Nodo toroidale 3 5
+X = (3 + cos(5*u) + 0.2*cos(v))*cos(3*u)
+Y = (3 + cos(5*u) + 0.2*cos(v))*sin(3*u)
+Z = sin(5*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 56: 03 | Nodo toroidale 4 5
+X = (3 + cos(5*u) + 0.2*cos(v))*cos(4*u)
+Y = (3 + cos(5*u) + 0.2*cos(v))*sin(4*u)
+Z = sin(5*u)+0.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 57: 03 | Lemniscate tube
+X = (sin(u)/(1 + cos(u)^2)) + 0.15*cos(v)
+Y = (sin(u)*cos(u)/(1 + cos(u)^2)) + 0.15*sin(v)
+Z = 0.3*sin(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 58: 03 | Tubo lungo curva di Lissajous
+X = 2*sin(3*u) + 0.15*cos(v)
+Y = 2*sin(4*u + pi/2) + 0.15*sin(v)
+Z = 2*sin(5*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 59: 03 | Tubo lungo Lissajous 3D
+X = u
+Y = v
+Z = 0
+U domain = -1 to 1
+V domain = -1 to 1
+Stato = DA_COMPILARE
+
+Indice 60: 03 | Tubo lungo elica circolare
+X = (1 + 0.15*cos(v))*cos(u)
+Y = (1 + 0.15*cos(v))*sin(u)
+Z = 0.25*u + 0.15*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 61: 03 | Tubo lungo elica ellittica
+X = (2 + 0.15*cos(v))*cos(u)
+Y = (1 + 0.15*cos(v))*sin(u)
+Z = 0.25*u + 0.15*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 62: 03 | Tubo lungo spirale logaritmica 3D
+X = (exp(0.06*u)+0.12*cos(v))*cos(u)
+Y = (exp(0.06*u)+0.12*cos(v))*sin(u)
+Z = 0.08*u + 0.12*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 63: 03 | Tubo lungo spirale archimedea
+X = (0.15*u + 0.2*cos(v))*cos(u)
+Y = (0.15*u + 0.2*cos(v))*sin(u)
+Z = 0.2*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 64: 03 | Tubo lungo curva sinusoidale spaziale
+X = 2*sin(u)+0.15*cos(v)
+Y = 2*sin(2*u)+0.15*sin(v)
+Z = 2*sin(3*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 65: 03 | Tubo lungo curva epitrocoide
+X = (2*cos(u)+0.7*cos(3*u))+0.15*cos(v)
+Y = (2*sin(u)-0.7*sin(3*u))+0.15*sin(v)
+Z = 0.2*sin(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 66: 03 | Tubo lungo curva ipotrocoide
+X = (2*cos(u)+0.7*cos(4*u))+0.15*cos(v)
+Y = (2*sin(u)-0.7*sin(4*u))+0.15*sin(v)
+Z = 0.2*sin(3*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 67: 03 | Tubo lungo curva a rosetta
+X = (1+0.4*cos(5*u))*cos(u)+0.12*cos(v)
+Y = (1+0.4*cos(5*u))*sin(u)+0.12*sin(v)
+Z = 0.2*sin(5*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 68: 03 | Tubo lungo curva toroidale modulata
+X = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+Y = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+Z = ((0.8 + 0.25*cos(5*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 69: 03 | Tubo lungo spirale sferica
+X = sin(0.2*u)*cos(u)+0.12*cos(v)
+Y = sin(0.2*u)*sin(u)+0.12*sin(v)
+Z = cos(0.2*u)
+U domain = 0 to 10*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 70: 03 | Tubo lungo curva a otto
+X = sin(u)+0.15*cos(v)
+Y = sin(u)*cos(u)+0.15*sin(v)
+Z = 0.3*cos(2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 71: 03 | Tubo lungo curva elicoidale doppia
+X = cos(u)+0.2*cos(v)
+Y = sin(u)+0.2*sin(v)
+Z = 0.2*u + 0.3*sin(2*u)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 72: 03 | Snake
+X = 1.2*(1 -v/(2*pi))*cos(3*v)*(1 + cos(u)) + 3*cos(3*v)
+Y = 9*v/(2*pi) + 1.2*(1 - v/(2*pi))*sin(u)
+Z = 1.2*(1 -v/(2*pi))*sin(3*v)*(1 + cos(u)) + 3*sin(3*v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+

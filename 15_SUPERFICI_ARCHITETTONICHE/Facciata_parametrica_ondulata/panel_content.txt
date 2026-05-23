@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+319
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Facciata parametrica ondulata = 319
+
+NOME FORMA
+----------
+Facciata parametrica ondulata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.4*sin(u)*cos(v) + 0.05*u*v
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Superficie architettonica parametrica.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+138
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Cuspidal edge surface = 138
+
+NOME FORMA
+----------
+Cuspidal edge surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v^2
+
+PANEL Z
+-------
+v^3
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Cuspide.

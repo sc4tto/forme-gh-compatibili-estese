@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+179
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera con onde latitudinali = 179
+
+NOME FORMA
+----------
+Sfera con onde latitudinali
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.25*sin(6*u))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.25*sin(6*u))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.25*sin(6*u))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

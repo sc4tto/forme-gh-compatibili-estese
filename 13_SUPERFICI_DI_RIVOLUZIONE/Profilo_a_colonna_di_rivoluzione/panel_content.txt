@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+277
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Profilo a colonna di rivoluzione = 277
+
+NOME FORMA
+----------
+Profilo a colonna di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.1*sin(8*u))*cos(v)
+
+PANEL Y
+-------
+(1 + 0.1*sin(8*u))*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

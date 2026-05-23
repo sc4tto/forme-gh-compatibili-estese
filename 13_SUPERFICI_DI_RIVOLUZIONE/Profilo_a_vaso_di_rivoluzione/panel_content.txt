@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+274
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Profilo a vaso di rivoluzione = 274
+
+NOME FORMA
+----------
+Profilo a vaso di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.8 + 0.25*sin(3*u) + 0.15*u^2)*cos(v)
+
+PANEL Y
+-------
+(0.8 + 0.25*sin(3*u) + 0.15*u^2)*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+22
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Annulus parametrico = 22
+
+NOME FORMA
+----------
+Annulus parametrico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1+u)*cos(v)
+
+PANEL Y
+-------
+(1+u)*sin(v)
+
+PANEL Z
+-------
+0
+
+PANEL U DOMAIN
+--------------
+0 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Anello piano.

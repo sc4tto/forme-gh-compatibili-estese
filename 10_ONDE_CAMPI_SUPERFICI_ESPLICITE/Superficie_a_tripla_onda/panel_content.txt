@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+217
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie a tripla onda = 217
+
+NOME FORMA
+----------
+Superficie a tripla onda
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)+sin(v)+0.5*sin(u+v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

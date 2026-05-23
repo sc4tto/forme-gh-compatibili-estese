@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+215
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Membrana tesa parametrica = 215
+
+NOME FORMA
+----------
+Membrana tesa parametrica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.15*(u^2-v^2)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

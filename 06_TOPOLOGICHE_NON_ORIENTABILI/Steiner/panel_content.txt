@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+129
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Steiner = 129
+
+NOME FORMA
+----------
+Steiner
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(2 * u) * cos(v) * cos(v))
+
+PANEL Y
+-------
+(cos(u) * sin(2 * v))
+
+PANEL Z
+-------
+(sin(u) * sin(2 * v))
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+-pi/2 to pi/2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

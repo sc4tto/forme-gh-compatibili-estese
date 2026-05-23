@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+261
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Nefroide di rivoluzione = 261
+
+NOME FORMA
+----------
+Nefroide di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 2*cos(u))*cos(v)
+
+PANEL Y
+-------
+(1 + 2*cos(u))*sin(v)
+
+PANEL Z
+-------
+2*sin(u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

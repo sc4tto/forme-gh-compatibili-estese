@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+48
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toroidale a petali = 48
+
+NOME FORMA
+----------
+Toroidale a petali
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*cos(u)
+
+PANEL Y
+-------
+(3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*sin(u)
+
+PANEL Z
+-------
+((1 + 0.35*cos(6*u)*cos(v)))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Variante toroidale parametrica.

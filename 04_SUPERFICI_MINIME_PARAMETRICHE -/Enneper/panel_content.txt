@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+74
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Enneper = 74
+
+NOME FORMA
+----------
+Enneper
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u -u^3/3  + u*v^2
+
+PANEL Y
+-------
+u^2 - v^2
+
+PANEL Z
+-------
+v -v^3/3  + v*u^2
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

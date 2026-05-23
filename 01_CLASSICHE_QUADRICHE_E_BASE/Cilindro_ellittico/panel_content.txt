@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+9
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Cilindro ellittico = 9
+
+NOME FORMA
+----------
+Cilindro ellittico
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+3*cos(u)
+
+PANEL Y
+-------
+1.5*sin(u)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Formula gia testata in Grasshopper.

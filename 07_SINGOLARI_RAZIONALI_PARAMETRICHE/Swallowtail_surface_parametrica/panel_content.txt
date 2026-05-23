@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+139
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Swallowtail surface parametrica = 139
+
+NOME FORMA
+----------
+Swallowtail surface parametrica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+3*u^4 + u^2*v
+
+PANEL Y
+-------
+4*u^3 + 2*u*v
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-1.5 to 1.5
+
+PANEL V DOMAIN
+--------------
+-1.5 to 1.5
+
+NOTE
+----
+Swallowtail parametrica.

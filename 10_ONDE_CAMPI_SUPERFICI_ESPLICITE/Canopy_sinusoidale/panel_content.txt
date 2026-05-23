@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+214
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Canopy sinusoidale = 214
+
+NOME FORMA
+----------
+Canopy sinusoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+1.2 + 0.5*sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-6 to 6
+
+PANEL V DOMAIN
+--------------
+-6 to 6
+
+NOTE
+----
+Superficie esplicita z=f(u,v).

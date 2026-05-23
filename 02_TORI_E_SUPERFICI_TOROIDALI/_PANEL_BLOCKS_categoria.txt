@@ -1,0 +1,194 @@
+﻿CATEGORIA: 02_TORI_E_SUPERFICI_TOROIDALI
+
+Indice 26: 02 | Toro standard
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 27: 02 | Toro ellittico
+X = (3 + 1.2*cos(v))*cos(u)
+Y = (3 + 1.2*cos(v))*sin(u)
+Z = 0.6*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 28: 02 | Toro horn
+X = (1 + 1*cos(v))*cos(u)
+Y = (1 + 1*cos(v))*sin(u)
+Z = 1*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 29: 02 | Toro spindle
+X = (0.7 + 1.2*cos(v))*cos(u)
+Y = (0.7 + 1.2*cos(v))*sin(u)
+Z = 1.2*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 30: 02 | Toro self intersecting
+X = (0.5 + 1.3*cos(v))*cos(u)
+Y = (0.5 + 1.3*cos(v))*sin(u)
+Z = 1.3*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 31: 02 | Toro ondulato
+X = (3 + ((1 + 0.25*sin(6*u)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(6*u)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(6*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 32: 02 | Toro a raggio modulato
+X = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*cos(u)
+Y = ((3 + 0.4*sin(5*u)) + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 33: 02 | Toro a sezione stellata
+X = (3 + ((1 + 0.25*cos(5*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*cos(5*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*cos(5*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 34: 02 | Toro a sezione ellittica
+X = (3 + 1.2*cos(v))*cos(u)
+Y = (3 + 1.2*cos(v))*sin(u)
+Z = 0.6*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 35: 02 | Toro a sezione quadrata arrotondata
+X = (3 + (1.2)*cos(v)^3)*cos(u)
+Y = (3 + (1.2)*cos(v)^3)*sin(u)
+Z = (1.2)*sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 36: 02 | Toro a sezione triangolare smussata
+X = (3 + ((1 + 0.25*cos(3*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*cos(3*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*cos(3*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 37: 02 | Toro sinusoidale
+X = (3 + ((1 + 0.25*sin(8*u+3*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(8*u+3*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(8*u+3*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 38: 02 | Toro elicoidale
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v) + 0.25*u
+U domain = 0 to 4*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 39: 02 | Toro doppia onda
+X = (3 + ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*cos(v))*sin(u)
+Z = ((1 + 0.2*sin(5*u) + 0.15*cos(4*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 40: 02 | Toro con pieghe radiali
+X = (3 + ((1 + 0.25*sin(10*u)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(10*u)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(10*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 41: 02 | Toro con pieghe longitudinali
+X = (3 + ((1 + 0.25*sin(10*v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.25*sin(10*v)))*cos(v))*sin(u)
+Z = ((1 + 0.25*sin(10*v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 42: 02 | Toro trefoil deformato
+X = (sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+Y = (cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+Z = (-sin(3*u) + 0.2*sin(v))*1
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 43: 02 | Twisted torus
+X = (3 + cos(v))*cos(u)
+Y = (3 + cos(v))*sin(u)
+Z = sin(v + 2*u)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 44: 02 | Cliffordtorus
+X = cos(u+v)/(sqrt(2.)+cos(v-u))
+Y = sin(v-u)/(sqrt(2.)+cos(v-u))
+Z = sin(u+v)/(sqrt(2.)+cos(v-u))
+U domain = 0 to pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 45: 02 | Lattice toroidale
+X = (3 + (1 + 0.25*sin(8*u))*cos(v))*cos(u)
+Y = (3 + (1 + 0.25*sin(8*u))*cos(v))*sin(u)
+Z = (1 + 0.25*sin(8*u))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 46: 02 | Supertoroide
+X = (3 + (1.2)*cos(v)^3)*cos(u)
+Y = (3 + (1.2)*cos(v)^3)*sin(u)
+Z = (1.2)*sin(v)^3
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 47: 02 | Torus knot base
+X = (3 + (1)*cos(v))*cos(u)
+Y = (3 + (1)*cos(v))*sin(u)
+Z = (1)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 48: 02 | Toroidale a petali
+X = (3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*cos(u)
+Y = (3 + ((1 + 0.35*cos(6*u)*cos(v)))*cos(v))*sin(u)
+Z = ((1 + 0.35*cos(6*u)*cos(v)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 49: 02 | Toroidale con raggi variabili
+X = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*cos(u)
+Y = ((3 + 0.5*sin(3*u)) + ((0.8 + 0.25*cos(5*u)))*cos(v))*sin(u)
+Z = ((0.8 + 0.25*cos(5*u)))*sin(v)
+U domain = 0 to 2*pi
+V domain = 0 to 2*pi
+Stato = OK
+

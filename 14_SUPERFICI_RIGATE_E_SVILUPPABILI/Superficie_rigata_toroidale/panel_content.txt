@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+287
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata toroidale = 287
+
+NOME FORMA
+----------
+Superficie rigata toroidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + v*cos(6*u))*cos(u)
+
+PANEL Y
+-------
+(3 + v*cos(6*u))*sin(u)
+
+PANEL Z
+-------
+v*sin(6*u)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.5 to 0.5
+
+NOTE
+----
+Nastro rigato toroidale.

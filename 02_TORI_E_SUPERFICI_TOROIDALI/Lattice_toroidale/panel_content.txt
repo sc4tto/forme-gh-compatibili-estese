@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+45
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Lattice toroidale = 45
+
+NOME FORMA
+----------
+Lattice toroidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + (1 + 0.25*sin(8*u))*cos(v))*cos(u)
+
+PANEL Y
+-------
+(3 + (1 + 0.25*sin(8*u))*cos(v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.25*sin(8*u))*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Lattice toroidale.

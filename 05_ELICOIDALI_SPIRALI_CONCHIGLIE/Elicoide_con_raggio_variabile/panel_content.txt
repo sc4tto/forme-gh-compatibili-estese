@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+95
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Elicoide con raggio variabile = 95
+
+NOME FORMA
+----------
+Elicoide con raggio variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(v + 0.2*u)*cos(u)
+
+PANEL Y
+-------
+(v + 0.2*u)*sin(u)
+
+PANEL Z
+-------
+0.3*u
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2
+
+NOTE
+----
+Raggio variabile.

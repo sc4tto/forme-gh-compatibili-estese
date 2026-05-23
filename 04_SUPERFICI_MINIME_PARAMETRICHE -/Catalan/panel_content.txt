@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+82
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Catalan = 82
+
+NOME FORMA
+----------
+Catalan
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u-sin(u)*cosh(v)
+
+PANEL Y
+-------
+4*sin(1/2*u)*sinh(v/2)
+
+PANEL Z
+-------
+1-cos(u)*cosh(v)
+
+PANEL U DOMAIN
+--------------
+-pi to 3*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

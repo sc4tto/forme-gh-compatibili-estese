@@ -1,0 +1,210 @@
+﻿CATEGORIA: 05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+Indice 91: 05 | Helix
+X = (1-0.1*cos(v))*cos(u)
+Y = 0.1*(sin(v) + u/1.7 -10)
+Z = (1-0.1*cos(v))*sin(u)
+U domain = 0 to 4*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 92: 05 | Helicoidal
+X = sinh(v)*sin(u)
+Y = 3*u
+Z = -sinh(v)*cos(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+
+Indice 93: 05 | Hyperhelicoidal
+X = (sinh(v)*cos(3*u))/(1+cosh(u)*cosh(v))
+Y = (cosh(v)*sinh(u))/(1+cosh(u)*cosh(v))
+Z = (sinh(v)*sin(3*u))/(1+cosh(u)*cosh(v))
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+
+Indice 94: 05 | Elicoide classico
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 95: 05 | Elicoide con raggio variabile
+X = (v + 0.2*u)*cos(u)
+Y = (v + 0.2*u)*sin(u)
+Z = 0.3*u
+U domain = 0 to 6*pi
+V domain = 0 to 2
+Stato = OK
+
+Indice 96: 05 | Elicoide doppio
+X = v*cos(u)
+Y = v*sin(u)
+Z = sin(2*u) + 0.2*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 97: 05 | Elicoide triplo
+X = v*cos(u)
+Y = v*sin(u)
+Z = sin(3*u)+0.2*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 98: 05 | Elicoide con sezione ellittica
+X = 2*v*cos(u)
+Y = v*sin(u)
+Z = 0.4*u
+U domain = 0 to 6*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 99: 05 | Elicoide sinusoidale
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.3*u + 0.4*sin(4*u)
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 100: 05 | Elicoide a passo variabile
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.15*u + 0.02*u^2
+U domain = 0 to 8*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 101: 05 | Spirale logaritmica estrusa
+X = exp(0.08*u)*cos(u)
+Y = exp(0.08*u)*sin(u)
+Z = v
+U domain = 0 to 8*pi
+V domain = -1 to 1
+Stato = OK
+
+Indice 102: 05 | Spirale archimedea tubolare
+X = (0.15*u + 0.2*cos(v))*cos(u)
+Y = (0.15*u + 0.2*cos(v))*sin(u)
+Z = 0.2*sin(v)
+U domain = 0 to 8*pi
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 103: 05 | Spirale sferica
+X = sin(v)*cos(u)
+Y = sin(v)*sin(u)
+Z = cos(v)+0.05*u
+U domain = 0 to 8*pi
+V domain = 0.1 to pi-0.1
+Stato = OK
+
+Indice 104: 05 | Spirale conica
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.4*u
+U domain = 0 to 4
+V domain = 0 to 6*pi
+Stato = OK
+
+Indice 105: 05 | Superficie a vite con profilo sinusoidale
+X = (1 + 0.3*sin(4*v))*v*cos(u)
+Y = (1 + 0.3*sin(4*v))*v*sin(u)
+Z = 0.4*u
+U domain = 0 to 6*pi
+V domain = 0.2 to 2
+Stato = OK
+
+Indice 106: 05 | Superficie di Dini
+X = cos(u)*sin(v)
+Y = sin(u)*sin(v)
+Z = cos(v) + log(tan(v/2)) + 0.2*u
+U domain = 0 to 6*pi
+V domain = 0.2 to 2.8
+Stato = OK
+
+Indice 107: 05 | Conoide di Plucker
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(3*v)
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 108: 05 | Conoide retto
+X = u*cos(v)
+Y = u*sin(v)
+Z = v
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 109: 05 | Conoide sinusoidale
+X = u*cos(v)
+Y = u*sin(v)
+Z = sin(5*v)+0.2*u
+U domain = -2 to 2
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 110: 05 | Shell
+X = 1.2^v*(sin(u)^2 *sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2 *cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+
+Indice 111: 05 | Conchiglia parametrica
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+
+Indice 112: 05 | Conchiglia logaritmica
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+
+Indice 113: 05 | Conchiglia alternativa
+X = 1.2^v*(sin(u)^2*sin(v))
+Y = 1.2^v*(sin(u)*cos(u))
+Z = 1.2^v*(sin(u)^2*cos(v))
+U domain = 0 to pi
+V domain = -pi/4 to 5*pi/2
+Stato = OK
+
+Indice 114: 05 | Trumpet
+X = cos(u)*sin(v)
+Y = (cos(v)+log(tan(1/2*v)))
+Z = sin(u)*sin(v)
+U domain = 0 to 2*pi
+V domain = 0.03 to 2
+Stato = OK
+
+Indice 115: 05 | Horn
+X = (2 + u*cos(v))*sin(2*pi*u)
+Y = u *sin(v)
+Z = (2 + u*cos(v))*cos(2*pi*u) + 2*u
+U domain = 0 to 1
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 116: 05 | Toupie
+X = (abs(u)-1)^2 * cos(v)
+Y = u
+Z = (abs(u)-1)^2 * sin(v)
+U domain = -1 to 1
+V domain = 0 to 2*pi
+Stato = OK
+

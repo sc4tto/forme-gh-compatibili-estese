@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+207
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie di probabilita quantistica = 207
+
+NOME FORMA
+----------
+Superficie di probabilita quantistica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+exp(-(u^2+v^2))*cos(3*u)^2
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Densita visuale.

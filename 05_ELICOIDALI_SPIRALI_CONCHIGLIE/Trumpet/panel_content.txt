@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+114
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Trumpet = 114
+
+NOME FORMA
+----------
+Trumpet
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*sin(v)
+
+PANEL Y
+-------
+(cos(v)+log(tan(1/2*v)))
+
+PANEL Z
+-------
+sin(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0.03 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+2
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Griglia cartesiana deformata = 2
+
+NOME FORMA
+----------
+Griglia cartesiana deformata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.3*sin(u)*cos(v)
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Griglia deformata.

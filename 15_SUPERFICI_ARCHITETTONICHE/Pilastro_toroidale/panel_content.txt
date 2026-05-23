@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+315
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Pilastro toroidale = 315
+
+NOME FORMA
+----------
+Pilastro toroidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1+0.15*sin(8*u))*cos(v)
+
+PANEL Y
+-------
+(1+0.15*sin(8*u))*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Colonna parametrica.

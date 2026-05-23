@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+289
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Conoide retto = 289
+
+NOME FORMA
+----------
+Conoide retto
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+v
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Conoide retto.

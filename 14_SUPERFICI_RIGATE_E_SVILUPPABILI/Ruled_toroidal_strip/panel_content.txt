@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+298
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Ruled toroidal strip = 298
+
+NOME FORMA
+----------
+Ruled toroidal strip
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u) + v*cos(u/2)*cos(u)
+
+PANEL Y
+-------
+sin(u) + v*cos(u/2)*sin(u)
+
+PANEL Z
+-------
+v*sin(u/2)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.4 to 0.4
+
+NOTE
+----
+Nastro sviluppabile.

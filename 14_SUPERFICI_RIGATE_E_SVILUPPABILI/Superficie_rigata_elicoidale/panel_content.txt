@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+286
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata elicoidale = 286
+
+NOME FORMA
+----------
+Superficie rigata elicoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1-v)*cos(u) + v*2*cos(u+pi/2)
+
+PANEL Y
+-------
+(1-v)*sin(u) + v*2*sin(u+pi/2)
+
+PANEL Z
+-------
+0.5*u
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Rigata elicoidale.

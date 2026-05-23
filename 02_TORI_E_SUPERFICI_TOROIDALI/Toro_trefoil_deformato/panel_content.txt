@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+42
+
+CATEGORIA
+---------
+02_TORI_E_SUPERFICI_TOROIDALI
+
+NOME VALUE LIST
+---------------
+02 | Toro trefoil deformato = 42
+
+NOME FORMA
+----------
+Toro trefoil deformato
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(sin(u) + 2*sin(2*u) + 0.2*cos(v)*cos(u))*1
+
+PANEL Y
+-------
+(cos(u) - 2*cos(2*u) + 0.2*cos(v)*sin(u))*1
+
+PANEL Z
+-------
+(-sin(3*u) + 0.2*sin(v))*1
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Toroide deformato tipo trefoil.

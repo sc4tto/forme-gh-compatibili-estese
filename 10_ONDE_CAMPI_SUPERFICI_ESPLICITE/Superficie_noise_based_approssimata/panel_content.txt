@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+209
+
+CATEGORIA
+---------
+10_ONDE_CAMPI_SUPERFICI_ESPLICITE
+
+NOME VALUE LIST
+---------------
+10 | Superficie noise based approssimata = 209
+
+NOME FORMA
+----------
+Superficie noise based approssimata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.5*sin(u) + 0.3*sin(2*v) + 0.2*sin(3*u + v)
+
+PANEL U DOMAIN
+--------------
+-5 to 5
+
+PANEL V DOMAIN
+--------------
+-5 to 5
+
+NOTE
+----
+Noise deterministico.

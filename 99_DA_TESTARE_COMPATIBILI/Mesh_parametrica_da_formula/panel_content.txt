@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+365
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Mesh parametrica da formula = 365
+
+NOME FORMA
+----------
+Mesh parametrica da formula
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.2*u^3 - 0.3*u*v + 0.2*v^2
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Placeholder polinomiale per superficie parametrica.

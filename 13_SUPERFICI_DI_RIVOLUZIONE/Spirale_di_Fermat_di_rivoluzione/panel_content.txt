@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+265
+
+CATEGORIA
+---------
+13_SUPERFICI_DI_RIVOLUZIONE
+
+NOME VALUE LIST
+---------------
+13 | Spirale di Fermat di rivoluzione = 265
+
+NOME FORMA
+----------
+Spirale di Fermat di rivoluzione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(0.35*sqrt(u))*cos(v)
+
+PANEL Y
+-------
+(0.35*sqrt(u))*sin(v)
+
+PANEL Z
+-------
+0.2*u
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Superficie di rivoluzione parametrica.

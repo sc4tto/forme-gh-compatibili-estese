@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+109
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Conoide sinusoidale = 109
+
+NOME FORMA
+----------
+Conoide sinusoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+sin(5*v)+0.2*u
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Conoide sinusoidale.

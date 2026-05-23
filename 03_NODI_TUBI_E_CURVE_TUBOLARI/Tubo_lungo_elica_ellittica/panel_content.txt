@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+61
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo elica ellittica = 61
+
+NOME FORMA
+----------
+Tubo lungo elica ellittica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + 0.15*cos(v))*cos(u)
+
+PANEL Y
+-------
+(1 + 0.15*cos(v))*sin(u)
+
+PANEL Z
+-------
+0.25*u + 0.15*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 8*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo elica ellittica.

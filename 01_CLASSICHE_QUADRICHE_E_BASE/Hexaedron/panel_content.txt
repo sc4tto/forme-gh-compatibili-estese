@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+25
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Hexaedron = 25
+
+NOME FORMA
+----------
+Hexaedron
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(v)^3*cos(u)^3
+
+PANEL Y
+-------
+sin(u)^3
+
+PANEL Z
+-------
+sin(v)^3*cos(u)^3
+
+PANEL U DOMAIN
+--------------
+-1.3 to 1.3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

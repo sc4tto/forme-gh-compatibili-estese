@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+88
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Superficie sella multipla 4 lobi = 88
+
+NOME FORMA
+----------
+Superficie sella multipla 4 lobi
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u*cos(v)
+
+PANEL Y
+-------
+u*sin(v)
+
+PANEL Z
+-------
+0.25*u^2*sin(4*v)
+
+PANEL U DOMAIN
+--------------
+0 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Sella multipla a 4 lobi.

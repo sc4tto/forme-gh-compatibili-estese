@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+52
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Cinquefoil knot surface = 52
+
+NOME FORMA
+----------
+Cinquefoil knot surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(3 + cos(5*u) + 0.15*cos(v))*cos(2*u)
+
+PANEL Y
+-------
+(3 + cos(5*u) + 0.15*cos(v))*sin(2*u)
+
+PANEL Z
+-------
+sin(5*u) + 0.15*sin(v)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Nodo cinquefoil approssimato.

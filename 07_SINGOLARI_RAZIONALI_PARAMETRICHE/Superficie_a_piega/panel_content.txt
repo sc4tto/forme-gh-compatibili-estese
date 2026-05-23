@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+146
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Superficie a piega = 146
+
+NOME FORMA
+----------
+Superficie a piega
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+u^3+u*v
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Superficie a piega.

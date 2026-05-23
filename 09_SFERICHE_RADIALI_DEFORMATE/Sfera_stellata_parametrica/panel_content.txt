@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+176
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera stellata parametrica = 176
+
+NOME FORMA
+----------
+Sfera stellata parametrica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*sin(u)
+
+PANEL Z
+-------
+(1 + 0.25*sin(5*u)*sin(5*v))*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

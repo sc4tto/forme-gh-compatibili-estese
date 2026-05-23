@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+360
+
+CATEGORIA
+---------
+99_DA_TESTARE_COMPATIBILI
+
+NOME VALUE LIST
+---------------
+99 | Superficie tangente a curva generica = 360
+
+NOME FORMA
+----------
+Superficie tangente a curva generica
+
+STATO
+-----
+DA_TESTARE
+
+PANEL X
+-------
+cos(u) - v*sin(u)
+
+PANEL Y
+-------
+sin(u) + v*cos(u)
+
+PANEL Z
+-------
+0.3*u + 0.3*v
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-1 to 1
+
+NOTE
+----
+Da verificare.

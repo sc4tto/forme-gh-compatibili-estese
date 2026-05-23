@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+73
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Catenoid = 73
+
+NOME FORMA
+----------
+Catenoid
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*cosh(v/2)*cos(u)
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+2*cosh(v/2)*sin(u)
+
+PANEL U DOMAIN
+--------------
+-pi to pi
+
+PANEL V DOMAIN
+--------------
+-pi to pi
+
+NOTE
+----
+Formula estratta dal file GHX originale.

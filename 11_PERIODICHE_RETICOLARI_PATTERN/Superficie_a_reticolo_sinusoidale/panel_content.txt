@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+220
+
+CATEGORIA
+---------
+11_PERIODICHE_RETICOLARI_PATTERN
+
+NOME VALUE LIST
+---------------
+11 | Superficie a reticolo sinusoidale = 220
+
+NOME FORMA
+----------
+Superficie a reticolo sinusoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+sin(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-4*pi to 4*pi
+
+PANEL V DOMAIN
+--------------
+-4*pi to 4*pi
+
+NOTE
+----
+Reticolo sinusoidale.

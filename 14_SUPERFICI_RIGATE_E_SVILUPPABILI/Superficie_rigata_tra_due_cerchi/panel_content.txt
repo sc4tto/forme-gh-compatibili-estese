@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+284
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Superficie rigata tra due cerchi = 284
+
+NOME FORMA
+----------
+Superficie rigata tra due cerchi
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1-v)*2*cos(u) + v*3*cos(u+pi/4)
+
+PANEL Y
+-------
+(1-v)*2*sin(u) + v*3*sin(u+pi/4)
+
+PANEL Z
+-------
+4*v
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+0 to 1
+
+NOTE
+----
+Rigata tra due cerchi.

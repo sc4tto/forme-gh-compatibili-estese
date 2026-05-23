@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+295
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Binormal developable surface = 295
+
+NOME FORMA
+----------
+Binormal developable surface
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u) + v*cos(2*u)
+
+PANEL Y
+-------
+sin(u) + v*sin(2*u)
+
+PANEL Z
+-------
+0.4*u + 0.2*v
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-0.5 to 0.5
+
+NOTE
+----
+Superficie normale/binormale approssimata.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+96
+
+CATEGORIA
+---------
+05_ELICOIDALI_SPIRALI_CONCHIGLIE
+
+NOME VALUE LIST
+---------------
+05 | Elicoide doppio = 96
+
+NOME FORMA
+----------
+Elicoide doppio
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+v*cos(u)
+
+PANEL Y
+-------
+v*sin(u)
+
+PANEL Z
+-------
+sin(2*u) + 0.2*u
+
+PANEL U DOMAIN
+--------------
+0 to 6*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Elicoide ondulato.

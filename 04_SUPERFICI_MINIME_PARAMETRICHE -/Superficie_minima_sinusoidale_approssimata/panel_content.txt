@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+85
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+04 | Superficie minima sinusoidale approssimata = 85
+
+NOME FORMA
+----------
+Superficie minima sinusoidale approssimata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.4*sin(u)*sinh(v)
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-1.5 to 1.5
+
+NOTE
+----
+Approssimazione minimale sinusoidale.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+4
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME VALUE LIST
+---------------
+01 | Sfera parametrica base = 4
+
+NOME FORMA
+----------
+Sfera parametrica base
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+cos(u)*cos(v)
+
+PANEL Y
+-------
+sin(u)
+
+PANEL Z
+-------
+cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Sfera base.

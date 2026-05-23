@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+318
+
+CATEGORIA
+---------
+15_SUPERFICI_ARCHITETTONICHE
+
+NOME VALUE LIST
+---------------
+15 | Torre a sezione variabile = 318
+
+NOME FORMA
+----------
+Torre a sezione variabile
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1+0.3*sin(3*u))*cos(v)
+
+PANEL Y
+-------
+(1+0.3*sin(3*u))*sin(v)
+
+PANEL Z
+-------
+u
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Torre a sezione variabile.

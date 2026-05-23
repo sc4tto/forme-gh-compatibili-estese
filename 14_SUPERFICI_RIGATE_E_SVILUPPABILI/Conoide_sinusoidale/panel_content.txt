@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+290
+
+CATEGORIA
+---------
+14_SUPERFICI_RIGATE_E_SVILUPPABILI
+
+NOME VALUE LIST
+---------------
+14 | Conoide sinusoidale = 290
+
+NOME FORMA
+----------
+Conoide sinusoidale
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u
+
+PANEL Y
+-------
+v
+
+PANEL Z
+-------
+0.3*u*v
+
+PANEL U DOMAIN
+--------------
+-3 to 3
+
+PANEL V DOMAIN
+--------------
+-3 to 3
+
+NOTE
+----
+Superficie rigata base.

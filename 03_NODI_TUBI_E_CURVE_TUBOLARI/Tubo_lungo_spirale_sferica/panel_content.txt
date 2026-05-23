@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+69
+
+CATEGORIA
+---------
+03_NODI_TUBI_E_CURVE_TUBOLARI
+
+NOME VALUE LIST
+---------------
+03 | Tubo lungo spirale sferica = 69
+
+NOME FORMA
+----------
+Tubo lungo spirale sferica
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+sin(0.2*u)*cos(u)+0.12*cos(v)
+
+PANEL Y
+-------
+sin(0.2*u)*sin(u)+0.12*sin(v)
+
+PANEL Z
+-------
+cos(0.2*u)
+
+PANEL U DOMAIN
+--------------
+0 to 10*pi
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Tubo spirale sferica.

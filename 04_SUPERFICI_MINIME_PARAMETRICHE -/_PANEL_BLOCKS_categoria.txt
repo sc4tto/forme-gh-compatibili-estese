@@ -1,0 +1,146 @@
+﻿CATEGORIA: 04_SUPERFICI_MINIME_PARAMETRICHE
+
+Indice 73: 04 | Catenoid
+X = 2*cosh(v/2)*cos(u)
+Y = v
+Z = 2*cosh(v/2)*sin(u)
+U domain = -pi to pi
+V domain = -pi to pi
+Stato = OK
+
+Indice 74: 04 | Enneper
+X = u -u^3/3  + u*v^2
+Y = u^2 - v^2
+Z = v -v^3/3  + v*u^2
+U domain = -2 to 2
+V domain = -2 to 2
+Stato = OK
+
+Indice 75: 04 | Enneper 2
+X = u*cos(v)-u^3/3*cos(3*v)
+Y = u^2*cos(2*v)
+Z = -u*sin(v)-u^(3)/3*sin(3*v)
+U domain = 0 to 1.2
+V domain = -pi to pi
+Stato = OK
+
+Indice 76: 04 | Henneberg
+X = 2*sinh(u)*cos(v) -(2/3)*sinh(3*u)*cos(3*v)
+Y = 2*cosh(2*u)*cos(2*v)
+Z = 2*sinh(u)*sin(v) +(2/3)*sinh(3*u)*sin(3*v)
+U domain = -1 to 1
+V domain = -pi/2 to pi/2
+Stato = OK
+
+Indice 77: 04 | Scherk surface
+X = u
+Y = v
+Z = log(cos(v)/cos(u))
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = OK
+
+Indice 78: 04 | Scherk surface seconda variante
+X = u
+Y = v
+Z = log(cos(u)/cos(v))
+U domain = -1.2 to 1.2
+V domain = -1.2 to 1.2
+Stato = OK
+
+Indice 79: 04 | Saddle tower approssimata corretta
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.35*u^2*sin(4*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 80: 04 | Elicoide classico
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 81: 04 | Elicoide minimale
+X = v*cos(u)
+Y = v*sin(u)
+Z = 0.5*u
+U domain = 0 to 6*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 82: 04 | Catalan
+X = u-sin(u)*cosh(v)
+Y = 4*sin(1/2*u)*sinh(v/2)
+Z = 1-cos(u)*cosh(v)
+U domain = -pi to 3*pi
+V domain = -2 to 2
+Stato = OK
+
+Indice 83: 04 | Kuen
+X = (2*(cos(u) + u*sin(u))*sin(v))/(1+ u^2*sin(v)^2)
+Y = log(tan(1/2 *v)) + (2*cos(v))/(1+ u^2*sin(v)^2)
+Z = (2*(sin(u) - u*cos(u))*sin(v))/(1+ u^2*sin(v)^2)
+U domain = 0 to 2*pi
+V domain = 0.01 to pi-0.01
+Stato = OK
+
+Indice 84: 04 | Riemann
+X = u*v
+Y = 30*u
+Z = v^2 - u^2
+U domain = -6 to 6
+V domain = -25 to 25
+Stato = OK
+
+Indice 85: 04 | Superficie minima sinusoidale approssimata
+X = u
+Y = v
+Z = 0.4*sin(u)*sinh(v)
+U domain = -2 to 2
+V domain = -1.5 to 1.5
+Stato = OK
+
+Indice 86: 04 | Superficie sella radiale
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*cos(2*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 87: 04 | Superficie sella multipla 3 lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(3*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 88: 04 | Superficie sella multipla 4 lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(4*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 89: 04 | Superficie sella multipla 5 lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(5*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+
+Indice 90: 04 | Superficie sella multipla 6 lobi
+X = u*cos(v)
+Y = u*sin(v)
+Z = 0.25*u^2*sin(6*v)
+U domain = 0 to 3
+V domain = 0 to 2*pi
+Stato = OK
+

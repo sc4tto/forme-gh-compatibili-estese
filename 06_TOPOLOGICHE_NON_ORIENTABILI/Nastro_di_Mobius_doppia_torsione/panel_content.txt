@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+120
+
+CATEGORIA
+---------
+06_TOPOLOGICHE_NON_ORIENTABILI
+
+NOME VALUE LIST
+---------------
+06 | Nastro di Mobius doppia torsione = 120
+
+NOME FORMA
+----------
+Nastro di Mobius doppia torsione
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(2 + v*cos(2*u/2))*cos(u)
+
+PANEL Y
+-------
+(2 + v*cos(2*u/2))*sin(u)
+
+PANEL Z
+-------
+v*sin(2*u/2)
+
+PANEL U DOMAIN
+--------------
+0 to 2*pi
+
+PANEL V DOMAIN
+--------------
+-0.4 to 0.4
+
+NOTE
+----
+Mobius doppia torsione.

@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+149
+
+CATEGORIA
+---------
+07_SINGOLARI_RAZIONALI_PARAMETRICHE
+
+NOME VALUE LIST
+---------------
+07 | Superficie razionale base = 149
+
+NOME FORMA
+----------
+Superficie razionale base
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+2*u/(u^2+v^2+1)
+
+PANEL Y
+-------
+2*v/(u^2+v^2+1)
+
+PANEL Z
+-------
+(u^2+v^2-1)/(u^2+v^2+1)
+
+PANEL U DOMAIN
+--------------
+-2 to 2
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Parametrizzazione razionale.

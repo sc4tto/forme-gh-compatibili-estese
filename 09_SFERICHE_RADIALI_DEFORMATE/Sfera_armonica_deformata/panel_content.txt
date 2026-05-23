@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+180
+
+CATEGORIA
+---------
+09_SFERICHE_RADIALI_DEFORMATE
+
+NOME VALUE LIST
+---------------
+09 | Sfera armonica deformata = 180
+
+NOME FORMA
+----------
+Sfera armonica deformata
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+(1)*cos(u)*cos(v)
+
+PANEL Y
+-------
+(1)*sin(u)
+
+PANEL Z
+-------
+(1)*cos(u)*sin(v)
+
+PANEL U DOMAIN
+--------------
+-pi/2 to pi/2
+
+PANEL V DOMAIN
+--------------
+0 to 2*pi
+
+NOTE
+----
+Deformazione sferica parametrica.

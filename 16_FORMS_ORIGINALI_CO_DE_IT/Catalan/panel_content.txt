@@ -1,0 +1,43 @@
+﻿INDICE GLOBALE
+--------------
+331
+
+CATEGORIA
+---------
+16_FORMS_ORIGINALI_CO_DE_IT
+
+NOME VALUE LIST
+---------------
+16 | Catalan = 331
+
+NOME FORMA
+----------
+Catalan
+
+STATO
+-----
+OK
+
+PANEL X
+-------
+u-sin(u)*cosh(v)
+
+PANEL Y
+-------
+4*sin(1/2*u)*sinh(v/2)
+
+PANEL Z
+-------
+1-cos(u)*cosh(v)
+
+PANEL U DOMAIN
+--------------
+-pi to 3*pi
+
+PANEL V DOMAIN
+--------------
+-2 to 2
+
+NOTE
+----
+Formula estratta dal file GHX originale.
